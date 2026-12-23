@@ -284,9 +284,6 @@
     "group": "Taldea",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "groupIsPublic": "Taldea publikoa da",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "groupWith": "{displayname} duen taldea",    "@groupWith": {
         "type": "String",        "placeholders": {
             "displayname": {
@@ -614,9 +611,6 @@
     "unblockDevice": "Desblokeatu gailua",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Gailu ezezaguna",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Zifratze-algoritmo ezezaguna",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -884,9 +878,6 @@
     "locationDisabledNotice": "Kokapen zerbitzuak ezgaituta daude. Gaitu zure kokapena partekatu ahal izateko.",    "@locationDisabledNotice": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Banakako txatak",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "enableEncryption": "Gaitu zifratzea",    "@enableEncryption": {
         "type": "String",        "placeholders": {}
     },
@@ -1015,9 +1006,6 @@
         "type": "String",        "placeholders": {}
     },
     "shareLocation": "Partekatu kokapena",    "@shareLocation": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "Gunea publikoa da",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "spaceName": "Gunearen izena",    "@spaceName": {
@@ -1154,13 +1142,13 @@
                 "type": "String"            }
         }
     },
-    "learnMore": "Gehiago irakurri",    "roomUpgradeDescription": "Gela bertsio berri gisa birsortuko da txata. Partaide guztiei jakinaraziko zaie txat berrira aldatu behar direla. Gehiago irakur dezakezu gela bertsioei buruz ondorengo estekan: https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Sartu 0 baino zenbaki handiago bat",    "kickUserDescription": "Erabiltzailea txatetik kanporatu da baina ez zaio debekua ezarri. Txat publikoen kasuan, edozein momentutan batu daiteke berriro.",    "createGroupAndInviteUsers": "Sortu talde bat eta gonbidatu partaideak",    "groupCanBeFoundViaSearch": "Bilaketa erabiliz aurkitu daiteke taldea",    "noUsersFoundWithQuery": "Zoritxarrez ez da \"{query}\" duen erabiltzailerik aurkitu. Egiaztatu zuzen idatzi duzula.",    "@noUsersFoundWithQuery": {
+    "learnMore": "Gehiago irakurri",    "roomUpgradeDescription": "Gela bertsio berri gisa birsortuko da txata. Partaide guztiei jakinaraziko zaie txat berrira aldatu behar direla. Gehiago irakur dezakezu gela bertsioei buruz ondorengo estekan: https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Sartu 0 baino zenbaki handiago bat",    "kickUserDescription": "Erabiltzailea txatetik kanporatu da baina ez zaio debekua ezarri. Txat publikoen kasuan, edozein momentutan batu daiteke berriro.",    "noUsersFoundWithQuery": "Zoritxarrez ez da \"{query}\" duen erabiltzailerik aurkitu. Egiaztatu zuzen idatzi duzula.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "yourGlobalUserIdIs": "Zure erabiltzaile-ID orokorra: ",    "commandHint_sendraw": "Bidali json gordina",    "wrongRecoveryKey": "Barka baina ez dirudi berreskuratze-gako zuzena denik.",    "groupName": "Taldearen izena",    "searchChatsRooms": "Bilatu #txatak, @erabiltzaileak…",    "blockListDescription": "Gogaitzen zaituzten erabiltzaileak blokeatu ditzakezu. Ez duzu blokeatutakoen zerrendan dituzun erabiltzaileen mezurik edo gelara batzeko gonbidapenik jasoko.",    "blockedUsers": "Blokeatutako erabiltzaileak",    "block": "Blokeatu",    "blockUsername": "Ezikusi erabiltzaile-izena",    "databaseMigrationTitle": "Datu-basea optimizatu da",    "databaseMigrationBody": "Itxaron, litekeena da tarte bat behar izatea.",    "publicSpaces": "Gune publikoak",    "passwordIsWrong": "Sartu duzun pasahitza okerra da",    "pleaseEnterYourCurrentPassword": "Sartu oraingo pasahitza",    "nothingFound": "Ez da ezer aurkitu…",    "newPassword": "Pasahitz berria",    "passwordsDoNotMatch": "Pasahitzak ez datoz bat",    "select": "Hautatu",    "pleaseChooseAStrongPassword": "Aukeratu pasahitz sendo bat",    "addChatOrSubSpace": "Gehitu txata edo azpi-gunea",    "leaveEmptyToClearStatus": "Utzi hutsik zure egoera garbitzeko.",    "joinSpace": "Batu gunera",    "searchForUsers": "Bilatu @erabiltzaileak…",    "thisDevice": "Gailu hau:",    "initAppError": "Errorea aplikazioa abiaraztean",    "sessionLostBody": "Zure saioa galdu da. Jakinarazi errorea garatzaileei {url} helbidean. Errorearen mezua ondorengoa da: {error}",    "@sessionLostBody": {
+    "yourGlobalUserIdIs": "Zure erabiltzaile-ID orokorra: ",    "commandHint_sendraw": "Bidali json gordina",    "wrongRecoveryKey": "Barka baina ez dirudi berreskuratze-gako zuzena denik.",    "groupName": "Taldearen izena",    "searchChatsRooms": "Bilatu #txatak, @erabiltzaileak…",    "blockListDescription": "Gogaitzen zaituzten erabiltzaileak blokeatu ditzakezu. Ez duzu blokeatutakoen zerrendan dituzun erabiltzaileen mezurik edo gelara batzeko gonbidapenik jasoko.",    "blockedUsers": "Blokeatutako erabiltzaileak",    "block": "Blokeatu",    "blockUsername": "Ezikusi erabiltzaile-izena",    "databaseMigrationTitle": "Datu-basea optimizatu da",    "databaseMigrationBody": "Itxaron, litekeena da tarte bat behar izatea.",    "publicSpaces": "Gune publikoak",    "passwordIsWrong": "Sartu duzun pasahitza okerra da",    "pleaseEnterYourCurrentPassword": "Sartu oraingo pasahitza",    "nothingFound": "Ez da ezer aurkitu…",    "newPassword": "Pasahitz berria",    "passwordsDoNotMatch": "Pasahitzak ez datoz bat",    "select": "Hautatu",    "pleaseChooseAStrongPassword": "Aukeratu pasahitz sendo bat",    "leaveEmptyToClearStatus": "Utzi hutsik zure egoera garbitzeko.",    "joinSpace": "Batu gunera",    "searchForUsers": "Bilatu @erabiltzaileak…",    "thisDevice": "Gailu hau:",    "initAppError": "Errorea aplikazioa abiaraztean",    "sessionLostBody": "Zure saioa galdu da. Jakinarazi errorea garatzaileei {url} helbidean. Errorearen mezua ondorengoa da: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1235,10 +1223,7 @@
                 "type": "String"            }
         }
     },
-    "searchMore": "Bilatu gehiago...",    "swipeRightToLeftToReply": "Herrestatu eskuin-ezker erantzuteko",    "noMoreChatsFound": "Ez da beste txatik aurkitu...",    "unread": "Irakurtzeke",    "space": "Gunea",    "goToSpace": "Joan {space} gunera",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "Markatu irakurri gabetzat",    "adminLevel": "{level} - Administratzailea",    "@adminLevel": {
+    "searchMore": "Bilatu gehiago...",    "swipeRightToLeftToReply": "Herrestatu eskuin-ezker erantzuteko",    "noMoreChatsFound": "Ez da beste txatik aurkitu...",    "unread": "Irakurtzeke",    "space": "Gunea",    "markAsUnread": "Markatu irakurri gabetzat",    "adminLevel": "{level} - Administratzailea",    "@adminLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1348,7 +1333,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Erregistroak",    "advancedConfigs": "Konfigurazio aurreratua",    "advancedConfigurations": "Konfigurazio aurreratua",    "federationBaseUrl": "Federatzeko URL oinarria",    "baseUrl": "URL oinarria",    "identityServer": "Identitate-zerbitzaria:",    "signIn": "Hasi saioa",    "createNewAccount": "Sortu kontu berria",    "signUpGreeting": "JuMiKK-Chat deszentralizatua da! Hautatu zure kontua zein zerbitzaritan sortu nahi duzun, eta hasi erabiltzen!",    "signInGreeting": "Baduzu dagoeneko Matrix kontu bat? Ongi etorri berriro ere! Hautatu zure zerbitzaria eta hasi saioa.",    "theProcessWasCanceled": "Eragiketa bertan behera utzi da.",    "join": "Batu",    "searchOrEnterHomeserverAddress": "Bilatu edo sartu zerbitzariaren helbidea",    "matrixId": "Matrix IDa",    "setPowerLevel": "Ezarri botere-maila",    "makeModerator": "Izendatu moderatzaile",    "makeAdmin": "Izendatu administrari",    "removeModeratorRights": "Kendu moderatzaile eskubideak",    "removeAdminRights": "Kendu administratzaile eskubideak",    "powerLevel": "Botere-maila",    "setPowerLevelDescription": "Botere-mailek zehazten dute kide batek zer egin dezakeen gela honetan, eta tartea 0tik 100era artekoa izan ohi da.",    "owner": "Jabea",    "mute": "Mututu",    "@mute": {
+    "logs": "Erregistroak",    "advancedConfigs": "Konfigurazio aurreratua",    "advancedConfigurations": "Konfigurazio aurreratua",    "federationBaseUrl": "Federatzeko URL oinarria",    "baseUrl": "URL oinarria",    "identityServer": "Identitate-zerbitzaria:",    "signIn": "Hasi saioa",    "createNewAccount": "Sortu kontu berria",    "signUpGreeting": "JuMiKK-Chat deszentralizatua da! Hautatu zure kontua zein zerbitzaritan sortu nahi duzun, eta hasi erabiltzen!",    "signInGreeting": "Baduzu dagoeneko Matrix kontu bat? Ongi etorri berriro ere! Hautatu zure zerbitzaria eta hasi saioa.",    "theProcessWasCanceled": "Eragiketa bertan behera utzi da.",    "searchOrEnterHomeserverAddress": "Bilatu edo sartu zerbitzariaren helbidea",    "matrixId": "Matrix IDa",    "setPowerLevel": "Ezarri botere-maila",    "makeModerator": "Izendatu moderatzaile",    "makeAdmin": "Izendatu administrari",    "removeModeratorRights": "Kendu moderatzaile eskubideak",    "removeAdminRights": "Kendu administratzaile eskubideak",    "powerLevel": "Botere-maila",    "setPowerLevelDescription": "Botere-mailek zehazten dute kide batek zer egin dezakeen gela honetan, eta tartea 0tik 100era artekoa izan ohi da.",    "owner": "Jabea",    "mute": "Mututu",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Sortu txat berria",    "reset": "Berrezarri",    "supportFluffyChat": "Eman babesa JuMiKK-Chat-i",    "support": "Lagundu",    "setLowPriority": "Ezarri lehentasun baxua",    "unsetLowPriority": "Kendu lehentasun baxua",    "playSoundOnNotification": "Jo soinua jakinarazpenekin",    "createNewTag": "Sortu etiketa berria",    "tagName": "Etiketaren izena",    "addTag": "Gehitu etiketa",    "removeTag": "Kendu etiketa",    "discardEdits": "Gorde gabeko aldaketak daude. Baztertu nahi dituzu?",    "@discardEdits": {
         "type": "String",        "placeholders": {}

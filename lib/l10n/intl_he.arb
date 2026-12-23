@@ -293,9 +293,6 @@
     "devices": "התקנים",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "צ'אטים ישירים",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "downloadFile": "הורד קובץ",    "@downloadFile": {
         "type": "String",        "placeholders": {}
     },
@@ -330,9 +327,6 @@
         "type": "String",        "placeholders": {}
     },
     "fromTheInvitation": "מההזמנה",    "@fromTheInvitation": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "הקבוצה ציבורית",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "קבוצה עם {displayname}",    "@groupWith": {
@@ -857,9 +851,6 @@
         "type": "String",        "placeholders": {}
     },
     "@reportMessage": {
-        "type": "String",        "placeholders": {}
-    },
-    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "@userLevel": {

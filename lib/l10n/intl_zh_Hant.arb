@@ -286,9 +286,6 @@
     "devices": "裝置",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "直接傳訊",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "顯示名稱已被變更",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -359,9 +356,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "群組",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "群組是公開的",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "群組",    "@groups": {
@@ -787,9 +781,6 @@
     "unblockDevice": "解除鎖定裝置",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "未知裝置",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "未知的加密演算法",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -984,7 +975,7 @@
                 "type": "String"            }
         }
     },
-    "commandHint_hug": "傳送一個擁抱表情",    "replace": "取代",    "commandHint_googly": "傳送一些瞪眼表情",    "importNow": "立即匯入",    "blockListDescription": "你可以封鎖打擾你的使用者。你不會再收到任何從已封鎖使用者發來的訊息或聊天室邀請。",    "blockedUsers": "已封鎖的使用者",    "block": "封鎖",    "discover": "發現",    "sender": "傳送者",    "blockUsername": "無視使用者名稱",    "noBackupWarning": "警告！如果不啟用聊天室備份，您將失去對加密訊息的訪問。強烈建議在登出前先啟用聊天室備份。",    "addChatOrSubSpace": "新增聊天室或子空間",    "thisDevice": "這個裝置：",    "commandHint_markasdm": "將給定的 Matrix ID 標示為直接訊息房間",    "commandHint_html": "傳送 HTML 格式的文字",    "@commandHint_html": {
+    "commandHint_hug": "傳送一個擁抱表情",    "replace": "取代",    "commandHint_googly": "傳送一些瞪眼表情",    "importNow": "立即匯入",    "blockListDescription": "你可以封鎖打擾你的使用者。你不會再收到任何從已封鎖使用者發來的訊息或聊天室邀請。",    "blockedUsers": "已封鎖的使用者",    "block": "封鎖",    "discover": "發現",    "sender": "傳送者",    "blockUsername": "無視使用者名稱",    "noBackupWarning": "警告！如果不啟用聊天室備份，您將失去對加密訊息的訪問。強烈建議在登出前先啟用聊天室備份。",    "thisDevice": "這個裝置：",    "commandHint_markasdm": "將給定的 Matrix ID 標示為直接訊息房間",    "commandHint_html": "傳送 HTML 格式的文字",    "@commandHint_html": {
         "type": "String",        "description": "Usage hint for the command /html"    },
     "commandHint_send": "傳送文字",    "@commandHint_send": {
         "type": "String",        "description": "Usage hint for the command /send"    },
@@ -1058,7 +1049,7 @@
                 "type": "String"            }
         }
     },
-    "user": "使用者",    "custom": "自訂",    "setColorTheme": "設定主題顏色：",    "makeAdminDescription": "一旦您讓這個使用者成為管理員，您可能無法撤銷此操作，因為他們將擁有與您相同的權限。",    "createGroupAndInviteUsers": "建立群組並邀請使用者",    "groupCanBeFoundViaSearch": "可以透過搜尋找到群組",    "pleaseEnterYourCurrentPassword": "請輸入您當前的密碼",    "createGroup": "建立群組",    "shareLocation": "分享位置",    "@shareLocation": {
+    "user": "使用者",    "custom": "自訂",    "setColorTheme": "設定主題顏色：",    "makeAdminDescription": "一旦您讓這個使用者成為管理員，您可能無法撤銷此操作，因為他們將擁有與您相同的權限。",    "pleaseEnterYourCurrentPassword": "請輸入您當前的密碼",    "createGroup": "建立群組",    "shareLocation": "分享位置",    "@shareLocation": {
         "type": "String",        "placeholders": {}
     },
     "redactMessageDescription": "該訊息將對此對話中的所有參與者收回。這不能被反悔。",    "removeFromBundle": "從此套組中移除",    "jump": "跳轉",    "commandHint_unignore": "取消無視已提供的 Matrix ID",    "commandHint_markasgroup": "標示為群組",    "commandHint_me": "描述自己",    "@commandHint_me": {
@@ -1159,9 +1150,6 @@
     "removeYourAvatar": "移除您的頭像",    "@removeYourAvatar": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "空間是公開的",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "reactedWith": "{sender} 以 {reaction} 回應",    "@reactedWith": {
         "type": "String",        "placeholders": {
             "sender": {
@@ -1221,10 +1209,7 @@
                 "type": "String"            }
         }
     },
-    "searchMore": "搜尋更多......",    "gallery": "畫廊",    "sendReadReceiptsDescription": "聊天室中的其他參與者可以看到您已讀取一條訊息。",    "formattedMessages": "格式化訊息",    "goToSpace": "前往空間：{space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "標示為未讀",    "noDatabaseEncryption": "此平台不支援資料庫加密",    "openGallery": "開啟畫廊",    "markAsRead": "標示為已讀",    "reportUser": "舉報使用者",    "unsupportedAndroidVersionLong": "此功能需要較新的 Android 版本。請檢查更新或 Lineage OS 支持。",    "usersMustKnock": "使用者必須敲門",    "knock": "敲門",    "whyIsThisMessageEncrypted": "為什麼這條訊息無法讀取？",    "noKeyForThisMessage": "如果訊息是在您登入此裝置之前傳送的，就可能會發生這種情況。\n\n也有可能是傳送者已經封鎖了您的裝置，或者網絡連接出了問題。\n\n如果您能在另一個會話中讀取該訊息，那麼您可以從中轉移訊息！前往設定 > 裝置，並確保您的裝置已相互驗證。當您下次打開房間且兩個會話都在前景時，密鑰將自動傳輸。\n\n不想在登出或切換裝置時丟失密鑰？請確保您已在設定中啟用了聊天室備份。",    "newSpaceDescription": "空間允許您整合您的聊天室並建立私人或公開社群。",    "invalidInput": "無效的輸入！",    "verifyOtherUser": "🔐 驗證其他使用者",    "verifyOtherUserDescription": "如果您驗證了另一個使用者，您可以確定您真正與誰通信。💪\n\n當您開始驗證時，您和另一個使用者將在應用程式中看到一個彈出視窗。在那裡，您將看到一系列的表情符號或數字，您需要相互比較。\n\n最好的方式是見面或開始視訊通話。👭",    "requestedKeyVerification": "{sender} 請求了密鑰驗證",    "@requestedKeyVerification": {
+    "searchMore": "搜尋更多......",    "gallery": "畫廊",    "sendReadReceiptsDescription": "聊天室中的其他參與者可以看到您已讀取一條訊息。",    "formattedMessages": "格式化訊息",    "markAsUnread": "標示為未讀",    "noDatabaseEncryption": "此平台不支援資料庫加密",    "openGallery": "開啟畫廊",    "markAsRead": "標示為已讀",    "reportUser": "舉報使用者",    "unsupportedAndroidVersionLong": "此功能需要較新的 Android 版本。請檢查更新或 Lineage OS 支持。",    "usersMustKnock": "使用者必須敲門",    "knock": "敲門",    "whyIsThisMessageEncrypted": "為什麼這條訊息無法讀取？",    "noKeyForThisMessage": "如果訊息是在您登入此裝置之前傳送的，就可能會發生這種情況。\n\n也有可能是傳送者已經封鎖了您的裝置，或者網絡連接出了問題。\n\n如果您能在另一個會話中讀取該訊息，那麼您可以從中轉移訊息！前往設定 > 裝置，並確保您的裝置已相互驗證。當您下次打開房間且兩個會話都在前景時，密鑰將自動傳輸。\n\n不想在登出或切換裝置時丟失密鑰？請確保您已在設定中啟用了聊天室備份。",    "newSpaceDescription": "空間允許您整合您的聊天室並建立私人或公開社群。",    "invalidInput": "無效的輸入！",    "verifyOtherUser": "🔐 驗證其他使用者",    "verifyOtherUserDescription": "如果您驗證了另一個使用者，您可以確定您真正與誰通信。💪\n\n當您開始驗證時，您和另一個使用者將在應用程式中看到一個彈出視窗。在那裡，您將看到一系列的表情符號或數字，您需要相互比較。\n\n最好的方式是見面或開始視訊通話。👭",    "requestedKeyVerification": "{sender} 請求了密鑰驗證",    "@requestedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }

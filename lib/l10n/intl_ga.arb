@@ -68,9 +68,6 @@
     "participant": "Rannpháirtí",    "@participant": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Comhráite Díreacha",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "deleteMessage": "Scrios an teachtaireacht",    "@deleteMessage": {
         "type": "String",        "placeholders": {}
     },
@@ -299,9 +296,6 @@
                 "type": "String"            }
         }
     },
-    "groupIsPublic": "Tá an grúpa poiblí",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "fromTheInvitation": "Ón gcuireadh",    "@fromTheInvitation": {
         "type": "String",        "placeholders": {}
     },
@@ -466,9 +460,6 @@
         "type": "String",        "placeholders": {}
     },
     "hideUnknownEvents": "Folaigh imeachtaí anaithnide",    "@hideUnknownEvents": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Gléas anaithnid",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "theyMatch": "Tá siad céanna",    "@theyMatch": {
@@ -1002,9 +993,6 @@
                 "type": "String"            }
         }
     },
-    "spaceIsPublic": "Tá an spás poiblí",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "sentAnAudio": "🎤 sheol {username} fuaim",    "@sentAnAudio": {
         "type": "String",        "placeholders": {
             "username": {
@@ -1035,7 +1023,7 @@
                 "type": "String"            }
         }
     },
-    "editBundlesForAccount": "Cuir cuachta in eagar don chuntas seo",    "globalChatId": "Aitheantas comhrá domhanda",    "sender": "Seoltóir",    "noOneCanJoin": "Ní féidir le duine ar bith páirt a ghlacadh",    "noOtherDevicesFound": "Níor aimsíodh aon ghléas eile",    "inviteGroupChat": "📨 Cuireadh chuig comhrá grúpa",    "knocking": "Cnagadh",    "addChatOrSubSpace": "Cuir comhrá nó fo-spás leis",    "thisDevice": "An gléas seo:",    "formattedMessages": "Teachtaireachtaí formáidithe",    "verifyOtherDevice": "🔐 Fíoraigh gléas eile",    "commandHint_ignore": "Déan neamhaird d'aitheantas na maitríse sonraithe",    "completedKeyVerification": "{sender} fíorú eochair críochnaithe",    "@completedKeyVerification": {
+    "editBundlesForAccount": "Cuir cuachta in eagar don chuntas seo",    "globalChatId": "Aitheantas comhrá domhanda",    "sender": "Seoltóir",    "noOneCanJoin": "Ní féidir le duine ar bith páirt a ghlacadh",    "noOtherDevicesFound": "Níor aimsíodh aon ghléas eile",    "inviteGroupChat": "📨 Cuireadh chuig comhrá grúpa",    "knocking": "Cnagadh",    "thisDevice": "An gléas seo:",    "formattedMessages": "Teachtaireachtaí formáidithe",    "verifyOtherDevice": "🔐 Fíoraigh gléas eile",    "commandHint_ignore": "Déan neamhaird d'aitheantas na maitríse sonraithe",    "completedKeyVerification": "{sender} fíorú eochair críochnaithe",    "@completedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1075,7 +1063,7 @@
                 "type": "String"            }
         }
     },
-    "commandHint_markasgroup": "Marcáil mar ghrúpa",    "newSpace": "Spás nua",    "confirmMatrixId": "Deimhnigh d’ID Maitrís chun do chuntas a scriosadh.",    "confirmEventUnpin": "An bhfuil tú cinnte an t-imeacht a dhíphionnáil go buan?",    "hugContent": "Tugann {senderName} barróg duit",    "@hugContent": {
+    "commandHint_markasgroup": "Marcáil mar ghrúpa",    "newSpace": "Spás nua",    "confirmMatrixId": "Deimhnigh d’ID Maitrís chun do chuntas a scriosadh.",    "confirmEventUnpin": "An bhfuil tú cinnte gur mian leat an imeacht a dhíphionáil go buan?",    "hugContent": "Tugann {senderName} barróg duit",    "@hugContent": {
         "type": "String",        "placeholders": {
             "senderName": {
                 "type": "String"            }
@@ -1117,7 +1105,7 @@
                 "type": "String"            }
         }
     },
-    "searchChatsRooms": "Cuardaigh #chats, @users...",    "createGroupAndInviteUsers": "Cruthaigh grúpa agus tabhair cuireadh d'úsáideoirí",    "groupCanBeFoundViaSearch": "Is féidir teacht ar ghrúpa trí chuardach",    "wrongRecoveryKey": "Tá brón orm... Ní cosúil gurb é seo an eochair aisghabhála ceart.",    "databaseMigrationBody": "Fan, le do thoil. B'fhéidir go dtógfaidh sé seo nóiméad.",    "select": "Roghnaigh",    "passwordsDoNotMatch": "Ní mheaitseálann pasfhocail",    "searchIn": "Cuardaigh i gcomhrá \"{chat}\"...",    "@searchIn": {
+    "searchChatsRooms": "Cuardaigh #chats, @users...",    "wrongRecoveryKey": "Tá brón orm... Ní cosúil gurb é seo an eochair aisghabhála ceart.",    "databaseMigrationBody": "Fan, le do thoil. B'fhéidir go dtógfaidh sé seo nóiméad.",    "select": "Roghnaigh",    "passwordsDoNotMatch": "Ní mheaitseálann pasfhocail",    "searchIn": "Cuardaigh i gcomhrá \"{chat}\"...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1151,10 +1139,7 @@
                 "type": "String"            }
         }
     },
-    "commandHint_unignore": "Unignore an ID maitrís tugtha",    "goToSpace": "Téigh go dtí an spás: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "Marcáil mar gan léamh",    "moderatorLevel": "{level} - Modhnóir",    "@moderatorLevel": {
+    "commandHint_unignore": "Unignore an ID maitrís tugtha",    "markAsUnread": "Marcáil mar gan léamh",    "moderatorLevel": "{level} - Modhnóir",    "@moderatorLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1354,7 +1339,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Logaí",    "advancedConfigs": "Cumraíochtaí Ardleibhéil",    "advancedConfigurations": "Cumraíochtaí ardleibhéil",    "signIn": "Sínigh isteach",    "createNewAccount": "Cruthaigh cuntas nua",    "signUpGreeting": "Tá JuMiKK-Chat díláraithe! Roghnaigh freastalaí inar mian leat do chuntas a chruthú agus déanaimis é!",    "signInGreeting": "An bhfuil cuntas agat i Matrix cheana féin? Fáilte ar ais! Roghnaigh do fhreastalaí baile agus sínigh isteach.",    "theProcessWasCanceled": "Cuireadh an próiseas ar ceal.",    "join": "Téigh i",    "searchOrEnterHomeserverAddress": "Cuardaigh nó cuir isteach seoladh an fhreastalaí baile",    "matrixId": "Aitheantas Maitrís",    "setPowerLevel": "Socraigh leibhéal cumhachta",    "makeModerator": "Déan modhnóir",    "makeAdmin": "Déan riarthóir",    "removeModeratorRights": "Bain cearta an mhodhnóra",    "removeAdminRights": "Bain cearta riarthóra",    "powerLevel": "Leibhéal cumhachta",    "setPowerLevelDescription": "Sainmhíníonn leibhéil chumhachta cad a cheadaítear do bhall a dhéanamh sa seomra seo agus is gnách go mbíonn siad idir 0 agus 100.",    "owner": "Úinéir",    "mute": "Balbhaigh",    "@mute": {
+    "logs": "Logaí",    "advancedConfigs": "Cumraíochtaí Ardleibhéil",    "advancedConfigurations": "Cumraíochtaí ardleibhéil",    "signIn": "Sínigh isteach",    "createNewAccount": "Cruthaigh cuntas nua",    "signUpGreeting": "Tá JuMiKK-Chat díláraithe! Roghnaigh freastalaí inar mian leat do chuntas a chruthú agus déanaimis é!",    "signInGreeting": "An bhfuil cuntas agat i Matrix cheana féin? Fáilte ar ais! Roghnaigh do fhreastalaí baile agus sínigh isteach.",    "theProcessWasCanceled": "Cuireadh an próiseas ar ceal.",    "searchOrEnterHomeserverAddress": "Cuardaigh nó cuir isteach seoladh an fhreastalaí baile",    "matrixId": "Aitheantas Maitrís",    "setPowerLevel": "Socraigh leibhéal cumhachta",    "makeModerator": "Déan modhnóir",    "makeAdmin": "Déan riarthóir",    "removeModeratorRights": "Bain cearta an mhodhnóra",    "removeAdminRights": "Bain cearta riarthóra",    "powerLevel": "Leibhéal cumhachta",    "setPowerLevelDescription": "Sainmhíníonn leibhéil chumhachta cad a cheadaítear do bhall a dhéanamh sa seomra seo agus is gnách go mbíonn siad idir 0 agus 100.",    "owner": "Úinéir",    "mute": "Balbhaigh",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Cruthaigh comhrá nua",    "reset": "Athshocraigh",    "supportFluffyChat": "Tacaigh le JuMiKK-Chat",    "support": "Tacaíocht",    "setLowPriority": "Socraigh tosaíocht íseal",    "unsetLowPriority": "Díshuiteáil tosaíocht íseal",    "playSoundOnNotification": "Seinn fuaim ar fhógra",    "addTag": "Cuir clib leis",    "removeTag": "Bain an chlib",    "tagName": "Ainm an chlib",    "createNewTag": "Cruthaigh clib nua",    "discardEdits": "Tá athruithe neamhshábháilte agat. Ar mhaith leat do chuid eagarthóireachtaí a chaitheamh amach?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1541,6 +1526,38 @@
                 "type": "String"            },
             "nameOrAlias": {
                 "type": "String"            }
+        }
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "Chuir {username} tús le pobalbhreith",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "Vótáil {username} i bpobalbhreith",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "Cuir leis",    "willBeCreatedInSpace": "Cruthófar sa spás {space} é.",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "Grúpa nua",    "countUsersSelected": "{count} úsáideoir roghnaithe.",    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"            }
         }
     }
 }

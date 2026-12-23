@@ -266,9 +266,6 @@
     "devices": "Enheter",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Direkt chatt",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Visningsnamn har ändrats",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -336,9 +333,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupp",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Gruppen är publik",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupper",    "@groups": {
@@ -761,9 +755,6 @@
     "unblockDevice": "Avblockera enhet",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Okänd enhet",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Okänd krypteringsalgoritm",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -999,9 +990,6 @@
     "spaceName": "Utrymmes namn",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Utrymme är publikt",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "shareLocation": "Dela plats",    "@shareLocation": {
         "type": "String",        "placeholders": {}
     },
@@ -1154,7 +1142,7 @@
     "sendTypingNotifications": "Skicka skrivnotifikationer",    "inviteGroupChat": "📨 Gruppchattsinbjudan",    "importEmojis": "Importera emojier",    "noChatDescriptionYet": "Ingen chatt-beskrivning än.",    "learnMore": "Lär dig mer",    "notAnImage": "Inte en bildfil.",    "chatDescriptionHasBeenChanged": "Chattbeskrivningen ändrades",    "roomUpgradeDescription": "Chatten kommer då att återskapas med den nya rumversionen. Alla medlemmar kommer bli påminda om att de måste byta till den nya chatten. Du kan läsa mer om rumversioner på https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Vänligen ange ett nummer större än 0",    "jump": "Hoppa",    "shareInviteLink": "Dela inbjudningslänk",    "emoteKeyboardNoRecents": "Nyligen använda emotes kommer dyka upp här…",    "@emoteKeyboardNoRecents": {
         "type": "String",        "placeholders": {}
     },
-    "replace": "Ersätt",    "createGroup": "Skapa grupp",    "kickUserDescription": "Användaren sparkas ut ur chatten men bannlyses inte. I offentliga chattar kan användaren gå med igen när som helst.",    "importNow": "Importera nu",    "invite": "Bjud in",    "blockListDescription": "Du kan blockera användare som stör dig. Du kommer inte få några meddelanden eller rum-inbjudningar från användarna på din personliga blocklista.",    "createGroupAndInviteUsers": "Skapa en grupp och bjud in användare",    "initAppError": "Ett problem skedde när appen initierades",    "thisDevice": "Denna enhet:",    "publicSpaces": "Offentliga utrymmen",    "blockedUsers": "Blockerade användare",    "passwordIsWrong": "Det angivna lösenordet är fel",    "pleaseEnterYourCurrentPassword": "Vänligen skriv ditt nuvarande lösenord",    "groupCanBeFoundViaSearch": "Gruppen kan hittas genom sökning",    "noUsersFoundWithQuery": "Tyvärr kunde ingen användare hittas med ”{query}”. Vänligen kontrollera om du gjort ett stavfel.",    "@noUsersFoundWithQuery": {
+    "replace": "Ersätt",    "createGroup": "Skapa grupp",    "kickUserDescription": "Användaren sparkas ut ur chatten men bannlyses inte. I offentliga chattar kan användaren gå med igen när som helst.",    "importNow": "Importera nu",    "invite": "Bjud in",    "blockListDescription": "Du kan blockera användare som stör dig. Du kommer inte få några meddelanden eller rum-inbjudningar från användarna på din personliga blocklista.",    "initAppError": "Ett problem skedde när appen initierades",    "thisDevice": "Denna enhet:",    "publicSpaces": "Offentliga utrymmen",    "blockedUsers": "Blockerade användare",    "passwordIsWrong": "Det angivna lösenordet är fel",    "pleaseEnterYourCurrentPassword": "Vänligen skriv ditt nuvarande lösenord",    "noUsersFoundWithQuery": "Tyvärr kunde ingen användare hittas med ”{query}”. Vänligen kontrollera om du gjort ett stavfel.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
@@ -1168,7 +1156,7 @@
                 "type": "String"            }
         }
     },
-    "pleaseChooseAStrongPassword": "Vänligen välj ett starkt lösenord",    "blockUsername": "Ignorera användarnamn",    "addChatOrSubSpace": "Lägg till chatt eller underutrymme",    "groupName": "Gruppnamn",    "leaveEmptyToClearStatus": "Lämna tom för att ta bort din status.",    "joinSpace": "Gå med i utrymme",    "searchForUsers": "Sök efter @användare…",    "restoreSessionBody": "Appen försöker nu få tillbaks din session från backupen. Vänligen rapportera detta problem till utvecklarna här: {url}. Felmeddelandet är: {error}",    "@restoreSessionBody": {
+    "pleaseChooseAStrongPassword": "Vänligen välj ett starkt lösenord",    "blockUsername": "Ignorera användarnamn",    "groupName": "Gruppnamn",    "leaveEmptyToClearStatus": "Lämna tom för att ta bort din status.",    "joinSpace": "Gå med i utrymme",    "searchForUsers": "Sök efter @användare…",    "restoreSessionBody": "Appen försöker nu få tillbaks din session från backupen. Vänligen rapportera detta problem till utvecklarna här: {url}. Felmeddelandet är: {error}",    "@restoreSessionBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1259,9 +1247,6 @@
     "noDatabaseEncryption": "Databaskryptering stöds inte på denna platform",    "thereAreCountUsersBlocked": "Just nu är {count} användare blockade.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
     },
-    "goToSpace": "Gå till utrymme:{space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
     "markAsUnread": "Markera oläst",    "userLevel": "{level} - Användare",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
@@ -1339,7 +1324,7 @@
                 "type": "String"            }
         }
     },
-    "federationBaseUrl": "Federation-bas-URL",    "clientWellKnownInformation": "Information om klienten:",    "baseUrl": "Bas-URL",    "identityServer": "Identitetsserver:",    "advancedConfigs": "Avancerad konfiguration",    "advancedConfigurations": "Avancerade konfigurationer",    "signUpGreeting": "JuMiKK-Chat är decentraliserad! Välj en server där du vill skapa ditt konto och kom igång!",    "signInGreeting": "Har du redan ett konto i Matrix? Välkommen tillbaka! Välj din hemserver och logga in.",    "theProcessWasCanceled": "Processen blev avbruten.",    "join": "Gå med",    "searchOrEnterHomeserverAddress": "Sök eller ange hemserver-adress",    "matrixId": "Matrix-ID",    "setPowerLevel": "Ange styrkenivå",    "makeModerator": "Gör till moderator",    "makeAdmin": "Gör till admin",    "removeModeratorRights": "Ta bort moderator-rättigheter",    "removeAdminRights": "Ta bort admin-rättigheter",    "powerLevel": "Styrkenivå",    "setPowerLevelDescription": "Styrkenivåer avgör vad en medlem är tillåten att göra i rummet och är oftast mellan 0 till 100.",    "owner": "Ägare",    "mute": "Tysta",    "@mute": {
+    "federationBaseUrl": "Federation-bas-URL",    "clientWellKnownInformation": "Information om klienten:",    "baseUrl": "Bas-URL",    "identityServer": "Identitetsserver:",    "advancedConfigs": "Avancerad konfiguration",    "advancedConfigurations": "Avancerade konfigurationer",    "signUpGreeting": "JuMiKK-Chat är decentraliserad! Välj en server där du vill skapa ditt konto och kom igång!",    "signInGreeting": "Har du redan ett konto i Matrix? Välkommen tillbaka! Välj din hemserver och logga in.",    "theProcessWasCanceled": "Processen blev avbruten.",    "searchOrEnterHomeserverAddress": "Sök eller ange hemserver-adress",    "matrixId": "Matrix-ID",    "setPowerLevel": "Ange styrkenivå",    "makeModerator": "Gör till moderator",    "makeAdmin": "Gör till admin",    "removeModeratorRights": "Ta bort moderator-rättigheter",    "removeAdminRights": "Ta bort admin-rättigheter",    "powerLevel": "Styrkenivå",    "setPowerLevelDescription": "Styrkenivåer avgör vad en medlem är tillåten att göra i rummet och är oftast mellan 0 till 100.",    "owner": "Ägare",    "mute": "Tysta",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Skapa ny chatt",    "reset": "Återställ",    "supportFluffyChat": "Stöd JuMiKK-Chat",    "support": "Stöd",    "setLowPriority": "Sätt låg prioritet",    "unsetLowPriority": "Ta bort låg prioritet",    "playSoundOnNotification": "Spela ljud vid notis",    "addTag": "Lägg till tagg",    "removeTag": "Ta bort tagg",    "tagName": "Taggnamn",    "createNewTag": "Skapa ny tagg",    "hideRoomsInSpaces": "Dölj rum som är i en plats",    "possibleByYou": "Denna utgåva var endast möjlig tack vare ditt stöd. JuMiKK-Chat behålls gratis, öppen källkod, och helt gemenskapsdriven.",    "showThumbnailsInTimeline": "Visa förhandsvisning av bilder och videor",    "appSubtitle": "Säker [matrix]-kommunikation",    "appDescription": "Kommunicera krypterat över det decentraliserade [matrix]-nätverket på ett enkelt och tillgängligt sätt för alla.",    "interactiveVerification": "Interaktiv verifikation",    "interactiveVerificationDescription": "Om ni är nära varandra eller kommunicerar genom en säker kanal kan nu verifiera alla enheter samtidigt genom att jämföra ett säkerhetsnummer eller emojis.",    "countUnverifiedDevices": "{count} overifierade enheter i chatten.",    "@countUnverifiedDevices": {
         "type": "int",        "placeholders": {

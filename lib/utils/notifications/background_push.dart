@@ -11,23 +11,22 @@ import 'dart:io';
 import 'dart:isolate';
 import 'dart:ui';
 
-//<GOOGLE_SERVICES>import 'package:fcm_shared_isolate/fcm_shared_isolate.dart';
+import 'package:fluffychat/config/app_config.dart';
+import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/main.dart';
-import 'package:fluffychat/utils/notification_background_handler.dart';
-import 'package:fluffychat/utils/push_helper.dart';
+import 'package:fluffychat/utils/notifications/fcm.dart';
+import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
+import 'package:fluffychat/utils/notifications/push_helper.dart';
+import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:fluffychat/widgets/fluffy_chat_app.dart';
+import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 import 'package:unifiedpush/unifiedpush.dart';
 import 'package:unifiedpush_ui/unifiedpush_ui.dart';
-
-import '../config/app_config.dart';
-import '../config/setting_keys.dart';
-import '../widgets/matrix.dart';
-import 'platform_infos.dart';
 
 class BackgroundPush {
   static BackgroundPush? _instance;
@@ -54,16 +53,15 @@ class BackgroundPush {
   }
 
   final pendingTests = <String, Completer<void>>{};
-  bool firebaseEnabled = false;
+  bool firebaseEnabled = fcmEnabled;
 
-  //<GOOGLE_SERVICES>final firebase = FcmSharedIsolate();
+  final firebase = FcmSharedIsolate();
 
   DateTime? lastReceivedPush;
 
   bool upAction = false;
 
   Future<void> _init() async {
-    //<GOOGLE_SERVICES>firebaseEnabled = true;
     try {
       mainIsolateReceivePort?.listen((message) async {
         try {
@@ -97,10 +95,15 @@ class BackgroundPush {
           }
         });
       }
+      await loadLocale();
       await _flutterLocalNotificationsPlugin.initialize(
-        settings: const InitializationSettings(
-          android: AndroidInitializationSettings('notifications_icon'),
-          iOS: DarwinInitializationSettings(),
+        settings: InitializationSettings(
+          android: const AndroidInitializationSettings('notifications_icon'),
+          iOS: DarwinInitializationSettings(
+            notificationCategories: [
+              messageNotificationCategory(l10n!, foreground: true),
+            ],
+          ),
         ),
         onDidReceiveNotificationResponse: (response) => notificationTap(
           response,
@@ -111,17 +114,17 @@ class BackgroundPush {
         onDidReceiveBackgroundNotificationResponse: notificationTapBackground,
       );
       Logs().v('Flutter Local Notifications initialized');
-      //<GOOGLE_SERVICES>firebase.setListeners(
-      //<GOOGLE_SERVICES>  onMessage: (message) => pushHelper(
-      //<GOOGLE_SERVICES>    PushNotification.fromJson(
-      //<GOOGLE_SERVICES>       message.tryGetMap<String, Object>('data') ?? message,
-      //<GOOGLE_SERVICES>    ),
-      //<GOOGLE_SERVICES>    clients: clients,
-      //<GOOGLE_SERVICES>    l10n: l10n,
-      //<GOOGLE_SERVICES>    activeRoomId: matrix?.activeRoomId,
-      //<GOOGLE_SERVICES>    flutterLocalNotificationsPlugin: _flutterLocalNotificationsPlugin,
-      //<GOOGLE_SERVICES>  ),
-      //<GOOGLE_SERVICES>);
+      firebase.setListeners(
+        onMessage: (message) => pushHelper(
+          PushNotification.fromJson(
+            message.tryGetMap<String, Object>('data') ?? message,
+          ),
+          clients: clients,
+          l10n: l10n,
+          activeRoomId: matrix?.activeRoomId,
+          flutterLocalNotificationsPlugin: _flutterLocalNotificationsPlugin,
+        ),
+      );
       if (Platform.isAndroid) {
         await UnifiedPush.initialize(
           onNewEndpoint: _newUpEndpoint,
@@ -162,14 +165,18 @@ class BackgroundPush {
     String? token,
   }) async {
     if (PlatformInfos.isIOS) {
-      //<GOOGLE_SERVICES>await firebase.requestPermission();
+      await firebase.requestPermission();
     }
     if (PlatformInfos.isAndroid && !isIntegrationTest) {
-      _flutterLocalNotificationsPlugin
+      final androidPlugin = _flutterLocalNotificationsPlugin
           .resolvePlatformSpecificImplementation<
             AndroidFlutterLocalNotificationsPlugin
-          >()
-          ?.requestNotificationsPermission();
+          >();
+      androidPlugin?.requestNotificationsPermission();
+      // Remove legacy per-room channels, which were never posted to:
+      for (final groupId in ['directChats', 'groupChats']) {
+        androidPlugin?.deleteNotificationChannelGroup(groupId: groupId);
+      }
     }
     final appDisplayName = PlatformInfos.appDisplayName;
 
@@ -200,7 +207,6 @@ class BackgroundPush {
           currentPusher.kind == 'http' &&
           currentPusher.appId == thisAppId &&
           currentPusher.appDisplayName == appDisplayName &&
-          currentPusher.deviceDisplayName == client.deviceName &&
           currentPusher.lang == 'en' &&
           currentPusher.data.url.toString() == gatewayUrl &&
           currentPusher.data.format ==
@@ -345,13 +351,13 @@ class BackgroundPush {
     }
     if (_fcmToken?.isEmpty ?? true) {
       if (PlatformInfos.isIOS) {
-        //<GOOGLE_SERVICES>await firebase.requestPermission();
+        await firebase.requestPermission();
       }
       const max = 5;
       for (var i = 0; i < max; i++) {
         try {
           await Future.delayed(const Duration(seconds: 1));
-          //<GOOGLE_SERVICES>_fcmToken = await firebase.getToken();
+          _fcmToken = await firebase.getToken();
           if (_fcmToken != null) break;
         } catch (e, s) {
           Logs().w(

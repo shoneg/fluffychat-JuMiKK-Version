@@ -1,1 +1,1 @@
-Many fixes under the hood, call improvements and automatic recovery from database corruptions.
+Tree view for spaces and a lot of bug fixes and performance improvements.

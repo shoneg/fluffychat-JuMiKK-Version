@@ -262,9 +262,6 @@
     "devices": "Dispositius",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Xats directes",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Ha canviat l'àlies",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -323,9 +320,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grup",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "El grup és públic",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "Grup amb {displayname}",    "@groupWith": {
@@ -717,9 +711,6 @@
     "unblockDevice": "Desbloqueja dispositiu",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Dispositiu desconegut",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "L’algorisme de xifratge és desconegut",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -945,9 +936,6 @@
     "messages": "Missatges",    "@messages": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "L’espai és públic",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "scanQrCode": "Escaneja un codi QR",    "obtainingLocation": "S’està obtenint la ubicació…",    "@obtainingLocation": {
         "type": "String",        "placeholders": {}
     },
@@ -1154,7 +1142,7 @@
     "newSpace": "Espai nou",    "emojis": "Emojis",    "pleaseEnterYourPin": "Introdueix el teu pin",    "@pleaseEnterYourPin": {
         "type": "String",        "placeholders": {}
     },
-    "commandHint_googly": "Envia uns ulls curiosos",    "createGroup": "Crea un grup",    "time": "Temps",    "custom": "Personalitzat",    "noBackupWarning": "Compte! Si no actives la còpia de seguretat dels xats, perdràs accés als teus missatges xifrats. És molt recomanable activar-ho abans de tancar la sessió.",    "kickUserDescription": "Li usuàrïi ha estat expulsadi però no vetadi. Als xats públics, pot tornar-hi a entrar en qualsevol moment.",    "importNow": "Importa-ho ara",    "pinMessage": "Fixa a la sala",    "invite": "Convida",    "unsupportedAndroidVersionLong": "Aquesta funcionalitat només funciona amb versions d'Android més noves.",    "storeSecurlyOnThisDevice": "Desa de forma segura en aquest dispositiu",    "block": "Bloca",    "blockUsername": "Ignora aquesti usuàrïi",    "blockedUsers": "Usuàrïis blocadis",    "blockListDescription": "Pots bloquejar usuàrïis que et molestin. No rebràs missatges seus ni invitacions de part seva a cap sala.",    "pleaseChooseAStrongPassword": "Tria una contrasenya forta",    "groupName": "Nom del grup",    "createGroupAndInviteUsers": "Crea un grup i convida-hi usuàrïis",    "wrongRecoveryKey": "Malauradament, aquesta clau de recuperació no és la correcta.",    "sendReadReceiptsDescription": "Lis altris participants d'un xat poden veure quan has llegit un missatge.",    "yourGlobalUserIdIs": "La teva ID global és: ",    "commandHint_sendraw": "Envia un json pelat",    "databaseMigrationTitle": "La base de dades ha estat optimitzada",    "pleaseEnterYourCurrentPassword": "Fica la teva contrasenya actual",    "newPassword": "Contrasenya nova",    "restoreSessionBody": "L'aplicació provarà de restaurar la teva sessió des de la còpia de seguretat. Si us plau, comunica aquest error a l'equi pde desenvolupament a {url}. El missatge d'error és {error}",    "@restoreSessionBody": {
+    "commandHint_googly": "Envia uns ulls curiosos",    "createGroup": "Crea un grup",    "time": "Temps",    "custom": "Personalitzat",    "noBackupWarning": "Compte! Si no actives la còpia de seguretat dels xats, perdràs accés als teus missatges xifrats. És molt recomanable activar-ho abans de tancar la sessió.",    "kickUserDescription": "Li usuàrïi ha estat expulsadi però no vetadi. Als xats públics, pot tornar-hi a entrar en qualsevol moment.",    "importNow": "Importa-ho ara",    "pinMessage": "Fixa a la sala",    "invite": "Convida",    "unsupportedAndroidVersionLong": "Aquesta funcionalitat només funciona amb versions d'Android més noves.",    "storeSecurlyOnThisDevice": "Desa de forma segura en aquest dispositiu",    "block": "Bloca",    "blockUsername": "Ignora aquesti usuàrïi",    "blockedUsers": "Usuàrïis blocadis",    "blockListDescription": "Pots bloquejar usuàrïis que et molestin. No rebràs missatges seus ni invitacions de part seva a cap sala.",    "pleaseChooseAStrongPassword": "Tria una contrasenya forta",    "groupName": "Nom del grup",    "wrongRecoveryKey": "Malauradament, aquesta clau de recuperació no és la correcta.",    "sendReadReceiptsDescription": "Lis altris participants d'un xat poden veure quan has llegit un missatge.",    "yourGlobalUserIdIs": "La teva ID global és: ",    "commandHint_sendraw": "Envia un json pelat",    "databaseMigrationTitle": "La base de dades ha estat optimitzada",    "pleaseEnterYourCurrentPassword": "Fica la teva contrasenya actual",    "newPassword": "Contrasenya nova",    "restoreSessionBody": "L'aplicació provarà de restaurar la teva sessió des de la còpia de seguretat. Si us plau, comunica aquest error a l'equi pde desenvolupament a {url}. El missatge d'error és {error}",    "@restoreSessionBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1168,7 +1156,7 @@
                 "type": "String"            }
         }
     },
-    "leaveEmptyToClearStatus": "Per esborrar el teu estat, deixa-ho en blanc.",    "select": "Tria",    "searchForUsers": "Cerca @usuariïs...",    "addChatOrSubSpace": "Afegeix un xat o un subespai",    "sendReadReceipts": "Envia informes de tecleig",    "sendTypingNotificationsDescription": "Lis altris participants d'un xat poden veure quan estàs teclejant un missatge nou.",    "incomingMessages": "Missatge d'entrada",    "acceptedKeyVerification": "{sender} ha acceptat la verificació de claus",    "@acceptedKeyVerification": {
+    "leaveEmptyToClearStatus": "Per esborrar el teu estat, deixa-ho en blanc.",    "select": "Tria",    "searchForUsers": "Cerca @usuariïs...",    "sendReadReceipts": "Envia informes de tecleig",    "sendTypingNotificationsDescription": "Lis altris participants d'un xat poden veure quan estàs teclejant un missatge nou.",    "incomingMessages": "Missatge d'entrada",    "acceptedKeyVerification": "{sender} ha acceptat la verificació de claus",    "@acceptedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1192,7 +1180,7 @@
                 "type": "String"            }
         }
     },
-    "nothingFound": "No s'ha trobat res...",    "searchChatsRooms": "Cerca #sales, @usuariïs...",    "groupCanBeFoundViaSearch": "El grup es pot trobar per la cerca general",    "databaseMigrationBody": "Espereu un moment, si us plau.",    "passwordsDoNotMatch": "Les contrasenyes no coincideixen",    "passwordIsWrong": "La contrasenya introduïda és incorrecta",    "joinSpace": "Fica't a l'espai",    "publicSpaces": "Espais públics",    "thisDevice": "Aquest dispositiu:",    "sessionLostBody": "S'ha perdut la teva sessió. Si us plau, comunica aquest error a l'equip de desenvolupament a {url}. El missatge d'error és: {error}",    "@sessionLostBody": {
+    "nothingFound": "No s'ha trobat res...",    "searchChatsRooms": "Cerca #sales, @usuariïs...",    "databaseMigrationBody": "Espereu un moment, si us plau.",    "passwordsDoNotMatch": "Les contrasenyes no coincideixen",    "passwordIsWrong": "La contrasenya introduïda és incorrecta",    "joinSpace": "Fica't a l'espai",    "publicSpaces": "Espais públics",    "thisDevice": "Aquest dispositiu:",    "sessionLostBody": "S'ha perdut la teva sessió. Si us plau, comunica aquest error a l'equip de desenvolupament a {url}. El missatge d'error és: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1212,10 +1200,7 @@
                 "type": "String"            }
         }
     },
-    "stickers": "Enganxines",    "discover": "Descobreix",    "commandHint_ignore": "Ignora el compte de matrix especificat",    "commandHint_unignore": "Deixa d'ignorar el compt de matrix especificat",    "sendCanceled": "S'ha canceŀlat l'enviament",    "noChatsFoundHere": "Encara no hi ha xats. Obre una conversa amb algú picant al botó de sota. ⤵️",    "knock": "Pica",    "knocking": "S'està picant",    "goToSpace": "Ves a l'espai {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "adminLevel": "{level} - Admin",    "@adminLevel": {
+    "stickers": "Enganxines",    "discover": "Descobreix",    "commandHint_ignore": "Ignora el compte de matrix especificat",    "commandHint_unignore": "Deixa d'ignorar el compt de matrix especificat",    "sendCanceled": "S'ha canceŀlat l'enviament",    "noChatsFoundHere": "Encara no hi ha xats. Obre una conversa amb algú picant al botó de sota. ⤵️",    "knock": "Pica",    "knocking": "S'està picant",    "adminLevel": "{level} - Admin",    "@adminLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1348,6 +1333,6 @@
                 "type": "String"            }
         }
     },
-    "logs": "Registres",    "advancedConfigs": "Avançat",    "advancedConfigurations": "Configuracions avançades",    "signIn": "Obre sessió",    "createNewAccount": "Crea un compte nou",    "signUpGreeting": "El JuMiKK-Chat és descentralitzat! Tria un servidor on vulguis crear-t'hi un compte, i som-hi!",    "signInGreeting": "Si ja tens un compte a Matrix, benvingudi! Tria el teu servidor i inicia-hi sessió.",    "theProcessWasCanceled": "S'ha canceŀlat el procés.",    "join": "Entra",    "searchOrEnterHomeserverAddress": "Cerca o introdueix l'adreça del teu servidor",    "matrixId": "ID de Matrix",    "setPowerLevel": "Concedeix permisos",    "makeModerator": "Fes moderadori",    "makeAdmin": "Fes admin",    "removeModeratorRights": "Treu els drets de moderadori",    "removeAdminRights": "Treu els drets d'admin",    "powerLevel": "Nivell de permisos",    "setPowerLevelDescription": "Els nivells de permisos defineixen què pot fer uni membre d'aquesta sala, i es defineix per un número entre 0 i 100.",    "owner": "Propietàriï",    "mute": "Silencia",    "@mute": {
+    "logs": "Registres",    "advancedConfigs": "Avançat",    "advancedConfigurations": "Configuracions avançades",    "signIn": "Obre sessió",    "createNewAccount": "Crea un compte nou",    "signUpGreeting": "El JuMiKK-Chat és descentralitzat! Tria un servidor on vulguis crear-t'hi un compte, i som-hi!",    "signInGreeting": "Si ja tens un compte a Matrix, benvingudi! Tria el teu servidor i inicia-hi sessió.",    "theProcessWasCanceled": "S'ha canceŀlat el procés.",    "searchOrEnterHomeserverAddress": "Cerca o introdueix l'adreça del teu servidor",    "matrixId": "ID de Matrix",    "setPowerLevel": "Concedeix permisos",    "makeModerator": "Fes moderadori",    "makeAdmin": "Fes admin",    "removeModeratorRights": "Treu els drets de moderadori",    "removeAdminRights": "Treu els drets d'admin",    "powerLevel": "Nivell de permisos",    "setPowerLevelDescription": "Els nivells de permisos defineixen què pot fer uni membre d'aquesta sala, i es defineix per un número entre 0 i 100.",    "owner": "Propietàriï",    "mute": "Silencia",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Crea un nou xat",    "reset": "Reseteja",    "supportFluffyChat": "Dona suport a JuMiKK-Chat",    "support": "Aporta",    "setLowPriority": "Estableix una prioritat baixa",    "unsetLowPriority": "Restableix la prioritat",    "playSoundOnNotification": "Notificacions sonores"}

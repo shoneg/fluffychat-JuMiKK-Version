@@ -337,9 +337,6 @@
     "devices": "Uređaji",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Izravni chatovi",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Prikazno ime je promijenjeno",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -413,9 +410,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupiraj",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Grupa je javna",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupe",    "@groups": {
@@ -820,9 +814,6 @@
     "sourceCode": "Izvorni kȏd",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Prostor je javan",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Ime prostora",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -868,9 +859,6 @@
         }
     },
     "unblockDevice": "Deblokiraj uređaj",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Nepoznat uređaj",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Nepoznat algoritam šifriranja",    "@unknownEncryptionAlgorithm": {
@@ -1151,7 +1139,7 @@
                 "type": "String"            }
         }
     },
-    "pleaseEnterANumber": "Upiši broj veći od 0",    "pushNotificationsNotAvailable": "Automatsko slanje obavijesti nije dostupno",    "learnMore": "Saznaj više",    "createGroupAndInviteUsers": "Stvori grupu i pozovi korisnike",    "blockedUsers": "Blokirani korisnici",    "groupCanBeFoundViaSearch": "Grupa se može pronaći putem pretrage",    "block": "Blokiraj",    "yourGlobalUserIdIs": "Tvoj globalni korisnički ID je: ",    "commandHint_sendraw": "Pošalji neobrađeni json",    "wrongRecoveryKey": "Oprosti … čini se da ovo nije ispravan ključ za obnavljanje.",    "blockUsername": "Zanemari korisničko ime",    "groupName": "Ime grupe",    "databaseMigrationTitle": "Baza podataka je optimirana",    "searchChatsRooms": "Traži #chats, @users …",    "databaseMigrationBody": "Pričekaj. Ovo može potrajati.",    "formattedMessages": "Formatirane poruke",    "incomingMessages": "Dolazne poruke",    "passwordsDoNotMatch": "Lozinke se ne poklapaju",    "accessAndVisibility": "Pristup i vidljivost",    "customEmojisAndStickers": "Prilagođeni emojiji i naljepnice",    "customEmojisAndStickersBody": "Dodaj ili dijeli prilagođene emojije ili naljepnice koje se mogu koristiti u bilo kojem chatu.",    "accessAndVisibilityDescription": "Tko se smije pridružiti ovom chatu i kako se chat može otkriti.",    "stickers": "Naljepnice",    "discover": "Otkrij",    "formattedMessagesDescription": "Prikaži formatirani sadržaj poruke poput podebljanog teksta koristeći markdown.",    "nothingFound": "Ništa nije pronađeno...",    "select": "Odaberi",    "newPassword": "Nova lozinka",    "unbanUserDescription": "Korisnik će se ponovo moći pridružiti chatu ako pokuša.",    "publicSpaces": "Javni prostori",    "thisDevice": "Ovaj uređaj:",    "pleaseEnterYourCurrentPassword": "Upiši svoju trenutačnu lozinku",    "passwordIsWrong": "Tvoja upisana lozinka je kriva",    "initAppError": "Dogodila se greška prilikom inicijaliziranja aplikacije",    "hideRedactedMessagesBody": "Ako netko redigira poruku, ta poruka više neće biti vidljiva u chatu.",    "kickUserDescription": "Korisnik je izbačen iz chata, ali nije isključen. U javnim chatovima se korisnik može ponovo pridružiti u bilo kojem trenutku.",    "addChatOrSubSpace": "Dodaj chat ili podpodručje",    "appLockDescription": "Kada je ne koristiš, zaključaj aplikaciju s PIN kodom",    "globalChatId": "Globalni ID chata",    "hideRedactedMessages": "Sakrij redigirane poruke",    "hideInvalidOrUnknownMessageFormats": "Sakrij nevažeće ili nepoznate formate poruka",    "passwordRecoverySettings": "Postavke za obnavljanje lozinke",    "usersMustKnock": "Korisnici moraju pokucati",    "noOneCanJoin": "Nitko se ne može pridružiti",    "knock": "Pokucaj",    "knocking": "Kucanje",    "chatCanBeDiscoveredViaSearchOnServer": "Chat se može otkriti pretraživanjem servera {server}",    "@chatCanBeDiscoveredViaSearchOnServer": {
+    "pleaseEnterANumber": "Upiši broj veći od 0",    "pushNotificationsNotAvailable": "Automatsko slanje obavijesti nije dostupno",    "learnMore": "Saznaj više",    "blockedUsers": "Blokirani korisnici",    "block": "Blokiraj",    "yourGlobalUserIdIs": "Tvoj globalni korisnički ID je: ",    "commandHint_sendraw": "Pošalji neobrađeni json",    "wrongRecoveryKey": "Oprosti … čini se da ovo nije ispravan ključ za obnavljanje.",    "blockUsername": "Zanemari korisničko ime",    "groupName": "Ime grupe",    "databaseMigrationTitle": "Baza podataka je optimirana",    "searchChatsRooms": "Traži #chats, @users …",    "databaseMigrationBody": "Pričekaj. Ovo može potrajati.",    "formattedMessages": "Formatirane poruke",    "incomingMessages": "Dolazne poruke",    "passwordsDoNotMatch": "Lozinke se ne poklapaju",    "accessAndVisibility": "Pristup i vidljivost",    "customEmojisAndStickers": "Prilagođeni emojiji i naljepnice",    "customEmojisAndStickersBody": "Dodaj ili dijeli prilagođene emojije ili naljepnice koje se mogu koristiti u bilo kojem chatu.",    "accessAndVisibilityDescription": "Tko se smije pridružiti ovom chatu i kako se chat može otkriti.",    "stickers": "Naljepnice",    "discover": "Otkrij",    "formattedMessagesDescription": "Prikaži formatirani sadržaj poruke poput podebljanog teksta koristeći markdown.",    "nothingFound": "Ništa nije pronađeno...",    "select": "Odaberi",    "newPassword": "Nova lozinka",    "unbanUserDescription": "Korisnik će se ponovo moći pridružiti chatu ako pokuša.",    "publicSpaces": "Javni prostori",    "thisDevice": "Ovaj uređaj:",    "pleaseEnterYourCurrentPassword": "Upiši svoju trenutačnu lozinku",    "passwordIsWrong": "Tvoja upisana lozinka je kriva",    "initAppError": "Dogodila se greška prilikom inicijaliziranja aplikacije",    "hideRedactedMessagesBody": "Ako netko redigira poruku, ta poruka više neće biti vidljiva u chatu.",    "kickUserDescription": "Korisnik je izbačen iz chata, ali nije isključen. U javnim chatovima se korisnik može ponovo pridružiti u bilo kojem trenutku.",    "appLockDescription": "Kada je ne koristiš, zaključaj aplikaciju s PIN kodom",    "globalChatId": "Globalni ID chata",    "hideRedactedMessages": "Sakrij redigirane poruke",    "hideInvalidOrUnknownMessageFormats": "Sakrij nevažeće ili nepoznate formate poruka",    "passwordRecoverySettings": "Postavke za obnavljanje lozinke",    "usersMustKnock": "Korisnici moraju pokucati",    "noOneCanJoin": "Nitko se ne može pridružiti",    "knock": "Pokucaj",    "knocking": "Kucanje",    "chatCanBeDiscoveredViaSearchOnServer": "Chat se može otkriti pretraživanjem servera {server}",    "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",        "placeholders": {
             "server": {
                 "type": "String"            }
@@ -1258,9 +1246,6 @@
             "percentage": {
                 "type": "String"            }
         }
-    },
-    "goToSpace": "Idi u prostor: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "markAsUnread": "Označi kao nepročitano",    "userLevel": "{level} – Korisnik",    "@userLevel": {
         "type": "String",        "placeholders": {

@@ -271,9 +271,6 @@
     "deleteAccount": "Panaikinti paskyra",    "@deleteAccount": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Tiesioginiai pokalbiai",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "encrypted": "Užšifruotas",    "@encrypted": {
         "type": "String",        "placeholders": {}
     },
@@ -293,9 +290,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupė",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Grupė yra vieša",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupės",    "@groups": {
@@ -415,9 +409,6 @@
         "type": "String",        "placeholders": {}
     },
     "sourceCode": "Programinis kodas",    "@sourceCode": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "Erdvė yra vieša",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "spaceName": "Erdvės pavadinimas",    "@spaceName": {
@@ -578,10 +569,7 @@
     "withTheseAddressesRecoveryDescription": "Naudodami šiuos adresus galite atkurti savo slaptažodį.",    "@withTheseAddressesRecoveryDescription": {
         "type": "String",        "placeholders": {}
     },
-    "openGallery": "Atverti galeriją",    "unknownDevice": "Nežinomas įrenginys",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "voiceMessage": "Balso žinutė",    "@voiceMessage": {
+    "openGallery": "Atverti galeriją",    "voiceMessage": "Balso žinutė",    "@voiceMessage": {
         "type": "String",        "placeholders": {}
     },
     "visibleForEveryone": "Matoma visiems",    "@visibleForEveryone": {

@@ -338,9 +338,6 @@
     "deleteMessage": "შეტყობინების წაშლა",    "@deleteMessage": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "პირდაპირი ჩატები",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "downloadFile": "ფაილის ჩატვირთვა",    "@downloadFile": {
         "type": "String",        "placeholders": {}
     },

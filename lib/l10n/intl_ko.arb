@@ -51,9 +51,6 @@
     "groups": "그룹 채팅",    "@groups": {
         "type": "String",        "placeholders": {}
     },
-    "groupIsPublic": "그룹 채팅 공개",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "group": "그룹 채팅",    "@group": {
         "type": "String",        "placeholders": {}
     },
@@ -454,9 +451,6 @@
     "editBlockedServers": "차단된 서버 수정",    "@editBlockedServers": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "다이렉트 채팅",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "dateAndTimeOfDay": "{date}, {timeOfDay}",    "@dateAndTimeOfDay": {
         "type": "String",        "placeholders": {
             "date": {
@@ -689,9 +683,6 @@
                 "type": "String"            }
         }
     },
-    "unknownDevice": "알 수 없는 기기",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unbannedUser": "{username}님이 {targetName}님에대한 영구추방을 해제함",    "@unbannedUser": {
         "type": "String",        "placeholders": {
             "username": {
@@ -734,9 +725,6 @@
         }
     },
     "spaceName": "스페이스 이름",    "@spaceName": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "스페이스 공개",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "lastActiveAgo": "마지막 활동: {localizedTimeShort}",    "@lastActiveAgo": {
@@ -1154,7 +1142,7 @@
                 "type": "String"            }
         }
     },
-    "newSpace": "새 스페이스",    "createGroup": "새 그룹 채팅",    "custom": "커스텀",    "noBackupWarning": "경고! 채팅 백업을 켜지 않을경우, 당신은 암호화된 메시지에 대한 접근권한을 잃을것 입니다. 로그아웃 하기 전에 채팅을 백업하는것이 강력히 권장됩니다.",    "kickUserDescription": "유저는 채팅에서 추방되지만 영구 추방되지 않습니다. 공개 채팅의 경우, 언제든 유저가 다시 참가할 수 있습니다.",    "importNow": "지금 불러오기",    "invite": "초대",    "storeSecurlyOnThisDevice": "이 기기에 안전하게 저장",    "blockUsername": "유저 이름 무시",    "block": "차단",    "blockedUsers": "차단된 유저",    "groupName": "그룹 채팅 이름",    "commandHint_sendraw": "raw json 전송",    "pleaseChooseAStrongPassword": "강력한 비밀번호를 사용하세요",    "addChatOrSubSpace": "채팅 또는 하위 스페이스 추가",    "databaseMigrationBody": "잠시만 기다리세요. 시간이 걸릴 수 있습니다.",    "select": "선택",    "joinSpace": "스페이스 참가",    "formattedMessagesDescription": "마크다운을 이용한 볼드등의 서식이 있는 메시지를 봅니다.",    "completedKeyVerification": "{sender}가 키 검증을 완료함",    "@completedKeyVerification": {
+    "newSpace": "새 스페이스",    "createGroup": "새 그룹 채팅",    "custom": "커스텀",    "noBackupWarning": "경고! 채팅 백업을 켜지 않을경우, 당신은 암호화된 메시지에 대한 접근권한을 잃을것 입니다. 로그아웃 하기 전에 채팅을 백업하는것이 강력히 권장됩니다.",    "kickUserDescription": "유저는 채팅에서 추방되지만 영구 추방되지 않습니다. 공개 채팅의 경우, 언제든 유저가 다시 참가할 수 있습니다.",    "importNow": "지금 불러오기",    "invite": "초대",    "storeSecurlyOnThisDevice": "이 기기에 안전하게 저장",    "blockUsername": "유저 이름 무시",    "block": "차단",    "blockedUsers": "차단된 유저",    "groupName": "그룹 채팅 이름",    "commandHint_sendraw": "raw json 전송",    "pleaseChooseAStrongPassword": "강력한 비밀번호를 사용하세요",    "databaseMigrationBody": "잠시만 기다리세요. 시간이 걸릴 수 있습니다.",    "select": "선택",    "joinSpace": "스페이스 참가",    "formattedMessagesDescription": "마크다운을 이용한 볼드등의 서식이 있는 메시지를 봅니다.",    "completedKeyVerification": "{sender}가 키 검증을 완료함",    "@completedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1166,7 +1154,7 @@
                 "type": "String"            }
         }
     },
-    "createGroupAndInviteUsers": "그룹 채팅을 생성하고 유저를 초대",    "passwordsDoNotMatch": "비밀번호가 일치하지 않습니다",    "passwordIsWrong": "비밀번호가 틀립니다",    "thisDevice": "이 기기:",    "sendReadReceipts": "읽음 확인 보내기",    "sendReadReceiptsDescription": "채팅의 다른 참가자들이 당신이 메시지를 읽었는지 볼 수 있습니다.",    "verifyOtherUser": "🔐 다른 유저 확인",    "searchChatsRooms": "#chats, @users 검색...",    "groupCanBeFoundViaSearch": "검색으로 그룹 채팅을 찾을 수 있음",    "restoreSessionBody": "앱이 백업에서 세션을 복원하려 시도중입니다. {url} 에서 개발자에게 오류를 신고하세요. 오류 메시지는 다음과 같습니다: {error}",    "@restoreSessionBody": {
+    "passwordsDoNotMatch": "비밀번호가 일치하지 않습니다",    "passwordIsWrong": "비밀번호가 틀립니다",    "thisDevice": "이 기기:",    "sendReadReceipts": "읽음 확인 보내기",    "sendReadReceiptsDescription": "채팅의 다른 참가자들이 당신이 메시지를 읽었는지 볼 수 있습니다.",    "verifyOtherUser": "🔐 다른 유저 확인",    "searchChatsRooms": "#chats, @users 검색...",    "restoreSessionBody": "앱이 백업에서 세션을 복원하려 시도중입니다. {url} 에서 개발자에게 오류를 신고하세요. 오류 메시지는 다음과 같습니다: {error}",    "@restoreSessionBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1235,10 +1223,7 @@
                 "type": "String"            }
         }
     },
-    "gallery": "갤러리",    "swipeRightToLeftToReply": "오른쪽에서 왼쪽으로 스와이프해서 답장",    "unread": "읽지 않은",    "space": "스페이스",    "goToSpace": "스페이스로: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "읽지 않음으로 표시",    "noMoreChatsFound": "채팅을 찾을 수 없습니다...",    "moderatorLevel": "{level} - 관리자",    "@moderatorLevel": {
+    "gallery": "갤러리",    "swipeRightToLeftToReply": "오른쪽에서 왼쪽으로 스와이프해서 답장",    "unread": "읽지 않은",    "space": "스페이스",    "markAsUnread": "읽지 않음으로 표시",    "noMoreChatsFound": "채팅을 찾을 수 없습니다...",    "moderatorLevel": "{level} - 관리자",    "@moderatorLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }

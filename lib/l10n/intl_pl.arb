@@ -310,9 +310,6 @@
     "devices": "Urządzenia",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Czaty bezpośrednie",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Nazwa wyświetlana została zmieniona",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -374,9 +371,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupa",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Grupa jest publiczna",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "Grupa z {displayname}",    "@groupWith": {
@@ -697,9 +691,6 @@
                 "type": "String"            }
         }
     },
-    "unknownDevice": "Nieznane urządzenie",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Nieznany algorytm szyfrowania",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -907,9 +898,6 @@
         "type": "String",        "placeholders": {}
     },
     "withTheseAddressesRecoveryDescription": "Dzięki tym adresom możesz odzyskać swoje hasło.",    "@withTheseAddressesRecoveryDescription": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "Ustaw jako publiczną",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "shareLocation": "Udostępnij lokalizację",    "@shareLocation": {
@@ -1201,9 +1189,6 @@
     "sendTypingNotificationsDescription": "Pozostali uczestnicy czatu mogą widzieć kiedy piszesz nową wiadomość.",    "sendReadReceiptsDescription": "Pozostali uczestnicy czatu mogą widzieć zobaczyć kiedy przeczytasz wiadomość.",    "noDatabaseEncryption": "Szyfrowanie bazy danych nie jest obsługiwane na tej platformie",    "thereAreCountUsersBlocked": "Obecnie jest {count} zablokowanych użytkowników.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
     },
-    "goToSpace": "Przejdź do przestrzeni {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
     "markAsUnread": "Oznacz jako nieprzeczytane",    "moderatorLevel": "{level} - Moderator",    "@moderatorLevel": {
         "type": "String",        "placeholders": {
             "level": {
@@ -1268,7 +1253,7 @@
                 "type": "String"            }
         }
     },
-    "addLink": "Dodaj link",    "unread": "Nieprzeczytane",    "space": "Przestrzeń",    "noMoreChatsFound": "Nie znaleziono więcej czatów...",    "removeDevicesDescription": "Nastąpi wylogowanie z tego urządzenia. Nie będziesz w stanie odbierać na nim wiadomości.",    "makeAdminDescription": "Kiedy użytkownik zostanie adminem, nie będziesz móc tego cofnąć, bo nabierze takich samych uprawnień, jak Ty.",    "searchChatsRooms": "Szukaj #czatów, @użytkowników...",    "createGroupAndInviteUsers": "Utwórz grupę i zaproś użytkowników",    "groupCanBeFoundViaSearch": "Grupa może być znaleziona poprzez wyszukiwanie",    "wrongRecoveryKey": "Niestety to nie wygląda na poprawny klucz odzyskiwania.",    "searchForUsers": "Szukaj @użytkowników...",    "pleaseEnterYourCurrentPassword": "Proszę podać swoje obecne hasło",    "passwordIsWrong": "Podano niepoprawne hasło",    "joinSpace": "Dołącz do przestrzeni",    "addChatOrSubSpace": "Dodaj czat lub podprzestrzeń",    "initAppError": "Wystąpił błąd podczas inicjalizacji aplikacji",    "searchIn": "Szukaj w czacie \"{chat}\"...",    "@searchIn": {
+    "addLink": "Dodaj link",    "unread": "Nieprzeczytane",    "space": "Przestrzeń",    "noMoreChatsFound": "Nie znaleziono więcej czatów...",    "removeDevicesDescription": "Nastąpi wylogowanie z tego urządzenia. Nie będziesz w stanie odbierać na nim wiadomości.",    "makeAdminDescription": "Kiedy użytkownik zostanie adminem, nie będziesz móc tego cofnąć, bo nabierze takich samych uprawnień, jak Ty.",    "searchChatsRooms": "Szukaj #czatów, @użytkowników...",    "wrongRecoveryKey": "Niestety to nie wygląda na poprawny klucz odzyskiwania.",    "searchForUsers": "Szukaj @użytkowników...",    "pleaseEnterYourCurrentPassword": "Proszę podać swoje obecne hasło",    "passwordIsWrong": "Podano niepoprawne hasło",    "joinSpace": "Dołącz do przestrzeni",    "initAppError": "Wystąpił błąd podczas inicjalizacji aplikacji",    "searchIn": "Szukaj w czacie \"{chat}\"...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1336,7 +1321,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Logi",    "advancedConfigs": "Konfiguracje zaawansowane",    "advancedConfigurations": "Zaawansowane konfiguracje",    "signIn": "Zaloguj się",    "createNewAccount": "Utwórz nowe konto",    "signUpGreeting": "JuMiKK-Chat jest zdecentralizowany! Wybierz serwer, na którym chcesz utworzyć konto i zaczynamy!",    "signInGreeting": "Masz już konto w sieci Matrix? Witaj z powrotem! Wybierz swój serwer macierzysty i zaloguj się.",    "theProcessWasCanceled": "Proces został anulowany.",    "join": "Dołącz",    "searchOrEnterHomeserverAddress": "Wyszukaj lub wprowadź adres serwera macierzystego",    "matrixId": "Identyfikator Matrix",    "setPowerLevel": "Ustaw poziom uprawnień",    "makeModerator": "Mianuj moderatorem",    "makeAdmin": "Mianuj administratorem",    "removeModeratorRights": "Odbierz uprawnienia moderatora",    "removeAdminRights": "Odbierz uprawnienia administratora",    "powerLevel": "Poziom uprawnień",    "setPowerLevelDescription": "Poziomy uprawnień określają, co członek może robić w tym pokoju i zazwyczaj mieszczą się w zakresie od 0 do 100.",    "owner": "Właściciel",    "mute": "Wycisz",    "@mute": {
+    "logs": "Logi",    "advancedConfigs": "Konfiguracje zaawansowane",    "advancedConfigurations": "Zaawansowane konfiguracje",    "signIn": "Zaloguj się",    "createNewAccount": "Utwórz nowe konto",    "signUpGreeting": "JuMiKK-Chat jest zdecentralizowany! Wybierz serwer, na którym chcesz utworzyć konto i zaczynamy!",    "signInGreeting": "Masz już konto w sieci Matrix? Witaj z powrotem! Wybierz swój serwer macierzysty i zaloguj się.",    "theProcessWasCanceled": "Proces został anulowany.",    "searchOrEnterHomeserverAddress": "Wyszukaj lub wprowadź adres serwera macierzystego",    "matrixId": "Identyfikator Matrix",    "setPowerLevel": "Ustaw poziom uprawnień",    "makeModerator": "Mianuj moderatorem",    "makeAdmin": "Mianuj administratorem",    "removeModeratorRights": "Odbierz uprawnienia moderatora",    "removeAdminRights": "Odbierz uprawnienia administratora",    "powerLevel": "Poziom uprawnień",    "setPowerLevelDescription": "Poziomy uprawnień określają, co członek może robić w tym pokoju i zazwyczaj mieszczą się w zakresie od 0 do 100.",    "owner": "Właściciel",    "mute": "Wycisz",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Utwórz nowy czat",    "reset": "Resetuj",    "supportFluffyChat": "Wesprzyj JuMiKK-Chat",    "support": "Wsparcie",    "setLowPriority": "Ustaw niski priorytet",    "unsetLowPriority": "Cofnij niski priorytet",    "playSoundOnNotification": "Odtwórz dźwięk powiadomienia",    "addTag": "Dodaj znacznik",    "removeTag": "Usuń znacznik",    "tagName": "Nazwa znacznika",    "startPoll": "Rozpocznij ankietę",    "endPoll": "Zakończ ankietę",    "answersVisible": "Widoczne odpowiedzi",    "pollQuestion": "Pytanie ankiety",    "answerOption": "Opcja odpowiedzi",    "addAnswerOption": "Dodaj opcję odpowiedzi",    "allowMultipleAnswers": "Zezwalaj na wiele odpowiedzi",    "pollHasBeenEnded": "Ankieta została zakończona",    "countVotes": "{count, plural, one {{count} głos} few {{count} głosy} many {{count} głosów} other {{count} głosu}}",    "@countVotes": {
         "type": "int",        "placeholders": {

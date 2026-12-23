@@ -272,9 +272,6 @@
     "group": "Skupina",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "groupIsPublic": "Skupina je verejná",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "groupWith": "Skupina s {displayname}",    "@groupWith": {
         "type": "String",        "placeholders": {
             "displayname": {
@@ -573,9 +570,6 @@
         }
     },
     "unblockDevice": "Odblokovať zariadenie",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Neznáme zariadenie",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Neznámy šifrovací algoritmus",    "@unknownEncryptionAlgorithm": {

@@ -340,9 +340,6 @@
     "devices": "Dispositivos",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Conversas Directas",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "O nome público mudou",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupo",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "O grupo é público",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupos",    "@groups": {
@@ -855,9 +849,6 @@
     "sourceCode": "Código fonte",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "O Espazo é público",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Nome do Espazo",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -905,9 +896,6 @@
     "unblockDevice": "Desbloquear dispositivo",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Dispositivo descoñecido",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Algoritmo de cifraxe descoñecido",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -920,7 +908,7 @@
     "unmuteChat": "Reactivar notificacións",    "@unmuteChat": {
         "type": "String",        "placeholders": {}
     },
-    "unpin": "Desafixar",    "@unpin": {
+    "unpin": "Desprender",    "@unpin": {
         "type": "String",        "placeholders": {}
     },
     "userAndOthersAreTyping": "{username} e {count} máis están escribindo…",    "@userAndOthersAreTyping": {
@@ -1041,7 +1029,7 @@
                 "type": "String"            }
         }
     },
-    "pinMessage": "Fixar na sala",    "confirmEventUnpin": "Tes a certeza de querer desafixar o evento?",    "bundleName": "Nome do feixe",    "editBundlesForAccount": "Editar os feixes desta conta",    "addToBundle": "Engadir ao feixe",    "removeFromBundle": "Eliminar deste feixe",    "youRejectedTheInvitation": "Rexeitaches o convite",    "youBannedUser": "Vetaches a {user}",    "@youBannedUser": {
+    "pinMessage": "Fixar na sala",    "confirmEventUnpin": "Tes a certeza de querer desprender definitivamente o evento?",    "bundleName": "Nome do feixe",    "editBundlesForAccount": "Editar os feixes desta conta",    "addToBundle": "Engadir ao feixe",    "removeFromBundle": "Eliminar deste feixe",    "youRejectedTheInvitation": "Rexeitaches o convite",    "youBannedUser": "Vetaches a {user}",    "@youBannedUser": {
         "placeholders": {
             "user": {
                 "type": "String"            }
@@ -1154,13 +1142,13 @@
                 "type": "int"            }
         }
     },
-    "learnMore": "Saber máis",    "roomUpgradeDescription": "Vaise recrear a charla coa nova versión da sala. Todas as participantes recibirán unha notificación para que cambien á nova charla. Podes ler máis información acerca das versións das salas en https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Escribe un número maior de cero",    "kickUserDescription": "A usuaria foi expulsada pero non vetada. En conversas públicas a usuaria pode volver cando queira.",    "createGroupAndInviteUsers": "Crear un grupo e convidar usuarias",    "groupCanBeFoundViaSearch": "O grupo pódese atopar ao buscar",    "noUsersFoundWithQuery": "Lamentamos non atopar ningunha usuaria con \"{query}\". Comproba se está ben escrito.",    "@noUsersFoundWithQuery": {
+    "learnMore": "Saber máis",    "roomUpgradeDescription": "Vaise recrear a charla coa nova versión da sala. Todas as participantes recibirán unha notificación para que cambien á nova charla. Podes ler máis información acerca das versións das salas en https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Escribe un número maior de cero",    "kickUserDescription": "A usuaria foi expulsada pero non vetada. En conversas públicas a usuaria pode volver cando queira.",    "noUsersFoundWithQuery": "Lamentamos non atopar ningunha usuaria con \"{query}\". Comproba se está ben escrito.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "yourGlobalUserIdIs": "O teu ID-usuaria global é: ",    "groupName": "Nome do grupo",    "searchChatsRooms": "Buscar #conversas, @usuarias...",    "commandHint_sendraw": "Enviar json sen editar",    "wrongRecoveryKey": "Desculpa... non semella ser o xeito correcto de recuperar a chave.",    "blockListDescription": "Podes bloquear usuarias que che molesten. Non recibirás mensaxes nin convites para salas procedentes das usuarias da túa lista persoal de bloqueo.",    "blockedUsers": "Usuarias bloqueadas",    "block": "Bloquear",    "blockUsername": "Ignorar identificador",    "thisDevice": "Este dispositivo:",    "publicSpaces": "Espazos públicos",    "passwordIsWrong": "O contrasinal escrito non é correcto",    "pleaseEnterYourCurrentPassword": "Escribe o contrasinal actual",    "nothingFound": "Non atopamos nada...",    "newPassword": "Novo contrasinal",    "passwordsDoNotMatch": "Os contrasinais non concordan",    "select": "Escolle",    "pleaseChooseAStrongPassword": "Elixe un contrasinal forte",    "addChatOrSubSpace": "Engadir charla ou sub espazo",    "leaveEmptyToClearStatus": "Deixa baleiro para limpar o teu estado.",    "joinSpace": "Únete ao espazo",    "searchForUsers": "Buscar @persoas...",    "databaseMigrationTitle": "Base de datos optimizada",    "databaseMigrationBody": "Agarda, podería levarnos un pouco.",    "initAppError": "Houbo un fallo ao iniciar a app",    "sessionLostBody": "Estragouse a túa sesión. Por favor informa deste fallo ás desenvolvedoras en {url}. A mensaxe do erro é: {error}",    "@sessionLostBody": {
+    "yourGlobalUserIdIs": "O teu ID-usuaria global é: ",    "groupName": "Nome do grupo",    "searchChatsRooms": "Buscar #conversas, @usuarias...",    "commandHint_sendraw": "Enviar json sen editar",    "wrongRecoveryKey": "Desculpa... non semella ser o xeito correcto de recuperar a chave.",    "blockListDescription": "Podes bloquear usuarias que che molesten. Non recibirás mensaxes nin convites para salas procedentes das usuarias da túa lista persoal de bloqueo.",    "blockedUsers": "Usuarias bloqueadas",    "block": "Bloquear",    "blockUsername": "Ignorar identificador",    "thisDevice": "Este dispositivo:",    "publicSpaces": "Espazos públicos",    "passwordIsWrong": "O contrasinal escrito non é correcto",    "pleaseEnterYourCurrentPassword": "Escribe o contrasinal actual",    "nothingFound": "Non atopamos nada...",    "newPassword": "Novo contrasinal",    "passwordsDoNotMatch": "Os contrasinais non concordan",    "select": "Escolle",    "pleaseChooseAStrongPassword": "Elixe un contrasinal forte",    "leaveEmptyToClearStatus": "Deixa baleiro para limpar o teu estado.",    "joinSpace": "Únete ao espazo",    "searchForUsers": "Buscar @persoas...",    "databaseMigrationTitle": "Base de datos optimizada",    "databaseMigrationBody": "Agarda, podería levarnos un pouco.",    "initAppError": "Houbo un fallo ao iniciar a app",    "sessionLostBody": "Estragouse a túa sesión. Por favor informa deste fallo ás desenvolvedoras en {url}. A mensaxe do erro é: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1235,10 +1223,7 @@
                 "type": "String"            }
         }
     },
-    "searchMore": "Buscar máis...",    "gallery": "Galería",    "files": "Ficheiros",    "swipeRightToLeftToReply": "Despraza hacia a esquerda para responder",    "noMoreChatsFound": "Non se atopan máis charlas…",    "unread": "Sen ler",    "space": "Espazo",    "goToSpace": "Ir ao espazo: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "Marcar como non lido",    "userLevel": "{level} - Usuaria",    "@userLevel": {
+    "searchMore": "Buscar máis...",    "gallery": "Galería",    "files": "Ficheiros",    "swipeRightToLeftToReply": "Despraza hacia a esquerda para responder",    "noMoreChatsFound": "Non se atopan máis charlas…",    "unread": "Sen ler",    "space": "Espazo",    "markAsUnread": "Marcar como non lido",    "userLevel": "{level} - Usuaria",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1348,7 +1333,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Rexistros",    "advancedConfigs": "Axustes avanzados",    "advancedConfigurations": "Configuracións avanzadas",    "signIn": "Acceder",    "createNewAccount": "Crear nova conta",    "signUpGreeting": "JuMiKK-Chat é descentralizada! Elixe un servidor para crear a conta e xa podes utilizar a app!",    "signInGreeting": "Xa tes unha conta en Matrix? Benvida! Selecciona o teu servidor de orixe e accede.",    "theProcessWasCanceled": "Desbotouse o proceso.",    "join": "Unirse",    "searchOrEnterHomeserverAddress": "Busca ou escribe o enderezo do servidor de inicio",    "matrixId": "ID en Matrix",    "setPowerLevel": "Establecer responsabilidade",    "makeModerator": "Facer moderadora",    "makeAdmin": "Facer admin",    "removeModeratorRights": "Retirar permiso de moderación",    "removeAdminRights": "Retirar permiso de administración",    "powerLevel": "Nivel responsabilidade",    "setPowerLevelDescription": "Os niveis de responsabilidade definen o que pode facer unha usuaria na sala, normalmente varía de 0 a 100.",    "owner": "Propietaria",    "mute": "Acalar",    "@mute": {
+    "logs": "Rexistros",    "advancedConfigs": "Axustes avanzados",    "advancedConfigurations": "Configuracións avanzadas",    "signIn": "Acceder",    "createNewAccount": "Crear nova conta",    "signUpGreeting": "JuMiKK-Chat é descentralizada! Elixe un servidor para crear a conta e xa podes utilizar a app!",    "signInGreeting": "Xa tes unha conta en Matrix? Benvida! Selecciona o teu servidor de orixe e accede.",    "theProcessWasCanceled": "Desbotouse o proceso.",    "searchOrEnterHomeserverAddress": "Busca ou escribe o enderezo do servidor de inicio",    "matrixId": "ID en Matrix",    "setPowerLevel": "Establecer responsabilidade",    "makeModerator": "Facer moderadora",    "makeAdmin": "Facer admin",    "removeModeratorRights": "Retirar permiso de moderación",    "removeAdminRights": "Retirar permiso de administración",    "powerLevel": "Nivel responsabilidade",    "setPowerLevelDescription": "Os niveis de responsabilidade definen o que pode facer unha usuaria na sala, normalmente varía de 0 a 100.",    "owner": "Propietaria",    "mute": "Acalar",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Crear nova conversa",    "reset": "Restablecer",    "supportFluffyChat": "Apoia a JuMiKK-Chat",    "support": "Axuda",    "setLowPriority": "Establecer prioridade baixa",    "unsetLowPriority": "Non establecer prioridade baixa",    "playSoundOnNotification": "Reproducir son coas notificacións",    "addTag": "Engadir etiqueta",    "removeTag": "Retirar etiqueta",    "tagName": "Nome da etiqueta",    "createNewTag": "Crear nova etiqueta",    "discardEdits": "Ten cambios sen gardar. Desbotar a edición?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1536,5 +1521,37 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "{username} creou unha enquisa",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} votou nunha enquisa",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "Engadir",    "willBeCreatedInSpace": "Vaise crear no espazo {space}.",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "Novo grupo",    "countUsersSelected": "{count} contas seleccionadas.",    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"            }
+        }
+    },
+    "spoiler": "Espóiler"}

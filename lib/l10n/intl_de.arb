@@ -337,9 +337,6 @@
     "devices": "Geräte",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Direkte Chats",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Anzeigename wurde geändert",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -419,9 +416,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Gruppe",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Öffentliche Gruppe",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Gruppen",    "@groups": {
@@ -844,9 +838,6 @@
     "sourceCode": "Quellcode",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Space ist öffentlich",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Space-Name",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -892,9 +883,6 @@
         }
     },
     "unblockDevice": "Geräteblockierung aufheben",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Unbekanntes Gerät",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Unbekannter Verschlüsselungsalgorithmus",    "@unknownEncryptionAlgorithm": {
@@ -1154,13 +1142,13 @@
     "pleaseEnterANumber": "Bitte eine Zahl größer 0 eingeben",    "emoteKeyboardNoRecents": "Kürzlich verwendete Emotes werden hier angezeigt ...",    "@emoteKeyboardNoRecents": {
         "type": "String",        "placeholders": {}
     },
-    "banUserDescription": "Der Benutzer wird aus dem Chat gebannt und kann den Chat erst wieder betreten, wenn die Verbannung aufgehoben wird.",    "removeDevicesDescription": "Du wirst von diesem Gerät abgemeldet und kannst dann dort keine Nachrichten mehr empfangen.",    "unbanUserDescription": "Der Benutzer kann den Chat dann wieder betreten, wenn er es versucht.",    "pushNotificationsNotAvailable": "Push-Benachrichtigungen nicht verfügbar",    "makeAdminDescription": "Sobald du diesen Benutzer zum Administrator gemacht hast, kannst du das möglicherweise nicht mehr rückgängig machen, da er dann über dieselben Berechtigungen wie du verfügt.",    "archiveRoomDescription": "Der Chat wird in das Archiv verschoben. Andere Benutzer können sehen, dass du den Chat verlassen hast.",    "learnMore": "Erfahre mehr",    "roomUpgradeDescription": "Der Chat wird dann mit der neuen Raumversion neu erstellt. Alle Teilnehmer werden benachrichtigt, dass sie zum neuen Chat wechseln müssen. Mehr über Raumversionen erfährst du unter https://spec.matrix.org/latest/rooms/",    "kickUserDescription": "Der Benutzer wird aus dem Chat geworfen, aber nicht gebannt. In öffentlichen Chats kann der Benutzer jederzeit wieder beitreten.",    "blockListDescription": "Du kannst Benutzer blockieren, die dich stören. Von Benutzern auf deiner persönlichen Blocklierliste kannst du keine Nachrichten oder Raumeinladungen mehr erhalten.",    "createGroupAndInviteUsers": "Gruppe erstellen und Nutzer einladen",    "blockedUsers": "Blockierte Benutzer",    "groupCanBeFoundViaSearch": "Gruppe kann über die Suche gefunden werden",    "noUsersFoundWithQuery": "Leider konnte mit \"{query}\" kein Benutzer gefunden werden. Bitte schau nach, ob dir ein Tippfehler unterlaufen ist.",    "@noUsersFoundWithQuery": {
+    "banUserDescription": "Der Benutzer wird aus dem Chat gebannt und kann den Chat erst wieder betreten, wenn die Verbannung aufgehoben wird.",    "removeDevicesDescription": "Du wirst von diesem Gerät abgemeldet und kannst dann dort keine Nachrichten mehr empfangen.",    "unbanUserDescription": "Der Benutzer kann den Chat dann wieder betreten, wenn er es versucht.",    "pushNotificationsNotAvailable": "Push-Benachrichtigungen nicht verfügbar",    "makeAdminDescription": "Sobald du diesen Benutzer zum Administrator gemacht hast, kannst du das möglicherweise nicht mehr rückgängig machen, da er dann über dieselben Berechtigungen wie du verfügt.",    "archiveRoomDescription": "Der Chat wird in das Archiv verschoben. Andere Benutzer können sehen, dass du den Chat verlassen hast.",    "learnMore": "Erfahre mehr",    "roomUpgradeDescription": "Der Chat wird dann mit der neuen Raumversion neu erstellt. Alle Teilnehmer werden benachrichtigt, dass sie zum neuen Chat wechseln müssen. Mehr über Raumversionen erfährst du unter https://spec.matrix.org/latest/rooms/",    "kickUserDescription": "Der Benutzer wird aus dem Chat geworfen, aber nicht gebannt. In öffentlichen Chats kann der Benutzer jederzeit wieder beitreten.",    "blockListDescription": "Du kannst Benutzer blockieren, die dich stören. Von Benutzern auf deiner persönlichen Blocklierliste kannst du keine Nachrichten oder Raumeinladungen mehr erhalten.",    "blockedUsers": "Blockierte Benutzer",    "noUsersFoundWithQuery": "Leider konnte mit \"{query}\" kein Benutzer gefunden werden. Bitte schau nach, ob dir ein Tippfehler unterlaufen ist.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "block": "Blockieren",    "yourGlobalUserIdIs": "Deine globale Benutzer-ID ist: ",    "commandHint_sendraw": "Rohes JSON senden",    "wrongRecoveryKey": "Entschuldigung ... das scheint nicht der richtige Wiederherstellungsschlüssel zu sein.",    "blockUsername": "Blockiere Benutzername",    "groupName": "Gruppenname",    "searchChatsRooms": "Suche nach #Chats, @Nutzer ...",    "databaseMigrationTitle": "Datenbank wird optimiert",    "databaseMigrationBody": "Bitte warten. Dies kann einen Moment dauern.",    "thisDevice": "Dieses Gerät:",    "publicSpaces": "Öffentliche Spaces",    "passwordIsWrong": "Dein eingegebenes Passwort ist falsch",    "pleaseEnterYourCurrentPassword": "Bitte dein aktuelles Passwort eingeben",    "nothingFound": "Nichts gefunden ...",    "newPassword": "Neues Passwort",    "passwordsDoNotMatch": "Passwörter stimmen nicht überein",    "select": "Auswählen",    "pleaseChooseAStrongPassword": "Bitte wähle ein starkes Passwort",    "addChatOrSubSpace": "Chat oder Sub-Space hinzufügen",    "leaveEmptyToClearStatus": "Leer lassen, um den Status zu löschen.",    "joinSpace": "Space beitreten",    "searchForUsers": "Suche nach @benutzer ...",    "initAppError": "Beim Starten der App ist ein Fehler aufgetreten",    "sessionLostBody": "Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter {url}. Die Fehlermeldung lautet: {error}",    "@sessionLostBody": {
+    "block": "Blockieren",    "yourGlobalUserIdIs": "Deine globale Benutzer-ID ist: ",    "commandHint_sendraw": "Rohes JSON senden",    "wrongRecoveryKey": "Entschuldigung ... das scheint nicht der richtige Wiederherstellungsschlüssel zu sein.",    "blockUsername": "Blockiere Benutzername",    "groupName": "Gruppenname",    "searchChatsRooms": "Suche nach #Chats, @Nutzer ...",    "databaseMigrationTitle": "Datenbank wird optimiert",    "databaseMigrationBody": "Bitte warten. Dies kann einen Moment dauern.",    "thisDevice": "Dieses Gerät:",    "publicSpaces": "Öffentliche Spaces",    "passwordIsWrong": "Dein eingegebenes Passwort ist falsch",    "pleaseEnterYourCurrentPassword": "Bitte dein aktuelles Passwort eingeben",    "nothingFound": "Nichts gefunden ...",    "newPassword": "Neues Passwort",    "passwordsDoNotMatch": "Passwörter stimmen nicht überein",    "select": "Auswählen",    "pleaseChooseAStrongPassword": "Bitte wähle ein starkes Passwort",    "leaveEmptyToClearStatus": "Leer lassen, um den Status zu löschen.",    "joinSpace": "Space beitreten",    "searchForUsers": "Suche nach @benutzer ...",    "initAppError": "Beim Starten der App ist ein Fehler aufgetreten",    "sessionLostBody": "Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter {url}. Die Fehlermeldung lautet: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1235,10 +1223,7 @@
                 "type": "String"            }
         }
     },
-    "searchMore": "Weiter suchen ...",    "unread": "Ungelesen",    "noMoreChatsFound": "Keine weiteren Chats gefunden ...",    "space": "Space",    "goToSpace": "Geh zum Space: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "Als ungelesen markieren",    "swipeRightToLeftToReply": "Wische von rechts nach links zum Antworten",    "changeGeneralChatSettings": "Allgemeine Chat-Einstellungen ändern",    "userLevel": "{level} - Benutzer",    "@userLevel": {
+    "searchMore": "Weiter suchen ...",    "unread": "Ungelesen",    "noMoreChatsFound": "Keine weiteren Chats gefunden ...",    "space": "Space",    "markAsUnread": "Als ungelesen markieren",    "swipeRightToLeftToReply": "Wische von rechts nach links zum Antworten",    "changeGeneralChatSettings": "Allgemeine Chat-Einstellungen ändern",    "userLevel": "{level} - Benutzer",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1354,7 +1339,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Protokolle",    "baseUrl": "Basis-URL",    "advancedConfigs": "Erweiterte Konfigurationen",    "advancedConfigurations": "Erweiterte Konfigurationen",    "signIn": "Anmelden",    "createNewAccount": "Neues Konto erstellen",    "signUpGreeting": "JuMiKK-Chat ist dezentral! Wähle einen Server, auf dem du dein Konto erstellen möchtest, und los geht's!",    "signInGreeting": "Du hast bereits ein Konto bei Matrix? Willkommen zurück! Wähle deinen Homeserver aus und melde dich an.",    "theProcessWasCanceled": "Der Vorgang wurde abgebrochen.",    "federationBaseUrl": "Basis-URL der Föderation",    "clientWellKnownInformation": "Bekannte Informationen zum Client:",    "join": "Beitreten",    "searchOrEnterHomeserverAddress": "Homeserver-Adresse suchen oder eingeben",    "matrixId": "Matrix ID",    "reset": "Zurücksetzen",    "setPowerLevel": "Power-Level einstellen",    "makeModerator": "Zum Moderator machen",    "makeAdmin": "Zum Admin machen",    "removeModeratorRights": "Moderatorenrechte entziehen",    "removeAdminRights": "Adminrechte entziehen",    "powerLevel": "Power-Level",    "setPowerLevelDescription": "Die Power-Level legen fest, was ein Mitglied in diesem Raum tun darf und liegen üblicherweise zwischen 0 und 100.",    "owner": "Besitzer",    "mute": "Stumm",    "@mute": {
+    "logs": "Protokolle",    "baseUrl": "Basis-URL",    "advancedConfigs": "Erweiterte Konfigurationen",    "advancedConfigurations": "Erweiterte Konfigurationen",    "signIn": "Anmelden",    "createNewAccount": "Neues Konto erstellen",    "signUpGreeting": "JuMiKK-Chat ist dezentral! Wähle einen Server, auf dem du dein Konto erstellen möchtest, und los geht's!",    "signInGreeting": "Du hast bereits ein Konto bei Matrix? Willkommen zurück! Wähle deinen Homeserver aus und melde dich an.",    "theProcessWasCanceled": "Der Vorgang wurde abgebrochen.",    "federationBaseUrl": "Basis-URL der Föderation",    "clientWellKnownInformation": "Bekannte Informationen zum Client:",    "searchOrEnterHomeserverAddress": "Homeserver-Adresse suchen oder eingeben",    "matrixId": "Matrix ID",    "reset": "Zurücksetzen",    "setPowerLevel": "Power-Level einstellen",    "makeModerator": "Zum Moderator machen",    "makeAdmin": "Zum Admin machen",    "removeModeratorRights": "Moderatorenrechte entziehen",    "removeAdminRights": "Adminrechte entziehen",    "powerLevel": "Power-Level",    "setPowerLevelDescription": "Die Power-Level legen fest, was ein Mitglied in diesem Raum tun darf und liegen üblicherweise zwischen 0 und 100.",    "owner": "Besitzer",    "mute": "Stumm",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Neuen Chat erstellen",    "supportFluffyChat": "JuMiKK-Chat unterstützen",    "support": "Unterstützen",    "createNewTag": "Neuen tag erstellen",    "tagName": "Tag-Name",    "addTag": "Tag hinzufügen",    "playSoundOnNotification": "Ton bei Benachrichtigung abspielen",    "unsetLowPriority": "Niedrige Priorität aufheben",    "setLowPriority": "Niedrige Priorität festlegen",    "removeTag": "Tag entfernen",    "appDescription": "Kommuniziere verschlüsselt über das dezentrale [matrix]-Netzwerk, so dass es einfach und zugänglich für jeden ist.",    "discardEdits": "Du hast ungespeicherte Änderungen. Möchtest du deine Änderungen verwerfen?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1542,5 +1527,5 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "groupNameHint": "Cupcake-Fanclub"}

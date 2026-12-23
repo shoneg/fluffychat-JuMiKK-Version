@@ -188,7 +188,8 @@ class BootstrapViewModel extends ValueNotifier<BootstrapViewModelState> {
   }
 
   bool get supportsSecureStorage =>
-      PlatformInfos.isMobile || PlatformInfos.isDesktop;
+      (PlatformInfos.isMobile || PlatformInfos.isDesktop) &&
+      PlatformInfos.canUseSecureStorage;
 
   Future<void> unlock(BuildContext context) async {
     final key = enterPassphraseOrRecovController.text.trim();
@@ -236,7 +237,7 @@ class BootstrapViewModel extends ValueNotifier<BootstrapViewModelState> {
       final senderKey = lastEvent.content.tryGet<String>('sender_key');
       if (sessionId != null && senderKey != null) {
         client.encryption?.keyManager.maybeAutoRequest(
-          room.id,
+          room,
           sessionId,
           senderKey,
         );

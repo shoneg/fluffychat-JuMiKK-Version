@@ -340,9 +340,6 @@
     "devices": "Zařízení",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Přímé chatování",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Přezdívka byla změněna",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Skupina",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Skupina je veřejná",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Skupiny",    "@groups": {
@@ -855,9 +849,6 @@
     "sourceCode": "Zdrojové kódy",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Prostor je veřejný",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Název prostoru",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -903,9 +894,6 @@
         }
     },
     "unblockDevice": "Odblokovat zařízení",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Neznámé zařízení",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Neznámý šifrovací algoritmus",    "@unknownEncryptionAlgorithm": {
@@ -1172,7 +1160,7 @@
                 "type": "String"            }
         }
     },
-    "searchChatsRooms": "Vyhledat #konverzace, @uživatele...",    "nothingFound": "Nic nenalezeno...",    "groupName": "Název skupiny",    "createGroupAndInviteUsers": "Vytvořit skupinu a pozvat uživatele",    "groupCanBeFoundViaSearch": "Skupinu naleznete vyhledávním",    "commandHint_sendraw": "Odeslat soubor json",    "databaseMigrationTitle": "Databáze je optimalizována",    "databaseMigrationBody": "Vydržte prosím. Bude to chvilku trvat.",    "leaveEmptyToClearStatus": "Zanechte prázdné pro smazání statusu.",    "select": "Vybrat",    "searchForUsers": "Vyhledat @uživatele...",    "pleaseEnterYourCurrentPassword": "Prosím, zadejte Vaše současné heslo",    "newPassword": "Nové heslo",    "pleaseChooseAStrongPassword": "Prosím, zvolte si silné heslo",    "passwordsDoNotMatch": "Hesla se neshodují",    "passwordIsWrong": "Zadané heslo je nesprávné",    "publicChatAddresses": "Adresy veřejných konverzací",    "createNewAddress": "Vytvořit novou adresu",    "thisDevice": "Toto zařzení:",    "synchronizingPleaseWaitCounter": " Synchronizuji… ({percentage} %)",    "@synchronizingPleaseWaitCounter": {
+    "searchChatsRooms": "Vyhledat #konverzace, @uživatele...",    "nothingFound": "Nic nenalezeno...",    "groupName": "Název skupiny",    "commandHint_sendraw": "Odeslat soubor json",    "databaseMigrationTitle": "Databáze je optimalizována",    "databaseMigrationBody": "Vydržte prosím. Bude to chvilku trvat.",    "leaveEmptyToClearStatus": "Zanechte prázdné pro smazání statusu.",    "select": "Vybrat",    "searchForUsers": "Vyhledat @uživatele...",    "pleaseEnterYourCurrentPassword": "Prosím, zadejte Vaše současné heslo",    "newPassword": "Nové heslo",    "pleaseChooseAStrongPassword": "Prosím, zvolte si silné heslo",    "passwordsDoNotMatch": "Hesla se neshodují",    "passwordIsWrong": "Zadané heslo je nesprávné",    "publicChatAddresses": "Adresy veřejných konverzací",    "createNewAddress": "Vytvořit novou adresu",    "thisDevice": "Toto zařzení:",    "synchronizingPleaseWaitCounter": " Synchronizuji… ({percentage} %)",    "@synchronizingPleaseWaitCounter": {
         "type": "String",        "placeholders": {
             "percentage": {
                 "type": "String"            }

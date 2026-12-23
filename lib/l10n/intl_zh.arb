@@ -328,9 +328,6 @@
     "devices": "设备",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "私聊",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "昵称已更改",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -404,9 +401,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "群组",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "群组是公开的",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "群组",    "@groups": {
@@ -858,9 +852,6 @@
     "unblockDevice": "解除屏蔽设备",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "未知设备",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "未知加密算法",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -1016,9 +1007,6 @@
     "spaceName": "空间名称",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "空间是公开的",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "shareLocation": "分享位置",    "@shareLocation": {
         "type": "String",        "placeholders": {}
     },
@@ -1041,7 +1029,7 @@
                 "type": "String"            }
         }
     },
-    "confirmEventUnpin": "你确定要永久性取消置顶此事件吗？",    "pinMessage": "置顶到聊天室",    "emojis": "表情符号",    "unsupportedAndroidVersionLong": "这个功能需要较新版本的 Android 系统。请检查更新或 Lineage OS 支持。",    "unsupportedAndroidVersion": "不受支持的 Android 版本",    "youRejectedTheInvitation": "你拒绝了邀请",    "youJoinedTheChat": "你加入了聊天",    "youBannedUser": "你封禁了 {user}",    "@youBannedUser": {
+    "confirmEventUnpin": "确定要永久性取消置顶此事件吗？",    "pinMessage": "置顶到聊天室",    "emojis": "表情符号",    "unsupportedAndroidVersionLong": "这个功能需要较新版本的 Android 系统。请检查更新或 Lineage OS 支持。",    "unsupportedAndroidVersion": "不受支持的 Android 版本",    "youRejectedTheInvitation": "你拒绝了邀请",    "youJoinedTheChat": "你加入了聊天",    "youBannedUser": "你封禁了 {user}",    "@youBannedUser": {
         "placeholders": {
             "user": {
                 "type": "String"            }
@@ -1154,13 +1142,13 @@
                 "type": "String"            }
         }
     },
-    "pleaseEnterANumber": "请输入大于 0 的数",    "banUserDescription": "该用户将被禁止进入聊天室，在解除封禁之前将不能再进入聊天室。",    "removeDevicesDescription": "你将从此设备登出，无法再接收消息。",    "unbanUserDescription": "如果用户尝试加入则可以再次进入聊天。",    "pushNotificationsNotAvailable": "通知推送不可用",    "makeAdminDescription": "一旦你将该用户设为管理员，你可能无法撤销，因为他们将拥有与你相同的权限。",    "archiveRoomDescription": "聊天将被移至存档。其他用户将能看到你已离开聊天。",    "learnMore": "了解更多",    "roomUpgradeDescription": "将使用新版聊天室来重新创建当前聊天室。所有参与者都会收到通知以切换到新的聊天室。有关聊天室版本的更多信息，请访问 https://spec.matrix.org/latest/rooms/",    "kickUserDescription": "该用户会被踢出聊天但没被封禁。在公开聊天中，该用户可以随时重新加入。",    "blockListDescription": "你可以屏蔽打扰你的用户。你将不会收到来自屏蔽列表中用户的任何消息或聊天室邀请。",    "createGroupAndInviteUsers": "创建群组并邀请用户",    "blockedUsers": "已屏蔽的用户",    "groupCanBeFoundViaSearch": "可通过搜索找到该群组",    "noUsersFoundWithQuery": "很遗憾，没有找到有关\"{query}\"的用户。请检查是否输入错误。",    "@noUsersFoundWithQuery": {
+    "pleaseEnterANumber": "请输入大于 0 的数",    "banUserDescription": "该用户将被禁止进入聊天室，在解除封禁之前将不能再进入聊天室。",    "removeDevicesDescription": "你将从此设备登出，无法再接收消息。",    "unbanUserDescription": "如果用户尝试加入则可以再次进入聊天。",    "pushNotificationsNotAvailable": "通知推送不可用",    "makeAdminDescription": "一旦你将该用户设为管理员，你可能无法撤销，因为他们将拥有与你相同的权限。",    "archiveRoomDescription": "聊天将被移至存档。其他用户将能看到你已离开聊天。",    "learnMore": "了解更多",    "roomUpgradeDescription": "将使用新版聊天室来重新创建当前聊天室。所有参与者都会收到通知以切换到新的聊天室。有关聊天室版本的更多信息，请访问 https://spec.matrix.org/latest/rooms/",    "kickUserDescription": "该用户会被踢出聊天但没被封禁。在公开聊天中，该用户可以随时重新加入。",    "blockListDescription": "你可以屏蔽打扰你的用户。你将不会收到来自屏蔽列表中用户的任何消息或聊天室邀请。",    "blockedUsers": "已屏蔽的用户",    "noUsersFoundWithQuery": "很遗憾，没有找到有关\"{query}\"的用户。请检查是否输入错误。",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "block": "屏蔽",    "yourGlobalUserIdIs": "你的全局用户 ID 是： ",    "commandHint_sendraw": "发送原始 json",    "wrongRecoveryKey": "抱歉…这似乎不是正确的恢复密钥。",    "blockUsername": "忽略用户名",    "groupName": "群组名称",    "databaseMigrationTitle": "数据库已优化",    "searchChatsRooms": "搜索 #聊天，@用户…",    "databaseMigrationBody": "请稍候。可能需要稍等片刻。",    "thisDevice": "此设备：",    "publicSpaces": "公开空间",    "passwordIsWrong": "你输入的密码有误",    "pleaseEnterYourCurrentPassword": "请输入你当前的密码",    "nothingFound": "未找到任何内容…",    "newPassword": "新的密码",    "passwordsDoNotMatch": "密码不匹配",    "select": "选择",    "pleaseChooseAStrongPassword": "请选择一个强密码",    "addChatOrSubSpace": "添加聊天或子空间",    "leaveEmptyToClearStatus": "留空以清除你的状态。",    "joinSpace": "加入空间",    "searchForUsers": "搜索 @用户…",    "initAppError": "在初始化应用时发生错误",    "sessionLostBody": "你的会话已丢失。请将此错误报告给开发者，网址为 {url}。错误消息为：{error}",    "@sessionLostBody": {
+    "block": "屏蔽",    "yourGlobalUserIdIs": "你的全局用户 ID 是： ",    "commandHint_sendraw": "发送原始 json",    "wrongRecoveryKey": "抱歉…这似乎不是正确的恢复密钥。",    "blockUsername": "忽略用户名",    "groupName": "群组名称",    "databaseMigrationTitle": "数据库已优化",    "searchChatsRooms": "搜索 #聊天，@用户…",    "databaseMigrationBody": "请稍候。可能需要稍等片刻。",    "thisDevice": "此设备：",    "publicSpaces": "公开空间",    "passwordIsWrong": "你输入的密码有误",    "pleaseEnterYourCurrentPassword": "请输入你当前的密码",    "nothingFound": "未找到任何内容…",    "newPassword": "新的密码",    "passwordsDoNotMatch": "密码不匹配",    "select": "选择",    "pleaseChooseAStrongPassword": "请选择一个强密码",    "leaveEmptyToClearStatus": "留空以清除你的状态。",    "joinSpace": "加入空间",    "searchForUsers": "搜索 @用户…",    "initAppError": "在初始化应用时发生错误",    "sessionLostBody": "你的会话已丢失。请将此错误报告给开发者，网址为 {url}。错误消息为：{error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1235,10 +1223,7 @@
                 "type": "String"            }
         }
     },
-    "swipeRightToLeftToReply": "从右向左滑动进行回复",    "noMoreChatsFound": "找不到更多聊天…",    "space": "空间",    "goToSpace": "转到空间：{space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "标为未读",    "unread": "未读",    "userLevel": "{level} - 用户",    "@userLevel": {
+    "swipeRightToLeftToReply": "从右向左滑动进行回复",    "noMoreChatsFound": "找不到更多聊天…",    "space": "空间",    "markAsUnread": "标为未读",    "unread": "未读",    "userLevel": "{level} - 用户",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1348,7 +1333,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "日志",    "advancedConfigs": "高级配置",    "advancedConfigurations": "高级配置",    "signIn": "登录",    "createNewAccount": "创建新账户",    "signUpGreeting": "JuMiKK-Chat 是去中心化的！选择您希望创建账户的服务器！",    "signInGreeting": "已经有 Matrix 账户了？欢迎回来！选择 homeserver 登录。",    "theProcessWasCanceled": "过程被取消。",    "join": "加入",    "searchOrEnterHomeserverAddress": "搜索或输入 homeserver 地址",    "matrixId": "Matrix ID",    "setPowerLevel": "设置权限级别",    "makeModerator": "协管员",    "makeAdmin": "管理员",    "removeModeratorRights": "删除协管员权限",    "removeAdminRights": "删除管理员权限",    "powerLevel": "权限级别",    "setPowerLevelDescription": "权限级别定义群成员在这个聊天室中可以做什么，取值范围 0 到 100。",    "owner": "所有者",    "mute": "静音",    "@mute": {
+    "logs": "日志",    "advancedConfigs": "高级配置",    "advancedConfigurations": "高级配置",    "signIn": "登录",    "createNewAccount": "创建新账户",    "signUpGreeting": "JuMiKK-Chat 是去中心化的！选择您希望创建账户的服务器！",    "signInGreeting": "已经有 Matrix 账户了？欢迎回来！选择 homeserver 登录。",    "theProcessWasCanceled": "过程被取消。",    "searchOrEnterHomeserverAddress": "搜索或输入 homeserver 地址",    "matrixId": "Matrix ID",    "setPowerLevel": "设置权限级别",    "makeModerator": "协管员",    "makeAdmin": "管理员",    "removeModeratorRights": "删除协管员权限",    "removeAdminRights": "删除管理员权限",    "powerLevel": "权限级别",    "setPowerLevelDescription": "权限级别定义群成员在这个聊天室中可以做什么，取值范围 0 到 100。",    "owner": "所有者",    "mute": "静音",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "新建聊天",    "reset": "重置",    "supportFluffyChat": "支持 JuMiKK-Chat",    "support": "支持",    "setLowPriority": "设置低优先级",    "unsetLowPriority": "取消设置低优先级",    "playSoundOnNotification": "播放通知声音",    "addTag": "添加标签",    "removeTag": "删除标签",    "tagName": "标签名",    "createNewTag": "创建新标签",    "discardEdits": "有未保存的更改。放弃编辑吗？",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1536,5 +1521,37 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "{username} 启动了投票",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} 投了票",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "添加",    "willBeCreatedInSpace": "将在 {space} 空间中创建。",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "新建群",    "countUsersSelected": "选中了 {count} 名用户。",    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"            }
+        }
+    },
+    "spoiler": "剧透"}

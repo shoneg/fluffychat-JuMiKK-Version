@@ -289,9 +289,6 @@
     "devices": "Dispositivi",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Chat dirette",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Il nominativo è stato cambiato",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -362,9 +359,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Gruppo",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Il gruppo è pubblico",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Gruppi",    "@groups": {
@@ -793,9 +787,6 @@
     "unblockDevice": "Sblocca il dispositivo",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Dispositivo sconosciuto",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Algoritmo di crittografia sconosciuto",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -1006,10 +997,7 @@
                 "type": "String"            }
         }
     },
-    "unbanUserDescription": "L'utente potrà rientrare nella chat.",    "sendOnEnter": "Invia quando premi Invio",    "youRejectedTheInvitation": "Hai rifiutato l'invito",    "messagesStyle": "Messaggi:",    "newSpaceDescription": "Gli spazi ti permettono di consolidare le tue chat e di creare comunità private o pubbliche.",    "chatDescription": "Descrizione della chat",    "encryptThisChat": "Cifra questa chat",    "reopenChat": "Riapri la chat",    "addToBundle": "Aggiungi al bundle",    "spaceIsPublic": "Lo spazio è pubblico",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
-    "countFiles": "{count} file",    "@countFiles": {
+    "unbanUserDescription": "L'utente potrà rientrare nella chat.",    "sendOnEnter": "Invia quando premi Invio",    "youRejectedTheInvitation": "Hai rifiutato l'invito",    "messagesStyle": "Messaggi:",    "newSpaceDescription": "Gli spazi ti permettono di consolidare le tue chat e di creare comunità private o pubbliche.",    "chatDescription": "Descrizione della chat",    "encryptThisChat": "Cifra questa chat",    "reopenChat": "Riapri la chat",    "addToBundle": "Aggiungi al bundle",    "countFiles": "{count} file",    "@countFiles": {
         "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1154,13 +1142,13 @@
                 "type": "String"            }
         }
     },
-    "newSpace": "Nuovo spazio",    "emojis": "Emoji",    "commandHint_googly": "Invia degli occhi finti",    "createGroup": "Crea gruppo",    "time": "Tempo",    "custom": "Personalizzato",    "noBackupWarning": "Attenzione! Senza abilitare il backup della chat, perderai l'accesso ai tuoi messaggi crittografati. Si consiglia vivamente di abilitare il backup della chat prima di disconnettersi.",    "kickUserDescription": "L'utente è stato rimosso, ma non bannato. Nelle chat pubbliche, l'utente potrà rientrare quando vuole.",    "importNow": "Importa ora",    "pinMessage": "Fissa alla stanza",    "invite": "Invitare",    "unsupportedAndroidVersionLong": "Questa funzionalità richiede una versione di Android più recente. Si prega di verificare la presenza di aggiornamenti o supporto per Lineage OS.",    "storeSecurlyOnThisDevice": "Salva in modo sicuro su questo dispositivo",    "blockListDescription": "Puoi bloccare gli utenti che ti disturbano. Non sarai più in grado di ricevere messaggi o inviti alle stanze dalle persone che hai bloccato.",    "blockedUsers": "Utenti bloccati",    "blockUsername": "Nome utente da ignorare",    "createGroupAndInviteUsers": "Crea un gruppo e invita gli utenti",    "groupCanBeFoundViaSearch": "Il gruppo può essere cercato",    "noUsersFoundWithQuery": "Sfortunatamente non è stato trovato nessun utente con \"{query}\". Per favore controlla se hai fatto un errore di battitura.",    "@noUsersFoundWithQuery": {
+    "newSpace": "Nuovo spazio",    "emojis": "Emoji",    "commandHint_googly": "Invia degli occhi finti",    "createGroup": "Crea gruppo",    "time": "Tempo",    "custom": "Personalizzato",    "noBackupWarning": "Attenzione! Senza abilitare il backup della chat, perderai l'accesso ai tuoi messaggi crittografati. Si consiglia vivamente di abilitare il backup della chat prima di disconnettersi.",    "kickUserDescription": "L'utente è stato rimosso, ma non bannato. Nelle chat pubbliche, l'utente potrà rientrare quando vuole.",    "importNow": "Importa ora",    "pinMessage": "Fissa alla stanza",    "invite": "Invitare",    "unsupportedAndroidVersionLong": "Questa funzionalità richiede una versione di Android più recente. Si prega di verificare la presenza di aggiornamenti o supporto per Lineage OS.",    "storeSecurlyOnThisDevice": "Salva in modo sicuro su questo dispositivo",    "blockListDescription": "Puoi bloccare gli utenti che ti disturbano. Non sarai più in grado di ricevere messaggi o inviti alle stanze dalle persone che hai bloccato.",    "blockedUsers": "Utenti bloccati",    "blockUsername": "Nome utente da ignorare",    "noUsersFoundWithQuery": "Sfortunatamente non è stato trovato nessun utente con \"{query}\". Per favore controlla se hai fatto un errore di battitura.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "block": "Blocca",    "yourGlobalUserIdIs": "Il tuo ID dell'utente globale è: ",    "commandHint_sendraw": "Manda un json grezzo",    "wrongRecoveryKey": "Mi dispiace... questa non sembra essere la chiave di recupero corretta.",    "groupName": "Nome gruppo",    "databaseMigrationTitle": "Il database è ottimizzato",    "searchChatsRooms": "Cerca per #chat, @utenti...",    "databaseMigrationBody": "Attendere prego. L'operazione potrebbe richiedere un momento.",    "addChatOrSubSpace": "Aggiungi chat o sottospazio",    "publicSpaces": "Spazio pubblico",    "pleaseEnterYourCurrentPassword": "Per favore inserisci la tua password attuale",    "passwordIsWrong": "La password inserita è sbagliata",    "select": "Seleziona",    "newPassword": "Nuova password",    "pleaseChooseAStrongPassword": "Per favore scegli una password forte",    "thisDevice": "Questo dispositivo:",    "verifyOtherUser": "🔐 Verifica altro utente",    "verifyOtherUserDescription": "Se verifichi un altro utente, puoi essere certo di sapere a chi stai realmente scrivendo. 💪\n\nQuando inizi una verifica, tu e l'altro utente vedrete un popup nell'app. Lì vedrai una serie di emoji o numeri che dovrai confrontare tra loro.\n\nIl modo migliore per farlo è incontrarsi o avviare una videochiamata. 👭",    "verifyOtherDevice": "🔐 Verifica altro dispositivo",    "verifyOtherDeviceDescription": "Quando verifichi un altro dispositivo, questi dispositivi possono scambiarsi le chiavi, aumentando la tua sicurezza complessiva. 💪 Quando inizi una verifica, apparirà un popup nell'app su entrambi i dispositivi. Lì vedrai una serie di emoji o numeri che dovrai confrontare tra loro. È meglio avere entrambi i dispositivi a portata di mano prima di iniziare la verifica. 🤳",    "discover": "Scopri",    "leaveEmptyToClearStatus": "Lascia vuoto per cancellare il tuo stato.",    "incomingMessages": "Messaggi in arrivo",    "noChatsFoundHere": "Nessuna chat trovata. Inizia una nuova chat con qualcuno usando il pulsante qui sotto. ⤵️",    "unread": "Non letti",    "space": "Spazio",    "knock": "Bussa",    "hideInvalidOrUnknownMessageFormats": "Nascondi formati di messaggi non validi o sconosciuti",    "swipeRightToLeftToReply": "Scorri da destra a sinistra per rispondere",    "globalChatId": "ID chat globale",    "appLockDescription": "Blocca l'app con un codice PIN quando non è in uso",    "noOneCanJoin": "Nessuno può unirsi",    "usersMustKnock": "Gli utenti devono bussare",    "accessAndVisibility": "Accesso e visibilità",    "accessAndVisibilityDescription": "Chi è autorizzato a partecipare a questa chat e come è possibile scoprirla.",    "customEmojisAndStickers": "Emoji e adesivi personalizzati",    "customEmojisAndStickersBody": "Aggiungi o condividi emoji o adesivi personalizzati che possono essere utilizzati in qualsiasi chat.",    "hideRedactedMessages": "Mostra i messaggi rimossi",    "hideRedactedMessagesBody": "Se qualcuno rimuove un messaggio, il messaggio non sarà più visibile nella chat.",    "passwordRecoverySettings": "Impostazioni di recupero password",    "noMoreChatsFound": "Non sono state trovate altre chat...",    "stickers": "Adesivi",    "searchMore": "Cerca di più...",    "sessionLostBody": "La tua sessione è andata persa. Segnala questo errore agli sviluppatori all'indirizzo {url}. Il messaggio di errore è: {error}",    "@sessionLostBody": {
+    "block": "Blocca",    "yourGlobalUserIdIs": "Il tuo ID dell'utente globale è: ",    "commandHint_sendraw": "Manda un json grezzo",    "wrongRecoveryKey": "Mi dispiace... questa non sembra essere la chiave di recupero corretta.",    "groupName": "Nome gruppo",    "databaseMigrationTitle": "Il database è ottimizzato",    "searchChatsRooms": "Cerca per #chat, @utenti...",    "databaseMigrationBody": "Attendere prego. L'operazione potrebbe richiedere un momento.",    "publicSpaces": "Spazio pubblico",    "pleaseEnterYourCurrentPassword": "Per favore inserisci la tua password attuale",    "passwordIsWrong": "La password inserita è sbagliata",    "select": "Seleziona",    "newPassword": "Nuova password",    "pleaseChooseAStrongPassword": "Per favore scegli una password forte",    "thisDevice": "Questo dispositivo:",    "verifyOtherUser": "🔐 Verifica altro utente",    "verifyOtherUserDescription": "Se verifichi un altro utente, puoi essere certo di sapere a chi stai realmente scrivendo. 💪\n\nQuando inizi una verifica, tu e l'altro utente vedrete un popup nell'app. Lì vedrai una serie di emoji o numeri che dovrai confrontare tra loro.\n\nIl modo migliore per farlo è incontrarsi o avviare una videochiamata. 👭",    "verifyOtherDevice": "🔐 Verifica altro dispositivo",    "verifyOtherDeviceDescription": "Quando verifichi un altro dispositivo, questi dispositivi possono scambiarsi le chiavi, aumentando la tua sicurezza complessiva. 💪 Quando inizi una verifica, apparirà un popup nell'app su entrambi i dispositivi. Lì vedrai una serie di emoji o numeri che dovrai confrontare tra loro. È meglio avere entrambi i dispositivi a portata di mano prima di iniziare la verifica. 🤳",    "discover": "Scopri",    "leaveEmptyToClearStatus": "Lascia vuoto per cancellare il tuo stato.",    "incomingMessages": "Messaggi in arrivo",    "noChatsFoundHere": "Nessuna chat trovata. Inizia una nuova chat con qualcuno usando il pulsante qui sotto. ⤵️",    "unread": "Non letti",    "space": "Spazio",    "knock": "Bussa",    "hideInvalidOrUnknownMessageFormats": "Nascondi formati di messaggi non validi o sconosciuti",    "swipeRightToLeftToReply": "Scorri da destra a sinistra per rispondere",    "globalChatId": "ID chat globale",    "appLockDescription": "Blocca l'app con un codice PIN quando non è in uso",    "noOneCanJoin": "Nessuno può unirsi",    "usersMustKnock": "Gli utenti devono bussare",    "accessAndVisibility": "Accesso e visibilità",    "accessAndVisibilityDescription": "Chi è autorizzato a partecipare a questa chat e come è possibile scoprirla.",    "customEmojisAndStickers": "Emoji e adesivi personalizzati",    "customEmojisAndStickersBody": "Aggiungi o condividi emoji o adesivi personalizzati che possono essere utilizzati in qualsiasi chat.",    "hideRedactedMessages": "Mostra i messaggi rimossi",    "hideRedactedMessagesBody": "Se qualcuno rimuove un messaggio, il messaggio non sarà più visibile nella chat.",    "passwordRecoverySettings": "Impostazioni di recupero password",    "noMoreChatsFound": "Non sono state trovate altre chat...",    "stickers": "Adesivi",    "searchMore": "Cerca di più...",    "sessionLostBody": "La tua sessione è andata persa. Segnala questo errore agli sviluppatori all'indirizzo {url}. Il messaggio di errore è: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1259,10 +1247,7 @@
                 "type": "int"            }
         }
     },
-    "changeGeneralChatSettings": "Modifica le impostazioni generali della chat",    "loginWithMatrixId": "Accedi con il Matrix ID",    "changelog": "Registro delle modifiche",    "doesNotSeemToBeAValidHomeserver": "Non sembra essere un homeserver compatibile. URL sbagliato?",    "goToSpace": "Vai allo spazio: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "Contrassegna come non letto",    "aboutHomeserver": "Informazioni su {homeserver}",    "@aboutHomeserver": {
+    "changeGeneralChatSettings": "Modifica le impostazioni generali della chat",    "loginWithMatrixId": "Accedi con il Matrix ID",    "changelog": "Registro delle modifiche",    "doesNotSeemToBeAValidHomeserver": "Non sembra essere un homeserver compatibile. URL sbagliato?",    "markAsUnread": "Contrassegna come non letto",    "aboutHomeserver": "Informazioni su {homeserver}",    "@aboutHomeserver": {
         "type": "String",        "placeholders": {
             "homeserver": {
                 "type": "String"            }
@@ -1381,6 +1366,18 @@
                 "type": "String"            }
         }
     },
-    "signIn": "Accedi",    "createNewAccount": "Crea un nuovo account",    "signInGreeting": "Hai già un account su Matrix? Bentornato! Seleziona il tuo homeserver e accedi.",    "join": "Unisciti",    "searchOrEnterHomeserverAddress": "Cerca o inserisci l'indirizzo di un homeserver",    "matrixId": "ID Matrix",    "makeModerator": "Rendi moderatore",    "makeAdmin": "Rendi amministratore",    "removeModeratorRights": "Rimuovi i diritti di moderatore",    "removeAdminRights": "Rimuovi i diritti di amministratore",    "powerLevel": "Livello di permesso",    "setPowerLevelDescription": "I livelli di permesso definiscono cosa un membro può fare in questa stanza e di solito variano tra 0 e 100.",    "owner": "Proprietario",    "mute": "Silenzia",    "@mute": {
+    "signIn": "Accedi",    "createNewAccount": "Crea un nuovo account",    "signInGreeting": "Hai già un account su Matrix? Bentornato! Seleziona il tuo homeserver e accedi.",    "searchOrEnterHomeserverAddress": "Cerca o inserisci l'indirizzo di un homeserver",    "matrixId": "ID Matrix",    "makeModerator": "Rendi moderatore",    "makeAdmin": "Rendi amministratore",    "removeModeratorRights": "Rimuovi i diritti di moderatore",    "removeAdminRights": "Rimuovi i diritti di amministratore",    "powerLevel": "Livello di permesso",    "setPowerLevelDescription": "I livelli di permesso definiscono cosa un membro può fare in questa stanza e di solito variano tra 0 e 100.",    "owner": "Proprietario",    "mute": "Silenzia",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
-    "createNewChat": "Crea una nuova chat",    "supportFluffyChat": "Supporta JuMiKK-Chat",    "setLowPriority": "Imposta priorità bassa",    "unsetLowPriority": "Rimuovi priorità bassa",    "playSoundOnNotification": "Riproduci suono per le notifiche",    "addTag": "Aggiungi un'etichetta",    "removeTag": "Rimuovi l'etichetta",    "tagName": "Nome dell'etichetta",    "createNewTag": "Crea una nuova etichetta",    "hideRoomsInSpaces": "Nascondi le stanze che sono in uno spazio"}
+    "createNewChat": "Crea una nuova chat",    "supportFluffyChat": "Supporta JuMiKK-Chat",    "setLowPriority": "Imposta priorità bassa",    "unsetLowPriority": "Rimuovi priorità bassa",    "playSoundOnNotification": "Riproduci suono per le notifiche",    "addTag": "Aggiungi un'etichetta",    "removeTag": "Rimuovi l'etichetta",    "tagName": "Nome dell'etichetta",    "createNewTag": "Crea una nuova etichetta",    "hideRoomsInSpaces": "Nascondi le stanze che sono in uno spazio",    "accountsAndSettings": "Account e impostazioni",    "@accountsAndSettings": {
+        "type": "String",        "placeholders": {}
+    },
+    "openFile": "Apri file",    "@openFile": {
+        "type": "String",        "placeholders": {}
+    },
+    "updateAvailable": "Aggiornamento {version} disponibile",    "@updateAvailable": {
+        "type": "String",        "placeholders": {
+            "version": {
+                "type": "String"            }
+        }
+    },
+    "download": "Scarica"}

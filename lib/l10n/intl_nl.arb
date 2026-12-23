@@ -340,9 +340,6 @@
     "devices": "Apparaten",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Directe chats",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "De naam is gewijzigd",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Groep",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Groep is publiek",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Groepen",    "@groups": {
@@ -855,9 +849,6 @@
     "sourceCode": "Broncode",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Space is publiek",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Spacenaam",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -903,9 +894,6 @@
         }
     },
     "unblockDevice": "Deblokkeer apparaat",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Onbekend apparaat",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Onbekend versleutelingsalgoritme",    "@unknownEncryptionAlgorithm": {
@@ -1154,7 +1142,7 @@
                 "type": "String"            }
         }
     },
-    "learnMore": "Lees meer",    "roomUpgradeDescription": "De chat zal dan opnieuw gemaakt worden met de nieuwe kamerversie. Alle deelnemers worden geïnformeerd dat ze moeten overstappen naar de nieuwe chat. Je kan meer lezen over kamerversies op https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Vul een getal in groter dan 0",    "kickUserDescription": "De persoon is verwijderd uit de chat, maar is niet verbannen. In publieke chats kan de persoon op elk moment opnieuw deelnemen.",    "joinSpace": "Toetreden tot de space",    "block": "Blokkeren",    "blockedUsers": "Geblokkeerde personen",    "searchChatsRooms": "Zoek #chats, @personen...",    "swipeRightToLeftToReply": "Veeg van rechts naar links om te reageren",    "customEmojisAndStickers": "Aangepaste emoji's en stickers",    "accessAndVisibilityDescription": "Wie mag toetreden tot deze chat en hoe de chat ontdekt kan worden.",    "customEmojisAndStickersBody": "Voeg toe of deel aangepaste emoji's en stickers die in elke chat gebruikt kunnen worden.",    "hideRedactedMessages": "Verwijderde berichten verbergen",    "hideRedactedMessagesBody": "Als iemand een bericht verwijdert is dit bericht niet meer zichtbaar in de chat.",    "hideInvalidOrUnknownMessageFormats": "Ongeldige of onbekende berichtformaten verbergen",    "passwordRecoverySettings": "Wachtwoordherstel-instellingen",    "knock": "Klop",    "noOneCanJoin": "Niemand kan deelnemen",    "yourGlobalUserIdIs": "Je Matrix-ID is: ",    "appLockDescription": "Vergendel de app wanneer het niet gebruikt wordt met een pincode",    "globalChatId": "Globale chat ID",    "accessAndVisibility": "Toegang en zichtbaarheid",    "publicSpaces": "Publieke spaces",    "blockUsername": "Negeer inlognaam",    "publicChatAddresses": "Publieke chat adressen",    "createNewAddress": "Creëer nieuw adres",    "noMoreChatsFound": "Geen chats gevonden...",    "knocking": "Kloppen",    "space": "Space",    "unread": "Ongelezen",    "groupName": "Groepsnaam",    "changeGeneralChatSettings": "Algemene chat instellingen wijzigen",    "searchForUsers": "Zoek @personen...",    "searchMore": "Zoek meer...",    "groupCanBeFoundViaSearch": "Groep kan gevonden worden via zoeken",    "searchIn": "Zoek in chat \"{chat}\"...",    "@searchIn": {
+    "learnMore": "Lees meer",    "roomUpgradeDescription": "De chat zal dan opnieuw gemaakt worden met de nieuwe kamerversie. Alle deelnemers worden geïnformeerd dat ze moeten overstappen naar de nieuwe chat. Je kan meer lezen over kamerversies op https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Vul een getal in groter dan 0",    "kickUserDescription": "De persoon is verwijderd uit de chat, maar is niet verbannen. In publieke chats kan de persoon op elk moment opnieuw deelnemen.",    "joinSpace": "Toetreden tot de space",    "block": "Blokkeren",    "blockedUsers": "Geblokkeerde personen",    "searchChatsRooms": "Zoek #chats, @personen...",    "swipeRightToLeftToReply": "Veeg van rechts naar links om te reageren",    "customEmojisAndStickers": "Aangepaste emoji's en stickers",    "accessAndVisibilityDescription": "Wie mag toetreden tot deze chat en hoe de chat ontdekt kan worden.",    "customEmojisAndStickersBody": "Voeg toe of deel aangepaste emoji's en stickers die in elke chat gebruikt kunnen worden.",    "hideRedactedMessages": "Verwijderde berichten verbergen",    "hideRedactedMessagesBody": "Als iemand een bericht verwijdert is dit bericht niet meer zichtbaar in de chat.",    "hideInvalidOrUnknownMessageFormats": "Ongeldige of onbekende berichtformaten verbergen",    "passwordRecoverySettings": "Wachtwoordherstel-instellingen",    "knock": "Klop",    "noOneCanJoin": "Niemand kan deelnemen",    "yourGlobalUserIdIs": "Je Matrix-ID is: ",    "appLockDescription": "Vergendel de app wanneer het niet gebruikt wordt met een pincode",    "globalChatId": "Globale chat ID",    "accessAndVisibility": "Toegang en zichtbaarheid",    "publicSpaces": "Publieke spaces",    "blockUsername": "Negeer inlognaam",    "publicChatAddresses": "Publieke chat adressen",    "createNewAddress": "Creëer nieuw adres",    "noMoreChatsFound": "Geen chats gevonden...",    "knocking": "Kloppen",    "space": "Space",    "unread": "Ongelezen",    "groupName": "Groepsnaam",    "changeGeneralChatSettings": "Algemene chat instellingen wijzigen",    "searchForUsers": "Zoek @personen...",    "searchMore": "Zoek meer...",    "searchIn": "Zoek in chat \"{chat}\"...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1207,7 +1195,7 @@
                 "type": "String"            }
         }
     },
-    "createGroupAndInviteUsers": "Maak groep en nodig personen uit",    "chatCanBeDiscoveredViaSearchOnServer": "Chat kan worden gevonden via een zoekopdracht op {server}",    "@chatCanBeDiscoveredViaSearchOnServer": {
+    "chatCanBeDiscoveredViaSearchOnServer": "Chat kan worden gevonden via een zoekopdracht op {server}",    "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",        "placeholders": {
             "server": {
                 "type": "String"            }
@@ -1219,7 +1207,7 @@
                 "type": "String"            }
         }
     },
-    "databaseMigrationTitle": "Database is geoptimaliseerd",    "databaseMigrationBody": "Een ogenblik. Dit kan even duren.",    "commandHint_sendraw": "Stuur kale json",    "passwordIsWrong": "Je ingevoerde wachtwoord is fout",    "newPassword": "Nieuw wachtwoord",    "pleaseChooseAStrongPassword": "Kies a.j.b. een sterk wachtwoord",    "select": "Selecteer",    "leaveEmptyToClearStatus": "Laat leeg om jouw status te herstellen.",    "addChatOrSubSpace": "Voeg chat of subspace toe",    "pleaseEnterYourCurrentPassword": "Vul je huidige wachtwoord in",    "passwordsDoNotMatch": "Wachtwoorden komen niet overeen",    "thisDevice": "Dit apparaat:",    "contentNotificationSettings": "Contentmelding instellingen",    "roomNotificationSettings": "Kamermelding instellingen",    "userSpecificNotificationSettings": "Persoon specifieke melding instellingen",    "otherNotificationSettings": "Andere melding instellingen",    "notificationRuleContainsUserName": "Bevat naam van persoon",    "notificationRuleContainsUserNameDescription": "Stuur een melding als een bericht je inlognaam vermeld.",    "notificationRuleMaster": "Alle meldingen uitschakelen",    "notificationRuleMasterDescription": "Overschrijf alle andere regels en schakel alle meldingen uit.",    "notificationRuleMemberEventDescription": "Meldingen voor chat-gebeurtenissen uitschakelen.",    "notificationRuleIsUserMention": "Persoonvermelding",    "initAppError": "Er is een fout opgetreden bij het laden van de app",    "requestedKeyVerification": "{sender} vraagt een sleutelverificatie",    "@requestedKeyVerification": {
+    "databaseMigrationTitle": "Database is geoptimaliseerd",    "databaseMigrationBody": "Een ogenblik. Dit kan even duren.",    "commandHint_sendraw": "Stuur kale json",    "passwordIsWrong": "Je ingevoerde wachtwoord is fout",    "newPassword": "Nieuw wachtwoord",    "pleaseChooseAStrongPassword": "Kies a.j.b. een sterk wachtwoord",    "select": "Selecteer",    "leaveEmptyToClearStatus": "Laat leeg om jouw status te herstellen.",    "pleaseEnterYourCurrentPassword": "Vul je huidige wachtwoord in",    "passwordsDoNotMatch": "Wachtwoorden komen niet overeen",    "thisDevice": "Dit apparaat:",    "contentNotificationSettings": "Contentmelding instellingen",    "roomNotificationSettings": "Kamermelding instellingen",    "userSpecificNotificationSettings": "Persoon specifieke melding instellingen",    "otherNotificationSettings": "Andere melding instellingen",    "notificationRuleContainsUserName": "Bevat naam van persoon",    "notificationRuleContainsUserNameDescription": "Stuur een melding als een bericht je inlognaam vermeld.",    "notificationRuleMaster": "Alle meldingen uitschakelen",    "notificationRuleMasterDescription": "Overschrijf alle andere regels en schakel alle meldingen uit.",    "notificationRuleMemberEventDescription": "Meldingen voor chat-gebeurtenissen uitschakelen.",    "notificationRuleIsUserMention": "Persoonvermelding",    "initAppError": "Er is een fout opgetreden bij het laden van de app",    "requestedKeyVerification": "{sender} vraagt een sleutelverificatie",    "@requestedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1256,9 +1244,6 @@
             "sender": {
                 "type": "String"            }
         }
-    },
-    "goToSpace": "Ga naar space: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "contactServerSecurity": "Contact opnemen met serverbeveiliger",    "newChatRequest": "📩 Nieuw chat verzoek",    "updateInstalled": "🎉 Update {version} geïnstalleerd!",    "@updateInstalled": {
         "type": "String",        "placeholders": {
@@ -1348,7 +1333,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Logs",    "advancedConfigs": "Geavanceerde configuratie",    "advancedConfigurations": "Geavanceerde configuraties",    "signIn": "Log in",    "createNewAccount": "Registreer nieuw account",    "signUpGreeting": "JuMiKK-Chat is decentraal! Kies een server waar je wil voor jouw account en laten we gaan!",    "signInGreeting": "Heb je al een Matrix account? Welkom terug! Kies jouw server en log in.",    "theProcessWasCanceled": "Het proces is geannuleerd.",    "join": "Deelnemen",    "searchOrEnterHomeserverAddress": "Zoek of voer serveradres in",    "matrixId": "Matrix-ID",    "setPowerLevel": "Rechtenniveau instellen",    "makeModerator": "Maak moderator",    "makeAdmin": "Maak beheerder",    "removeModeratorRights": "Verwijder moderator-rechten",    "removeAdminRights": "Verwijder beheerder-rechten",    "powerLevel": "Rechtenniveau",    "setPowerLevelDescription": "Rechtenniveau's definiëren wat een persoon mag doen in deze chat en variëren meestal tussen 0 en 100.",    "owner": "Eigenaar",    "mute": "Demp",    "@mute": {
+    "logs": "Logs",    "advancedConfigs": "Geavanceerde configuratie",    "advancedConfigurations": "Geavanceerde configuraties",    "signIn": "Log in",    "createNewAccount": "Registreer nieuw account",    "signUpGreeting": "JuMiKK-Chat is decentraal! Kies een server waar je wil voor jouw account en laten we gaan!",    "signInGreeting": "Heb je al een Matrix account? Welkom terug! Kies jouw server en log in.",    "theProcessWasCanceled": "Het proces is geannuleerd.",    "searchOrEnterHomeserverAddress": "Zoek of voer serveradres in",    "matrixId": "Matrix-ID",    "setPowerLevel": "Rechtenniveau instellen",    "makeModerator": "Maak moderator",    "makeAdmin": "Maak beheerder",    "removeModeratorRights": "Verwijder moderator-rechten",    "removeAdminRights": "Verwijder beheerder-rechten",    "powerLevel": "Rechtenniveau",    "setPowerLevelDescription": "Rechtenniveau's definiëren wat een persoon mag doen in deze chat en variëren meestal tussen 0 en 100.",    "owner": "Eigenaar",    "mute": "Demp",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Creëer nieuw chat",    "reset": "Resetten",    "supportFluffyChat": "JuMiKK-Chat steunen",    "support": "Steunen",    "setLowPriority": "Lage prioriteit instellen",    "unsetLowPriority": "Lage prioriteit uitschakelen",    "playSoundOnNotification": "Meldingsgeluid afspelen",    "addTag": "Tag toevoegen",    "removeTag": "Tag verwijderen",    "tagName": "Tagnaam",    "createNewTag": "Nieuwe tag maken",    "discardEdits": "Je hebt wijzigingen die nog niet zijn opgeslagen. Wil je de wijzigingen ongedaan maken?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1521,4 +1506,28 @@
                 "type": "String"            }
         }
     },
-    "download": "Downloaden",    "sharedLocation": "Gedeelde locatie"}
+    "download": "Downloaden",    "sharedLocation": "Gedeelde locatie",    "pasteImage": "Afbeelding plakken",    "noImageInClipboard": "Geen afbeelding op het klembord",    "doYouAlsoWantToBlock": "Wil je deze persoon ook blokkeren?",    "declineAndBlock": "Afwijzen en blokkeren",    "senderHasInvitedYouToTheChat": "{sender} heeft je uitgenodigd voor de chat '{nameOrAlias}'.",    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "nameOrAlias": {
+                "type": "String"            }
+        }
+    },
+    "senderHasInvitedYouToTheSpace": "{sender} heeft je uitgenodigd voor de space '{nameOrAlias}'.",    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "nameOrAlias": {
+                "type": "String"            }
+        }
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "spoiler": "Spoiler"}

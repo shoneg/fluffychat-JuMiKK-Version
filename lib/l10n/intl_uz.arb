@@ -384,9 +384,6 @@
     "devices": "Qurilmalar",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Shaxsiy suhbatlar",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "globalChatId": "Ommaviy suhbat IDʼsi",    "accessAndVisibility": "Kirish va koʻrinish",    "accessAndVisibilityDescription": "Bu suhbatga kim qoʻshilishi mumkin va suhbatni qanday topish mumkin.",    "customEmojisAndStickers": "Maxsus emojilar va stikerlar",    "customEmojisAndStickersBody": "Istalgan suhbatda ishlatilishi mumkin boʻlgan maxsus emojilar yoki stikerlarni qoʻshing yoki ulashing.",    "emoteShortcode": "Emote qisqa kodi",    "@emoteShortcode": {
         "type": "String",        "placeholders": {}
     },
@@ -423,10 +420,7 @@
     "group": "Guruh",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "chatDescription": "Suhbat tavsifi",    "chatDescriptionHasBeenChanged": "Suhbat tavsifi oʻzgartirildi",    "groupIsPublic": "Guruh ommaviy",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
-    "groups": "Guruhlar",    "@groups": {
+    "chatDescription": "Suhbat tavsifi",    "chatDescriptionHasBeenChanged": "Suhbat tavsifi oʻzgartirildi",    "groups": "Guruhlar",    "@groups": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "{displayname} bilan guruh",    "@groupWith": {
@@ -910,9 +904,6 @@
     "sourceCode": "Manba kodi",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Guruh ochiq",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Guruh nomi",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -964,9 +955,6 @@
         }
     },
     "unblockDevice": "Qurilmani blokdan chiqarish",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Notanish qurilma",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Noma’lum shifrlash algoritmi",    "@unknownEncryptionAlgorithm": {
@@ -1104,7 +1092,7 @@
                 "type": "String"            }
         }
     },
-    "searchChatsRooms": "Qidiruv #chats, @users...",    "publicChatAddresses": "Ommaviy suhbat manzillari",    "addChatOrSubSpace": "Suhbat yoki sub-maydon qoʻshing",    "searchIn": "Suhbat \"{chat}\"da qidiring...",    "@searchIn": {
+    "searchChatsRooms": "Qidiruv #chats, @users...",    "publicChatAddresses": "Ommaviy suhbat manzillari",    "searchIn": "Suhbat \"{chat}\"da qidiring...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1156,7 +1144,7 @@
                 "type": "String"            }
         }
     },
-    "knocking": "Taqillatmoqda",    "nothingFound": "Hech nima topilmadi...",    "groupName": "Guruh nomi",    "createGroupAndInviteUsers": "Guruh yaratish va foydalanuvchilarni taklif qilish",    "groupCanBeFoundViaSearch": "Guruh qidiruv orqali topilishi mumkin",    "wrongRecoveryKey": "Kechirasiz... bu toʻgʻri tiklash kaliti emasga oʻxshaydi.",    "commandHint_sendraw": "Xom jsonni yuborish",    "databaseMigrationTitle": "Maʼlumotlar bazasi optimallashtirilgan",    "databaseMigrationBody": "Iltimos, kuting. Bu biroz vaqt olishi mumkin.",    "leaveEmptyToClearStatus": "Holatingizni tozalash uchun boʻsh qoldiring.",    "select": "Tanlash",    "searchForUsers": "@users ni qidiring...",    "pleaseEnterYourCurrentPassword": "Iltimos, joriy maxfiy soʻzingizni kiriting",    "newPassword": "Yangi maxfiy soʻz",    "pleaseChooseAStrongPassword": "Iltimos kuchli maxfiy soʻz tanlang",    "passwordsDoNotMatch": "Maxfiy soʻzlar mos kelmadi",    "passwordIsWrong": "Siz kiritgan maxfiy soʻz xato",    "createNewAddress": "Yangi manzil yarating",    "joinSpace": "Maydonga qoʻshiling",    "publicSpaces": "Ommaviy maydonlar",    "thisDevice": "Ushbu qurilma:",    "initAppError": "Ilovani ishga tushirishda xatolik yuz berdi",    "searchMore": "Koʻproq qidirish...",    "gallery": "Galereya",    "files": "Fayllar",    "sessionLostBody": "Seansingiz yoʻqoldi. Iltimos, ushbu xato haqida {url} manzilidagi dasturchilarga xabar bering. Xato xabari: {error}",    "@sessionLostBody": {
+    "knocking": "Taqillatmoqda",    "nothingFound": "Hech nima topilmadi...",    "groupName": "Guruh nomi",    "wrongRecoveryKey": "Kechirasiz... bu toʻgʻri tiklash kaliti emasga oʻxshaydi.",    "commandHint_sendraw": "Xom jsonni yuborish",    "databaseMigrationTitle": "Maʼlumotlar bazasi optimallashtirilgan",    "databaseMigrationBody": "Iltimos, kuting. Bu biroz vaqt olishi mumkin.",    "leaveEmptyToClearStatus": "Holatingizni tozalash uchun boʻsh qoldiring.",    "select": "Tanlash",    "searchForUsers": "@users ni qidiring...",    "pleaseEnterYourCurrentPassword": "Iltimos, joriy maxfiy soʻzingizni kiriting",    "newPassword": "Yangi maxfiy soʻz",    "pleaseChooseAStrongPassword": "Iltimos kuchli maxfiy soʻz tanlang",    "passwordsDoNotMatch": "Maxfiy soʻzlar mos kelmadi",    "passwordIsWrong": "Siz kiritgan maxfiy soʻz xato",    "createNewAddress": "Yangi manzil yarating",    "joinSpace": "Maydonga qoʻshiling",    "publicSpaces": "Ommaviy maydonlar",    "thisDevice": "Ushbu qurilma:",    "initAppError": "Ilovani ishga tushirishda xatolik yuz berdi",    "searchMore": "Koʻproq qidirish...",    "gallery": "Galereya",    "files": "Fayllar",    "sessionLostBody": "Seansingiz yoʻqoldi. Iltimos, ushbu xato haqida {url} manzilidagi dasturchilarga xabar bering. Xato xabari: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1210,9 +1198,6 @@
     },
     "incomingMessages": "Kiruvchi xabarlar",    "stickers": "Stikerlar",    "discover": "Kashf etish",    "commandHint_ignore": "Berilgan matriks ID e’tiborga olinmasin",    "commandHint_unignore": "Berilgan matriks IDni e’tiborsiz qoldirish",    "noDatabaseEncryption": "Bu platformada ma’lumotlar bazasini shifrlash ishlamaydi",    "thereAreCountUsersBlocked": "Hozirda {count} ta foydalanuvchi bloklangan.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
-    },
-    "goToSpace": "Maydonga o‘tish: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "markAsUnread": "Ochilmagan deb belgilash",    "userLevel": "{level} - Foydalanuvchi",    "@userLevel": {
         "type": "String",        "placeholders": {

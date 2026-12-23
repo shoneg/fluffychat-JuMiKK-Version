@@ -298,9 +298,6 @@
     "displaynameHasBeenChanged": "Pinalitan na ang display name",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Mga Direktang Chat",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "downloadFile": "I-download ang file",    "@downloadFile": {
         "type": "String",        "placeholders": {}
     },
@@ -474,10 +471,7 @@
     "group": "Grupo",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "swipeRightToLeftToReply": "Mag-swipe pakaliwa o kanan para tumugon",    "noMoreChatsFound": "Wala nang mga chat na nahanap…",    "unread": "Hindi nabasa",    "groupIsPublic": "Pampubliko ang grupo",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
-    "groups": "Mga grupo",    "@groups": {
+    "swipeRightToLeftToReply": "Mag-swipe pakaliwa o kanan para tumugon",    "noMoreChatsFound": "Wala nang mga chat na nahanap…",    "unread": "Hindi nabasa",    "groups": "Mga grupo",    "@groups": {
         "type": "String",        "placeholders": {}
     },
     "chatDescription": "Paglalarawan ng chat",    "chatDescriptionHasBeenChanged": "Nabago ang paglalarawan ng chat",    "groupWith": "Grupo kasama kay/sa {displayname}",    "@groupWith": {
@@ -693,9 +687,6 @@
         "type": "String",        "placeholders": {}
     },
     "@reportMessage": {
-        "type": "String",        "placeholders": {}
-    },
-    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "@userLevel": {

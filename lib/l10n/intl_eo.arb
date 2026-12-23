@@ -335,9 +335,6 @@
     "devices": "Aparatoj",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Rektaj babiloj",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Prezenta nomo ŝanĝiĝis",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -417,9 +414,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupo",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Grupo estas publika",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupoj",    "@groups": {
@@ -831,9 +825,6 @@
     "sourceCode": "Fontkodo",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Aro estas publika",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Nomo de aro",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -879,9 +870,6 @@
         }
     },
     "unblockDevice": "Malbloki aparaton",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Nekonata aparato",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Nekonata ĉifra algoritmo",    "@unknownEncryptionAlgorithm": {

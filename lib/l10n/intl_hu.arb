@@ -299,9 +299,6 @@
     "group": "Csoport",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "groupIsPublic": "A csoport nyilvános",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "groupWith": "Csoport {displayname}-al",    "@groupWith": {
         "type": "String",        "placeholders": {
             "displayname": {
@@ -644,9 +641,6 @@
     "unblockDevice": "Eszköz blokkolás feloldása",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Ismeretlen eszköz",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Ismeretlen titkosítási algoritmus",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -768,9 +762,6 @@
         "type": "String",        "placeholders": {}
     },
     "edit": "Szerkeszt",    "@edit": {
-        "type": "String",        "placeholders": {}
-    },
-    "directChats": "Privát Csevegések",    "@directChats": {
         "type": "String",        "placeholders": {}
     },
     "repeatPassword": "Jelszó ismétlése",    "addEmail": "E-mail-cím hozzáadása",    "@addEmail": {
@@ -1028,10 +1019,7 @@
     "youRejectedTheInvitation": "Visszautasította a meghívást",    "messagesStyle": "Üzenetek:",    "newSpaceDescription": "A terek lehetővé teszik a csevegések konszolidációját, ezáltal létrehozva publikus vagy privát közösségeket.",    "chatDescription": "Csevegés leírás",    "pleaseFollowInstructionsOnWeb": "Kérem, kövesse az instrukciókat az oldalon, és nyomjon a tovább gombra.",    "@pleaseFollowInstructionsOnWeb": {
         "type": "String",        "placeholders": {}
     },
-    "encryptThisChat": "A csevegés titkosítása",    "reopenChat": "Csevegés újranyitása",    "addToBundle": "Hozzáadás fiókcsoporthoz",    "spaceIsPublic": "A tér publikus",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
-    "countFiles": "{count} fájl",    "@countFiles": {
+    "encryptThisChat": "A csevegés titkosítása",    "reopenChat": "Csevegés újranyitása",    "addToBundle": "Hozzáadás fiókcsoporthoz",    "countFiles": "{count} fájl",    "@countFiles": {
         "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1166,7 +1154,7 @@
                 "type": "String"            }
         }
     },
-    "searchForUsers": "Keressen @felhasználókat...",    "joinSpace": "Csatlakozás a térre",    "publicSpaces": "Nyilvános terek",    "databaseMigrationTitle": "Adatbázis optimalizálva",    "leaveEmptyToClearStatus": "Hagyja üresen a státusz kitörléséhez.",    "pleaseEnterYourCurrentPassword": "Kérem adja meg jelenlegi jelszavát",    "newPassword": "Új jelszó",    "addChatOrSubSpace": "Csevegés vagy al-tér hozzáadása",    "pleaseChooseAStrongPassword": "Kérem válasszon egy erős jelszót",    "passwordsDoNotMatch": "A jelszavak nem egyeznek",    "passwordIsWrong": "Hibás a beírt jelszava",    "thisDevice": "Ez az eszköz:",    "sendTypingNotificationsDescription": "A csevegés többi tagja látja amikor gépel.",    "sendReadReceiptsDescription": "A csevegés többi tagja láthatja, ha olvasta az üzeneteiket.",    "sendReadReceipts": "Olvasási igazolás küldése",    "formattedMessages": "Formázott üzenetek",    "formattedMessagesDescription": "Formázott szöveg - mint például félkövér - megjelenítése \"markdown\"-al.",    "verifyOtherUser": "🔐 Más felhasználó igazolása",    "verifyOtherDevice": "🔐 Más eszköz hitelesítése",    "sessionLostBody": "A munkamenete elvesződött. Kérem jelentse ezt a fejlesztőknek a {url} címen. A hiba szövege a következő: {error}",    "@sessionLostBody": {
+    "searchForUsers": "Keressen @felhasználókat...",    "joinSpace": "Csatlakozás a térre",    "publicSpaces": "Nyilvános terek",    "databaseMigrationTitle": "Adatbázis optimalizálva",    "leaveEmptyToClearStatus": "Hagyja üresen a státusz kitörléséhez.",    "pleaseEnterYourCurrentPassword": "Kérem adja meg jelenlegi jelszavát",    "newPassword": "Új jelszó",    "pleaseChooseAStrongPassword": "Kérem válasszon egy erős jelszót",    "passwordsDoNotMatch": "A jelszavak nem egyeznek",    "passwordIsWrong": "Hibás a beírt jelszava",    "thisDevice": "Ez az eszköz:",    "sendTypingNotificationsDescription": "A csevegés többi tagja látja amikor gépel.",    "sendReadReceiptsDescription": "A csevegés többi tagja láthatja, ha olvasta az üzeneteiket.",    "sendReadReceipts": "Olvasási igazolás küldése",    "formattedMessages": "Formázott üzenetek",    "formattedMessagesDescription": "Formázott szöveg - mint például félkövér - megjelenítése \"markdown\"-al.",    "verifyOtherUser": "🔐 Más felhasználó igazolása",    "verifyOtherDevice": "🔐 Más eszköz hitelesítése",    "sessionLostBody": "A munkamenete elvesződött. Kérem jelentse ezt a fejlesztőknek a {url} címen. A hiba szövege a következő: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1212,7 +1200,7 @@
                 "type": "String"            }
         }
     },
-    "incomingMessages": "Bejövő üzenetek",    "nothingFound": "Nincs találat...",    "select": "Kiválaszt",    "stickers": "Matricák",    "discover": "Felfedezés",    "groupName": "Csoport név",    "createGroupAndInviteUsers": "Hozzon létre egy csoportot és hívjon meg felhasználókat",    "groupCanBeFoundViaSearch": "A csoportokat kereséssel találhatja meg",    "verifyOtherUserDescription": "Ha megerősít egy másik felhasználót, akkor teljesen biztos lehet abban kivel cseveg. 💪\n\nA megerősítési folyamat kezdetekor megjelenik egy felugró ablak mindkettőjüknél. Ekkor egy hangulatjel vagy szám sor összehasonlítási folyamat veszi kezdetét.\n\nA legpraktikusabb módja ennek, hogy találkozzanak, vagy videó hívás során beszéljék meg. 👭",    "verifyOtherDeviceDescription": "Amikor egy másik eszközt hitelesít, az eszközök kulcsokat cserélnek egymás között, ezáltal növelve az összbiztonságot. 💪 Amikor megkezdődik a folyamat, mind a két eszközön megjelenik egy felugró üzenet. Hangulatjelek és számok sorozata fog megjelenni, amit össze tud hasonlítani a két eszközön. Érdemes tehát mind a két eszközt a közelben tartani. 🤳",    "accessAndVisibility": "Hozzáférés és láthatóság",    "accessAndVisibilityDescription": "Ki számára engedélyezett a csevegéshez való csatlakozás, és hogyan találhatja azt meg.",    "hideInvalidOrUnknownMessageFormats": "Érvénytelen vagy ismeretlen üzenetformátum elrejtése",    "passwordRecoverySettings": "Jelszó-helyreállítási beállítások",    "noOneCanJoin": "Senki sem csatlakozhat",    "chatCanBeDiscoveredViaSearchOnServer": "Csevegés felfedezhető a {server} szerveren történő kereséssel",    "@chatCanBeDiscoveredViaSearchOnServer": {
+    "incomingMessages": "Bejövő üzenetek",    "nothingFound": "Nincs találat...",    "select": "Kiválaszt",    "stickers": "Matricák",    "discover": "Felfedezés",    "groupName": "Csoport név",    "verifyOtherUserDescription": "Ha megerősít egy másik felhasználót, akkor teljesen biztos lehet abban kivel cseveg. 💪\n\nA megerősítési folyamat kezdetekor megjelenik egy felugró ablak mindkettőjüknél. Ekkor egy hangulatjel vagy szám sor összehasonlítási folyamat veszi kezdetét.\n\nA legpraktikusabb módja ennek, hogy találkozzanak, vagy videó hívás során beszéljék meg. 👭",    "verifyOtherDeviceDescription": "Amikor egy másik eszközt hitelesít, az eszközök kulcsokat cserélnek egymás között, ezáltal növelve az összbiztonságot. 💪 Amikor megkezdődik a folyamat, mind a két eszközön megjelenik egy felugró üzenet. Hangulatjelek és számok sorozata fog megjelenni, amit össze tud hasonlítani a két eszközön. Érdemes tehát mind a két eszközt a közelben tartani. 🤳",    "accessAndVisibility": "Hozzáférés és láthatóság",    "accessAndVisibilityDescription": "Ki számára engedélyezett a csevegéshez való csatlakozás, és hogyan találhatja azt meg.",    "hideInvalidOrUnknownMessageFormats": "Érvénytelen vagy ismeretlen üzenetformátum elrejtése",    "passwordRecoverySettings": "Jelszó-helyreállítási beállítások",    "noOneCanJoin": "Senki sem csatlakozhat",    "chatCanBeDiscoveredViaSearchOnServer": "Csevegés felfedezhető a {server} szerveren történő kereséssel",    "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",        "placeholders": {
             "server": {
                 "type": "String"            }
@@ -1247,10 +1235,7 @@
                 "type": "String"            }
         }
     },
-    "changelog": "Változásnapló",    "sendCanceled": "Küldés visszavonva",    "noChatsFoundHere": "Itt még nem található csevegés. Kezdjen egy új csevegést valakivel a lenti gomb segítéségvel. ⤵️",    "goToSpace": "Ugrás a {space} térre",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "changeTheCanonicalRoomAlias": "Csevegés fő, nyilvános címének változtatása",    "chatPermissionsDescription": "Adja meg milyen erősségi szint kell egyes csevegési művelethez. A 0, 50 és 100-as szintek általában felhasználókat, moderátorokat és adminisztrátorokat jelölnek de bármilyen szintezés lehetséges.",    "userLevel": "{level} - Felhasználó",    "@userLevel": {
+    "changelog": "Változásnapló",    "sendCanceled": "Küldés visszavonva",    "noChatsFoundHere": "Itt még nem található csevegés. Kezdjen egy új csevegést valakivel a lenti gomb segítéségvel. ⤵️",    "changeTheCanonicalRoomAlias": "Csevegés fő, nyilvános címének változtatása",    "chatPermissionsDescription": "Adja meg milyen erősségi szint kell egyes csevegési művelethez. A 0, 50 és 100-as szintek általában felhasználókat, moderátorokat és adminisztrátorokat jelölnek de bármilyen szintezés lehetséges.",    "userLevel": "{level} - Felhasználó",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }

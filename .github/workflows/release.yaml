@@ -22,8 +22,6 @@ jobs:
         with:
           flutter-version-file: .fvmrc
           cache: true
-      - uses: dtolnay/rust-toolchain@stable
-      - run: rustup component add rust-src --toolchain nightly-x86_64-unknown-linux-gnu
       - run: flutter pub get
       - name: Prepare web
         run: ./scripts/prepare-web.sh
@@ -158,6 +156,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
+      # Workaround for https://github.com/subosito/flutter-action/issues/408
+      - run: choco install unzip -y 
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
@@ -236,7 +236,7 @@ jobs:
       - name: Check out Git repository
         uses: actions/checkout@v7
       - name: Log in to the Container registry
-        uses: docker/login-action@v4.7.0
+        uses: docker/login-action@v4.8.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
@@ -268,7 +268,6 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
-      - uses: dtolnay/rust-toolchain@stable
       - name: Install Fastlane
         working-directory: ios
         run: gem install fastlane -NV
@@ -300,7 +299,6 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
-      - uses: dtolnay/rust-toolchain@stable
       - name: Install Fastlane
         working-directory: macos
         run: gem install fastlane -NV
@@ -309,5 +307,11 @@ jobs:
           MATCH_GIT_BASIC_AUTHORIZATION: ${{ secrets.MATCH_GIT_BASIC_AUTHORIZATION }}
           MATCH_PASSWORD: ${{ secrets.FASTLANE_MATCH_PASSWORD }}
           APP_STORE_API_KEY: ${{ secrets.APP_STORE_API_KEY }}
-        run: fastlane rc # Add `fastlane release` on release tags once the first release is out
+          FASTLANE_XCODEBUILD_SETTINGS_TIMEOUT: 120
+        run: |
+          if [[ $GITHUB_REF_NAME == rc* ]]; then
+            fastlane rc internal_only:true
+          else
+            fastlane rc # Use `fastlane release` once macOS goes to production
+          fi
         working-directory: macos

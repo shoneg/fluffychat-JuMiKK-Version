@@ -340,9 +340,6 @@
     "devices": "Dispositivos",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Conversas diretas",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "O nome de exibição foi alterado",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Grupo",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "O grupo é público",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupos",    "@groups": {
@@ -855,9 +849,6 @@
     "sourceCode": "Código-fonte",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "O espaço é público",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Nome do espaço",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -903,9 +894,6 @@
         }
     },
     "unblockDevice": "Desbloquear dispositivo",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Dispositivo desconhecido",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Algoritmo de criptografia desconhecido",    "@unknownEncryptionAlgorithm": {
@@ -1154,13 +1142,13 @@
     "noChatDescriptionYet": "Nenhuma descrição para a conversa foi criada ainda.",    "learnMore": "Saiba mais",    "chatDescriptionHasBeenChanged": "Descrição da conversa alterada",    "roomUpgradeDescription": "A conversa será recriada com a nova versão de sala. Todos participantes será notificados e terão que migrar para a nova sala. Você pode encontrar mais informações sobre versões de sala em https://spec.matrix.org/latest/room/",    "pleaseEnterANumber": "Digite um número maior que 0",    "jump": "Pular",    "sorryThatsNotPossible": "Desculpe... isto não é possível",    "shareInviteLink": "Compartilhar link de convite",    "emoteKeyboardNoRecents": "Emojis recentes aparecem aqui...",    "@emoteKeyboardNoRecents": {
         "type": "String",        "placeholders": {}
     },
-    "createGroup": "Criar grupo",    "noBackupWarning": "Atenção! Se não ativar o backup de conversas, você perderá acesso a suas mensagens criptografadas. É altamente recomendável ativar o backup antes de sair.",    "kickUserDescription": "O usuário foi expulso da conversa, mas não banido. Em conversas públicas, o usuário pode entrar novamente a qualquer momento.",    "invite": "Convidar",    "blockListDescription": "Você pode bloquear usuários que estejam te perturbando. Você não receberá mensagens ou convites de usuários na sua lista pessoal de bloqueios.",    "createGroupAndInviteUsers": "Criar um grupo e convidar pessoas",    "thisDevice": "Este dispositivo:",    "publicSpaces": "Espaços públicos",    "blockedUsers": "Usuários bloqueados",    "passwordIsWrong": "A senha digitada está incorreta",    "pleaseEnterYourCurrentPassword": "Digite sua senha atual",    "groupCanBeFoundViaSearch": "Grupos podem ser encontrados por pesquisa",    "noUsersFoundWithQuery": "Infelizmente, não foi encontrado usuário com \"{query}\". Verifique se digitou corretamente.",    "@noUsersFoundWithQuery": {
+    "createGroup": "Criar grupo",    "noBackupWarning": "Atenção! Se não ativar o backup de conversas, você perderá acesso a suas mensagens criptografadas. É altamente recomendável ativar o backup antes de sair.",    "kickUserDescription": "O usuário foi expulso da conversa, mas não banido. Em conversas públicas, o usuário pode entrar novamente a qualquer momento.",    "invite": "Convidar",    "blockListDescription": "Você pode bloquear usuários que estejam te perturbando. Você não receberá mensagens ou convites de usuários na sua lista pessoal de bloqueios.",    "thisDevice": "Este dispositivo:",    "publicSpaces": "Espaços públicos",    "blockedUsers": "Usuários bloqueados",    "passwordIsWrong": "A senha digitada está incorreta",    "pleaseEnterYourCurrentPassword": "Digite sua senha atual",    "noUsersFoundWithQuery": "Infelizmente, não foi encontrado usuário com \"{query}\". Verifique se digitou corretamente.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "block": "Bloquear",    "nothingFound": "Nada foi encontrado...",    "yourGlobalUserIdIs": "Seu ID global de usuário é: ",    "newPassword": "Nova senha",    "passwordsDoNotMatch": "As senhas não correspondem",    "commandHint_sendraw": "Enviar JSON puro",    "wrongRecoveryKey": "Desculpe... esta não parece ser a chave de recuperação correta.",    "select": "Selecionar",    "pleaseChooseAStrongPassword": "Escolha uma senha forte",    "blockUsername": "Ignorar nome de usuário",    "addChatOrSubSpace": "Adicionar conversa ou subespaço",    "groupName": "Nome do grupo",    "leaveEmptyToClearStatus": "Deixe em branco para limpar seu estado.",    "joinSpace": "Entrar no espaço",    "searchForUsers": "Pesquisar por @usuários...",    "databaseMigrationTitle": "O banco de dados está otimizado",    "searchChatsRooms": "Pesquisar por #conversas, @usuários...",    "databaseMigrationBody": "Aguarde. Isto pode demorar um pouco.",    "formattedMessagesDescription": "Exibir conteúdo de mensagem rico, como texto em negrito usando markdown.",    "verifyOtherUser": "🔐 Verificar outro usuário",    "verifyOtherDevice": "🔐 Verificar outro dispositivo",    "acceptedKeyVerification": "{sender} aceitou a verificação de chaves",    "@acceptedKeyVerification": {
+    "block": "Bloquear",    "nothingFound": "Nada foi encontrado...",    "yourGlobalUserIdIs": "Seu ID global de usuário é: ",    "newPassword": "Nova senha",    "passwordsDoNotMatch": "As senhas não correspondem",    "commandHint_sendraw": "Enviar JSON puro",    "wrongRecoveryKey": "Desculpe... esta não parece ser a chave de recuperação correta.",    "select": "Selecionar",    "pleaseChooseAStrongPassword": "Escolha uma senha forte",    "blockUsername": "Ignorar nome de usuário",    "groupName": "Nome do grupo",    "leaveEmptyToClearStatus": "Deixe em branco para limpar seu estado.",    "joinSpace": "Entrar no espaço",    "searchForUsers": "Pesquisar por @usuários...",    "databaseMigrationTitle": "O banco de dados está otimizado",    "searchChatsRooms": "Pesquisar por #conversas, @usuários...",    "databaseMigrationBody": "Aguarde. Isto pode demorar um pouco.",    "formattedMessagesDescription": "Exibir conteúdo de mensagem rico, como texto em negrito usando markdown.",    "verifyOtherUser": "🔐 Verificar outro usuário",    "verifyOtherDevice": "🔐 Verificar outro dispositivo",    "acceptedKeyVerification": "{sender} aceitou a verificação de chaves",    "@acceptedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1284,9 +1272,6 @@
             "count": {
                 "type": "int"            }
         }
-    },
-    "goToSpace": "Ir ao espaço: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "loginWithMatrixId": "Conectar com ID Matrix",    "calculatingFileSize": "Calculando o tamanho do arquivo...",    "oneOfYourDevicesIsNotVerified": "Um dos seus dispositivos não está verificado",    "manageAccount": "Gerenciar conta",    "newChatRequest": "📩 Nova solicitação de conversa",    "userLevel": "{level} - Usuário",    "@userLevel": {
         "type": "String",        "placeholders": {

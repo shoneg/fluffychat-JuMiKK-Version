@@ -14,7 +14,6 @@ import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:matrix/matrix.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
 
 import '../../widgets/qr_code_viewer.dart';
@@ -147,13 +146,24 @@ class NewPrivateChatView extends StatelessWidget {
                             title: Text(L10n.of(context).createGroup),
                             onTap: () => context.go('/rooms/newgroup'),
                           ),
+                          ListTile(
+                            leading: CircleAvatar(
+                              backgroundColor:
+                                  theme.colorScheme.primaryContainer,
+                              foregroundColor:
+                                  theme.colorScheme.onPrimaryContainer,
+                              child: const Icon(Icons.workspaces_outlined),
+                            ),
+                            title: Text(L10n.of(context).createNewSpace),
+                            onTap: () => context.go('/rooms/newspace'),
+                          ),
                           if (PlatformInfos.isMobile)
                             ListTile(
                               leading: CircleAvatar(
                                 backgroundColor:
-                                    theme.colorScheme.primaryContainer,
+                                    theme.colorScheme.primaryFixedDim,
                                 foregroundColor:
-                                    theme.colorScheme.onPrimaryContainer,
+                                    theme.colorScheme.onPrimaryFixed,
                                 child: const Icon(
                                   Icons.qr_code_scanner_outlined,
                                 ),
@@ -264,8 +274,7 @@ class NewPrivateChatView extends StatelessWidget {
                               final contact = result[i];
                               final displayname =
                                   contact.displayName ??
-                                  contact.userId.localpart ??
-                                  contact.userId;
+                                  contact.userId.localpart;
                               return ListTile(
                                 leading: Avatar(
                                   name: displayname,

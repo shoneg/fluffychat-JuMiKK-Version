@@ -23,9 +23,6 @@
     "commandHint_cuddle": "Nosūtīt samīļojienu",    "chats": "Tērzēšanas",    "@chats": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Nezināma ierīce",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "emoteShortcode": "Emocijas īskods",    "@emoteShortcode": {
         "type": "String",        "placeholders": {}
     },
@@ -35,10 +32,7 @@
     "admin": "Pārvaldītājs",    "@admin": {
         "type": "String",        "placeholders": {}
     },
-    "reportErrorDescription": "😭 Ak nē! Kaut kas nogāja greizi. Ja ir vēlēšanas, par šo nepilnību var ziņot izstrādātājiem.",    "directChats": "Tiešās tērzēšanas",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
-    "inviteContactToGroup": "Uzaicināt kontaktpersonu {groupName}",    "@inviteContactToGroup": {
+    "reportErrorDescription": "😭 Ak nē! Kaut kas nogāja greizi. Ja ir vēlēšanas, par šo nepilnību var ziņot izstrādātājiem.",    "inviteContactToGroup": "Uzaicināt kontaktpersonu {groupName}",    "@inviteContactToGroup": {
         "type": "String",        "placeholders": {
             "groupName": {
                 "type": "String"            }
@@ -284,9 +278,6 @@
         "type": "String",        "placeholders": {}
     },
     "addToBundle": "Pievienot komplektam",    "reportMessage": "Ziņot par ziņu",    "@reportMessage": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "Vieta ir publiska",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "all": "Viss",    "@all": {
@@ -767,9 +758,6 @@
     "compareNumbersMatch": "Lūgums salīdzināt skaitļus",    "@compareNumbersMatch": {
         "type": "String",        "placeholders": {}
     },
-    "groupIsPublic": "Kopa ir publiska",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "verifyStart": "Uzsākt apliecināšanu",    "@verifyStart": {
         "type": "String",        "placeholders": {}
     },
@@ -1145,7 +1133,7 @@
                 "type": "String"            }
         }
     },
-    "appLockDescription": "Aizslēgt lietotni, kad tā netiek izmantota, ar PIN kodu",    "globalChatId": "Vispārējais tērzēšanas Id",    "accessAndVisibilityDescription": "Kam ir ļauts pievienoties šai tērzēšanai un kā tērzēšana var tikt atklāta.",    "customEmojisAndStickers": "Pielāgotas emocijzīmes un uzlīmes",    "customEmojisAndStickersBody": "Pievienot vai kopīgot pielāgotas emocijzīmes vai uzlīmes, kas var tikt izmantotas jebkurā tērzēšanā.",    "hideInvalidOrUnknownMessageFormats": "Paslēpt nederīgus vai nezināmus ziņu formātus",    "blockUsername": "Neņemt vērā lietotājvārdu",    "accessAndVisibility": "Piekļuve un redzamība",    "hideRedactedMessages": "Paslēpt labošanas ziņas",    "hideRedactedMessagesBody": "Ja kāds labo ziņu, tā vairs nebūs redzama tērzēšanā.",    "blockListDescription": "Ir iespējams liegt traucējošus lietotājus. Nebūs iespējams saņem jebkādas ziņas vai uzaicinājumus uz istabām no lietotājiem, kas ir personīgajā liegumu sarakstā.",    "wrongRecoveryKey": "Atvaino... Nešķiet, ka šī būtu pareiza atkopes atslēga.",    "block": "Liegt",    "passwordRecoverySettings": "Paroles atkopes iestatījumi",    "blockedUsers": "Liegtie lietotāji",    "searchForUsers": "Meklēt @lietotājus...",    "pleaseEnterYourCurrentPassword": "Lūgums ievadīt savu pašreizējo paroli",    "publicSpaces": "Publiskas vietas",    "joinSpace": "Pievienoties vietai",    "createGroupAndInviteUsers": "Izveidot kopu un uzaicināt lietotājus",    "groupCanBeFoundViaSearch": "Kopu var atrast meklēšanā",    "commandHint_sendraw": "Nosūtīt neapstrādātu JSON",    "newPassword": "Jauna parole",    "sendReadReceipts": "Nosūtīt lasīšanas atskaites",    "verifyOtherUser": "🔐 Apliecināt otru lietotāju",    "verifyOtherDevice": "🔐 Apliecināt otru ierīci",    "yourGlobalUserIdIs": "Vispārējais lietotāja Id ir: ",    "select": "Atlasīt",    "initAppError": "Atgadījās kļūda lietotnes sāknēšanas laikā",    "formattedMessages": "Formatētas ziņas",    "canceledKeyVerification": "{sender} atcēla atslēgas apliecināšanu",    "@canceledKeyVerification": {
+    "appLockDescription": "Aizslēgt lietotni, kad tā netiek izmantota, ar PIN kodu",    "globalChatId": "Vispārējais tērzēšanas Id",    "accessAndVisibilityDescription": "Kam ir ļauts pievienoties šai tērzēšanai un kā tērzēšana var tikt atklāta.",    "customEmojisAndStickers": "Pielāgotas emocijzīmes un uzlīmes",    "customEmojisAndStickersBody": "Pievienot vai kopīgot pielāgotas emocijzīmes vai uzlīmes, kas var tikt izmantotas jebkurā tērzēšanā.",    "hideInvalidOrUnknownMessageFormats": "Paslēpt nederīgus vai nezināmus ziņu formātus",    "blockUsername": "Neņemt vērā lietotājvārdu",    "accessAndVisibility": "Piekļuve un redzamība",    "hideRedactedMessages": "Paslēpt labošanas ziņas",    "hideRedactedMessagesBody": "Ja kāds labo ziņu, tā vairs nebūs redzama tērzēšanā.",    "blockListDescription": "Ir iespējams liegt traucējošus lietotājus. Nebūs iespējams saņem jebkādas ziņas vai uzaicinājumus uz istabām no lietotājiem, kas ir personīgajā liegumu sarakstā.",    "wrongRecoveryKey": "Atvaino... Nešķiet, ka šī būtu pareiza atkopes atslēga.",    "block": "Liegt",    "passwordRecoverySettings": "Paroles atkopes iestatījumi",    "blockedUsers": "Liegtie lietotāji",    "searchForUsers": "Meklēt @lietotājus...",    "pleaseEnterYourCurrentPassword": "Lūgums ievadīt savu pašreizējo paroli",    "publicSpaces": "Publiskas vietas",    "joinSpace": "Pievienoties vietai",    "commandHint_sendraw": "Nosūtīt neapstrādātu JSON",    "newPassword": "Jauna parole",    "sendReadReceipts": "Nosūtīt lasīšanas atskaites",    "verifyOtherUser": "🔐 Apliecināt otru lietotāju",    "verifyOtherDevice": "🔐 Apliecināt otru ierīci",    "yourGlobalUserIdIs": "Vispārējais lietotāja Id ir: ",    "select": "Atlasīt",    "initAppError": "Atgadījās kļūda lietotnes sāknēšanas laikā",    "formattedMessages": "Formatētas ziņas",    "canceledKeyVerification": "{sender} atcēla atslēgas apliecināšanu",    "@canceledKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1195,7 +1183,7 @@
                 "type": "String"            }
         }
     },
-    "addChatOrSubSpace": "Pievienot tērzēšanu vai apakškopienu",    "formattedMessagesDescription": "Attēlot bagātinātu ziņu saturu, piemēram, ar Markdown iezīmētu treknrakstu.",    "sessionLostBody": "Sesija ir zaudēta. Lūgums ziņot par šo kļūdu izstrādātājiem {url}. Kļūdas ziņojums ir: {error}",    "@sessionLostBody": {
+    "formattedMessagesDescription": "Attēlot bagātinātu ziņu saturu, piemēram, ar Markdown iezīmētu treknrakstu.",    "sessionLostBody": "Sesija ir zaudēta. Lūgums ziņot par šo kļūdu izstrādātājiem {url}. Kļūdas ziņojums ir: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1243,9 +1231,6 @@
             "level": {
                 "type": "int"            }
         }
-    },
-    "goToSpace": "Doties uz vietu: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "changeGeneralChatSettings": "Mainīt vispārējos tērzēšanas iestatījumus",    "inviteOtherUsers": "Uzaicināt šajā tērzēšanā citus lietotājus",    "changeTheChatPermissions": "Mainīt tērzēšanas atļaujas",    "chatPermissionsDescription": "Noteikt, kurš spēka līmenis ir nepieciešams noteiktām darbībām šajā tērzēšanā. Spēka līmeņi 0, 50 un 100 parasti atbilst lietotājiem, moderatoriem un pārvaldītājiem, bet ir iespējams jebkāds iedalījums.",    "doesNotSeemToBeAValidHomeserver": "Neizskatās pēc saderīga mājasservera. Nepareizs URL?",    "loginWithMatrixId": "Pieteikties ar Matrix-Id",    "updateInstalled": "🎉 Atjauninājums {version} uzstādīts!",    "@updateInstalled": {
         "type": "String",        "placeholders": {
@@ -1339,7 +1324,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Žurnāli",    "advancedConfigs": "Izvērsta konfigurācijas",    "advancedConfigurations": "Izvērstas konfigurācijas",    "theProcessWasCanceled": "Darbība tika atcelta.",    "signIn": "Pieteikties",    "createNewAccount": "Izveidot jaunu kontu",    "signUpGreeting": "JuMiKK-Chat ir decentralizēta. Jāatlasa serveris, kurā ir vēlēšanās izveidot savu kontu, un aiziet!",    "signInGreeting": "Jau ir Matrix konts? Laipni lūdzam atpakaļ! Jāatlasa savs mājasserveris un jāpiesakās.",    "reset": "Atiestatīt",    "createNewTag": "Izveidot jaunu birku",    "join": "Pievienoties",    "createNewChat": "Izveidot jaunu tērzēšanu",    "makeModerator": "Padarīt par satura pārraudzītāju",    "tagName": "Birkas nosaukums",    "setPowerLevelDescription": "Tiesību līmeņi nosaka, ko dalībniekam ir ļauts darīt šajā istabā, un parasti ir starp 0 un 100.",    "matrixId": "Matrix Id",    "support": "Atbalstīt",    "setPowerLevel": "Iestatīt tiesību līmeni",    "mute": "Apklusināt",    "@mute": {
+    "logs": "Žurnāli",    "advancedConfigs": "Izvērsta konfigurācijas",    "advancedConfigurations": "Izvērstas konfigurācijas",    "theProcessWasCanceled": "Darbība tika atcelta.",    "signIn": "Pieteikties",    "createNewAccount": "Izveidot jaunu kontu",    "signUpGreeting": "JuMiKK-Chat ir decentralizēta. Jāatlasa serveris, kurā ir vēlēšanās izveidot savu kontu, un aiziet!",    "signInGreeting": "Jau ir Matrix konts? Laipni lūdzam atpakaļ! Jāatlasa savs mājasserveris un jāpiesakās.",    "reset": "Atiestatīt",    "createNewTag": "Izveidot jaunu birku",    "createNewChat": "Izveidot jaunu tērzēšanu",    "makeModerator": "Padarīt par satura pārraudzītāju",    "tagName": "Birkas nosaukums",    "setPowerLevelDescription": "Tiesību līmeņi nosaka, ko dalībniekam ir ļauts darīt šajā istabā, un parasti ir starp 0 un 100.",    "matrixId": "Matrix Id",    "support": "Atbalstīt",    "setPowerLevel": "Iestatīt tiesību līmeni",    "mute": "Apklusināt",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "removeModeratorRights": "Noņemt satura pārraudzītāja tiesības",    "addTag": "Pievienot birku",    "removeAdminRights": "Noņemt pārvaldītāja tiesības",    "owner": "Īpašnieks",    "powerLevel": "Tiesību līmenis",    "playSoundOnNotification": "Atskaņot paziņojuma skaņu",    "makeAdmin": "Padarīt par pārvaldītāju",    "searchOrEnterHomeserverAddress": "Meklēt vai ievadīt mājasservera adresi",    "unsetLowPriority": "Noņemt zemu svatīgumu",    "setLowPriority": "Iestatīt zemu svarīgumu",    "removeTag": "Noņemt birku",    "supportFluffyChat": "Atbalstīt JuMiKK-Chat",    "discardEdits": "Ir nesaglabātas izmaiņas. Atmest labojumus?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1503,4 +1488,18 @@
                 "type": "String"            }
         }
     },
-    "preferSpeaker": "Priekšroku dot skaļrunim"}
+    "preferSpeaker": "Priekšroku dot skaļrunim",    "updateAvailable": "Pieejams atjauninājums {version}",    "@updateAvailable": {
+        "type": "String",        "placeholders": {
+            "version": {
+                "type": "String"            }
+        }
+    },
+    "download": "Lejupielādēt",    "sharedLocation": "Kopīgota atrašanās vieta",    "pasteImage": "Ielīmēt attēlu",    "noImageInClipboard": "Starpliktuvē nav attēlu",    "doYouAlsoWantToBlock": "Vai vēlies arī liegt šo lietotāju?",    "declineAndBlock": "Noraidīt un liegt",    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    }
+}

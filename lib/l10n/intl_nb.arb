@@ -272,9 +272,6 @@
     "devices": "Enheter",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Direktesludringer",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Visningsnavn endret",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -345,9 +342,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Gruppe",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Gruppen er offentlig",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Grupper",    "@groups": {
@@ -761,9 +755,6 @@
     "unblockDevice": "Opphev blokkering av enhet",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Ukjent enhet",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Ukjent krypteringsalgoritme",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -964,10 +955,7 @@
                 "type": "String"            }
         }
     },
-    "approve": "Godkjenn",    "goToSpace": "Gå til romgruppe: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "userLevel": "{level} - Bruker",    "@userLevel": {
+    "approve": "Godkjenn",    "userLevel": "{level} - Bruker",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1022,7 +1010,7 @@
                 "type": "String"            }
         }
     },
-    "chatDescriptionHasBeenChanged": "Chatbeskrivelsen er endret",    "whyIsThisMessageEncrypted": "Hvorfor er denne meldingen uleselig?",    "yourGlobalUserIdIs": "Din globale bruker-ID er: ",    "searchChatsRooms": "Søk etter #chatter, @brukere...",    "groupName": "Gruppenavn",    "createGroupAndInviteUsers": "Opprett en gruppe og inviter brukere",    "invite": "Inviter",    "wrongPinEntered": "Feil PIN-kode oppgitt! Prøv igjen om {seconds} sekunder...",    "@wrongPinEntered": {
+    "chatDescriptionHasBeenChanged": "Chatbeskrivelsen er endret",    "whyIsThisMessageEncrypted": "Hvorfor er denne meldingen uleselig?",    "yourGlobalUserIdIs": "Din globale bruker-ID er: ",    "searchChatsRooms": "Søk etter #chatter, @brukere...",    "groupName": "Gruppenavn",    "invite": "Inviter",    "wrongPinEntered": "Feil PIN-kode oppgitt! Prøv igjen om {seconds} sekunder...",    "@wrongPinEntered": {
         "type": "String",        "placeholders": {
             "seconds": {
                 "type": "int"            }
@@ -1287,7 +1275,7 @@
                 "type": "String"            }
         }
     },
-    "notificationRuleMessageDescription": "Varsler brukeren om generelle meldinger.",    "notificationRuleSuppressEditsDescription": "Demper varsler for redigerte meldinger.",    "notificationRuleEncryptedDescription": "Varsler brukeren om meldinger i krypterte rom.",    "notificationRuleRoomServerAcl": "Romserverens tilgangskontrolliste",    "notificationRuleRoomOneToOneDescription": "Varsler brukeren om meldinger i én-til-én-rom.",    "notificationRuleJitsiDescription": "Varsler brukeren om hendelser i Jitsi-widgeten.",    "customReaction": "Egendefinert reaksjon",    "pause": "Pause",    "longPressToRecordVoiceMessage": "Langt trykk for å spille inn talemelding.",    "startPoll": "Start avstemning",    "endPoll": "Avslutt avstemning",    "answersVisible": "Svar synlige",    "addAnswerOption": "Legg til svaralternativ",    "answerOption": "Svaralternativ",    "allowMultipleAnswers": "Tillat flere svar",    "pollHasBeenEnded": "Avstemningen er avsluttet",    "roomUpgradeDescription": "Chatten vil deretter bli gjenskapt med den nye romversjonen. Alle deltakere vil bli varslet om at de må bytte til den nye chatten. Du kan finne ut mer om romversjoner på https://spec.matrix.org/latest/rooms/",    "groupCanBeFoundViaSearch": "Gruppen kan finnes via søk",    "commandHint_sendraw": "Send raw json",    "replyInThread": "Svar i tråden",    "sessionLostBody": "Sesjonen din er tapt. Vennligst rapporter denne feilen til utviklerne på {url}. Feilmeldingen er: {error}",    "@sessionLostBody": {
+    "notificationRuleMessageDescription": "Varsler brukeren om generelle meldinger.",    "notificationRuleSuppressEditsDescription": "Demper varsler for redigerte meldinger.",    "notificationRuleEncryptedDescription": "Varsler brukeren om meldinger i krypterte rom.",    "notificationRuleRoomServerAcl": "Romserverens tilgangskontrolliste",    "notificationRuleRoomOneToOneDescription": "Varsler brukeren om meldinger i én-til-én-rom.",    "notificationRuleJitsiDescription": "Varsler brukeren om hendelser i Jitsi-widgeten.",    "customReaction": "Egendefinert reaksjon",    "pause": "Pause",    "longPressToRecordVoiceMessage": "Langt trykk for å spille inn talemelding.",    "startPoll": "Start avstemning",    "endPoll": "Avslutt avstemning",    "answersVisible": "Svar synlige",    "addAnswerOption": "Legg til svaralternativ",    "answerOption": "Svaralternativ",    "allowMultipleAnswers": "Tillat flere svar",    "pollHasBeenEnded": "Avstemningen er avsluttet",    "roomUpgradeDescription": "Chatten vil deretter bli gjenskapt med den nye romversjonen. Alle deltakere vil bli varslet om at de må bytte til den nye chatten. Du kan finne ut mer om romversjoner på https://spec.matrix.org/latest/rooms/",    "commandHint_sendraw": "Send raw json",    "replyInThread": "Svar i tråden",    "sessionLostBody": "Sesjonen din er tapt. Vennligst rapporter denne feilen til utviklerne på {url}. Feilmeldingen er: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1302,9 +1290,6 @@
         }
     },
     "noChatsFoundHere": "Ingen chatter her. Bruk knappen under for å starte en ny samtale. ⤵️",    "changedTheChatDescription": "{username} endret beskrivelsen av chatten",    "changedTheChatName": "{username} endret navnet på chatten",    "commandHint_markasdm": "Marker som rom for direktemeldinger for den angitte Matrix-IDen",    "setAsCanonicalAlias": "Angi som hovedalias",    "@setAsCanonicalAlias": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "Romgruppen er offentlig",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "spaceName": "Navn på romgruppe",    "@spaceName": {
@@ -1354,7 +1339,7 @@
                 "type": "String"            }
         }
     },
-    "confirmEventUnpin": "Er du sikker på at du vil løsne hendelsen permanent?",    "newSpaceDescription": "Romgrupper lar deg samle chattene dine og bygge private eller offentlige fellesskap.",    "chatPermissionsDescription": "Definer hvilket tilgangsnivå som kreves for bestemte handlinger i denne chatten. Nivåene 0, 50 og 100 representerer vanligvis brukere, moderatorer og administratorer, men alle mellomtrinn er mulige.",    "knocking": "Banker på",    "noKeyForThisMessage": "Dette kan skje hvis meldingen ble sendt før du logget inn på kontoen din på denne enheten.\n\nDet er også mulig at senderen har blokkert enheten din, eller at noe gikk galt med internettforbindelsen.\n\nEr du i stand til å lese meldingen i en annen sesjon? Da kan du overføre meldingen fra den! Gå til Innstillinger > Enheter og sørg for at enhetene dine har verifisert hverandre. Neste gang du åpner rommet og begge sesjonene er i forgrunnen, vil nøklene bli overført automatisk.\n\nVil du unngå å miste nøklene når du logger ut eller bytter enhet? Sørg for at du har aktivert sikkerhetskopiering av chat i innstillingene.",    "report": "rapportere",    "signIn": "Logg på",    "createNewAccount": "Opprett ny konto",    "signUpGreeting": "JuMiKK-Chat er desentralisert! Velg en server der du vil opprette kontoen din, så kjører vi på!",    "signInGreeting": "Har du allerede en Matrix-konto? Velkommen tilbake! Velg hjemmeserveren din og logg inn.",    "theProcessWasCanceled": "Prosessen ble avbrutt.",    "join": "Bli med",    "searchOrEnterHomeserverAddress": "Søk eller angi adresse til hjemmeserver",    "matrixId": "Matrix ID",    "setPowerLevel": "Angi styrkenivå",    "makeModerator": "Gjør til moderator",    "makeAdmin": "Gjør til admin",    "removeModeratorRights": "Fjern moderator-rettigheter",    "removeAdminRights": "Fjern admin-rettigheter",    "powerLevel": "Styrkenivå",    "setPowerLevelDescription": "Styrkenivåer definerer hva et medlem har lov til å gjøre i dette rommet, og varierer vanligvis mellom 0 og 100.",    "owner": "Eier",    "mute": "Demp",    "@mute": {
+    "confirmEventUnpin": "Er du sikker på at du vil løsne hendelsen permanent?",    "newSpaceDescription": "Romgrupper lar deg samle chattene dine og bygge private eller offentlige fellesskap.",    "chatPermissionsDescription": "Definer hvilket tilgangsnivå som kreves for bestemte handlinger i denne chatten. Nivåene 0, 50 og 100 representerer vanligvis brukere, moderatorer og administratorer, men alle mellomtrinn er mulige.",    "knocking": "Banker på",    "noKeyForThisMessage": "Dette kan skje hvis meldingen ble sendt før du logget inn på kontoen din på denne enheten.\n\nDet er også mulig at senderen har blokkert enheten din, eller at noe gikk galt med internettforbindelsen.\n\nEr du i stand til å lese meldingen i en annen sesjon? Da kan du overføre meldingen fra den! Gå til Innstillinger > Enheter og sørg for at enhetene dine har verifisert hverandre. Neste gang du åpner rommet og begge sesjonene er i forgrunnen, vil nøklene bli overført automatisk.\n\nVil du unngå å miste nøklene når du logger ut eller bytter enhet? Sørg for at du har aktivert sikkerhetskopiering av chat i innstillingene.",    "report": "rapportere",    "signIn": "Logg på",    "createNewAccount": "Opprett ny konto",    "signUpGreeting": "JuMiKK-Chat er desentralisert! Velg en server der du vil opprette kontoen din, så kjører vi på!",    "signInGreeting": "Har du allerede en Matrix-konto? Velkommen tilbake! Velg hjemmeserveren din og logg inn.",    "theProcessWasCanceled": "Prosessen ble avbrutt.",    "searchOrEnterHomeserverAddress": "Søk eller angi adresse til hjemmeserver",    "matrixId": "Matrix ID",    "setPowerLevel": "Angi styrkenivå",    "makeModerator": "Gjør til moderator",    "makeAdmin": "Gjør til admin",    "removeModeratorRights": "Fjern moderator-rettigheter",    "removeAdminRights": "Fjern admin-rettigheter",    "powerLevel": "Styrkenivå",    "setPowerLevelDescription": "Styrkenivåer definerer hva et medlem har lov til å gjøre i dette rommet, og varierer vanligvis mellom 0 og 100.",    "owner": "Eier",    "mute": "Demp",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Opprett ny chat",    "reset": "Nullstill",    "supportFluffyChat": "Støtt JuMiKK-Chat",    "support": "Støtte",    "setLowPriority": "Sett lav prioritet",    "unsetLowPriority": "Fjern lav prioritet",    "playSoundOnNotification": "Spill av lyd ved varsling",    "addTag": "Legg til emneknagg",    "removeTag": "Fjern emneknagg",    "tagName": "Navn på emneknagg",    "createNewTag": "Opprett ny emneknagg",    "discardEdits": "Du har endringer som ikke er lagret. Vil du forkaste endringene?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1548,5 +1533,25 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "{username} startet en avstemning",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} stemte i en avstemning",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "Legg til",    "newGroup": "Ny gruppe",    "spoiler": "Spoiler"}

@@ -55,9 +55,6 @@
     "fromTheInvitation": "Pro invitation",    "@fromTheInvitation": {
         "type": "String",        "placeholders": {}
     },
-    "groupIsPublic": "Gruppe es public",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "help": "Auxilie",    "@help": {
         "type": "String",        "placeholders": {}
     },
@@ -143,9 +140,6 @@
         "type": "String",        "placeholders": {}
     },
     "unblockDevice": "Deblocar li aparate",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Ínconosset aparate",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "voiceMessage": "Voce-missage",    "@voiceMessage": {
@@ -267,9 +261,6 @@
     "commandHint_send": "Inviar li textu",    "@commandHint_send": {
         "type": "String",        "description": "Usage hint for the command /send"    },
     "configureChat": "Configurar li conversation",    "@configureChat": {
-        "type": "String",        "placeholders": {}
-    },
-    "directChats": "Direct conversationes",    "@directChats": {
         "type": "String",        "placeholders": {}
     },
     "enableEncryption": "Activar li ciffration",    "@enableEncryption": {
@@ -688,9 +679,6 @@
         }
     },
     "@incorrectPassphraseOrKey": {
-        "type": "String",        "placeholders": {}
-    },
-    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "@userLevel": {

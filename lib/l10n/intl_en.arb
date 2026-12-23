@@ -420,9 +420,6 @@
     "devices": "Devices",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Direct Chats",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Displayname has been changed",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -507,10 +504,7 @@
     "group": "Group",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "chatDescription": "Chat description",    "chatDescriptionHasBeenChanged": "Chat description changed",    "groupIsPublic": "Group is public",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
-    "groups": "Groups",    "@groups": {
+    "chatDescription": "Chat description",    "chatDescriptionHasBeenChanged": "Chat description changed",    "groups": "Groups",    "@groups": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "Group with {displayname}",    "@groupWith": {
@@ -952,9 +946,6 @@
     "sourceCode": "Source code",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Space is public",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Space name",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -1006,9 +997,6 @@
         }
     },
     "unblockDevice": "Unblock Device",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Unknown device",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Unknown encryption algorithm",    "@unknownEncryptionAlgorithm": {
@@ -1136,7 +1124,7 @@
                 "type": "String"            }
         }
     },
-    "pinMessage": "Pin to room",    "confirmEventUnpin": "Are you sure to permanently unpin the event?",    "emojis": "Emojis",    "unsupportedAndroidVersion": "Unsupported Android version",    "unsupportedAndroidVersionLong": "This feature requires a newer Android version. Please check for updates or Lineage OS support.",    "youRejectedTheInvitation": "You rejected the invitation",    "youJoinedTheChat": "You joined the chat",    "youAcceptedTheInvitation": "👍 You accepted the invitation",    "youBannedUser": "You banned {user}",    "@youBannedUser": {
+    "pinMessage": "Pin to room",    "confirmEventUnpin": "Are you sure you want to permanently unpin the event?",    "emojis": "Emojis",    "unsupportedAndroidVersion": "Unsupported Android version",    "unsupportedAndroidVersionLong": "This feature requires a newer Android version. Please check for updates or Lineage OS support.",    "youRejectedTheInvitation": "You rejected the invitation",    "youJoinedTheChat": "You joined the chat",    "youAcceptedTheInvitation": "👍 You accepted the invitation",    "youBannedUser": "You banned {user}",    "@youBannedUser": {
         "placeholders": {
             "user": {
                 "type": "String"            }
@@ -1226,7 +1214,7 @@
                 "type": "String"            }
         }
     },
-    "searchChatsRooms": "Search for #chats, @users...",    "nothingFound": "Nothing found...",    "groupName": "Group name",    "createGroupAndInviteUsers": "Create a group and invite users",    "groupCanBeFoundViaSearch": "Group can be found via search",    "wrongRecoveryKey": "Sorry... this does not seem to be the correct recovery key.",    "commandHint_sendraw": "Send raw json",    "databaseMigrationTitle": "Database is optimized",    "databaseMigrationBody": "Please wait. This may take a moment.",    "leaveEmptyToClearStatus": "Leave empty to clear your status.",    "select": "Select",    "searchForUsers": "Search for @users...",    "pleaseEnterYourCurrentPassword": "Please enter your current password",    "newPassword": "New password",    "pleaseChooseAStrongPassword": "Please choose a strong password",    "passwordsDoNotMatch": "Passwords do not match",    "passwordIsWrong": "Your entered password is wrong",    "publicChatAddresses": "Public chat addresses",    "createNewAddress": "Create new address",    "joinSpace": "Join space",    "publicSpaces": "Public spaces",    "addChatOrSubSpace": "Add chat or sub space",    "thisDevice": "This device:",    "initAppError": "An error occured while init the app",    "searchIn": "Search in chat \"{chat}\"...",    "@searchIn": {
+    "searchChatsRooms": "Search for #chats, @users...",    "nothingFound": "Nothing found...",    "groupName": "Group name",    "wrongRecoveryKey": "Sorry... this does not seem to be the correct recovery key.",    "commandHint_sendraw": "Send raw json",    "databaseMigrationTitle": "Database is optimized",    "databaseMigrationBody": "Please wait. This may take a moment.",    "leaveEmptyToClearStatus": "Leave empty to clear your status.",    "select": "Select",    "searchForUsers": "Search for @users...",    "pleaseEnterYourCurrentPassword": "Please enter your current password",    "newPassword": "New password",    "pleaseChooseAStrongPassword": "Please choose a strong password",    "passwordsDoNotMatch": "Passwords do not match",    "passwordIsWrong": "Your entered password is wrong",    "publicChatAddresses": "Public chat addresses",    "createNewAddress": "Create new address",    "joinSpace": "Join space",    "publicSpaces": "Public spaces",    "thisDevice": "This device:",    "initAppError": "An error occured while init the app",    "searchIn": "Search in chat \"{chat}\"...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1294,9 +1282,6 @@
     },
     "noDatabaseEncryption": "Database encryption is not supported on this platform",    "thereAreCountUsersBlocked": "Right now there are {count} users blocked.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
-    },
-    "goToSpace": "Go to space: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "markAsUnread": "Mark as unread",    "userLevel": "{level} - User",    "@userLevel": {
         "type": "String",        "placeholders": {
@@ -1366,7 +1351,19 @@
                 "type": "String"            }
         }
     },
-    "startPoll": "Start poll",    "endPoll": "End poll",    "answersVisible": "Answers visible",    "pollQuestion": "Poll question",    "answerOption": "Answer option",    "addAnswerOption": "Add answer option",    "allowMultipleAnswers": "Allow multiple answers",    "pollHasBeenEnded": "Poll has been ended",    "countVotes": "{count, plural, =1{One vote} other{{count} votes}}",    "@countVotes": {
+    "startPoll": "Start poll",    "endPoll": "End poll",    "answersVisible": "Answers visible",    "pollQuestion": "Poll question",    "answerOption": "Answer option",    "addAnswerOption": "Add answer option",    "allowMultipleAnswers": "Allow multiple answers",    "pollHasBeenEnded": "Poll has been ended",    "startedAPoll": "{username} started a poll",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} voted in a poll",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "countVotes": "{count, plural, =1{One vote} other{{count} votes}}",    "@countVotes": {
         "type": "int",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1390,7 +1387,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Logs",    "advancedConfigs": "Advanced Configs",    "advancedConfigurations": "Advanced configurations",    "signIn": "Sign in",    "createNewAccount": "Create new account",    "signUpGreeting": "JuMiKK-Chat is decentralized! Select a server where you want to create your account and let's go!",    "signInGreeting": "You already have an account in Matrix? Welcome back! Select your homeserver and sign in.",    "theProcessWasCanceled": "The process was canceled.",    "join": "Join",    "searchOrEnterHomeserverAddress": "Search or enter homeserver address",    "matrixId": "Matrix ID",    "setPowerLevel": "Set power level",    "makeModerator": "Make moderator",    "makeAdmin": "Make admin",    "removeModeratorRights": "Remove moderator rights",    "removeAdminRights": "Remove admin rights",    "powerLevel": "Power level",    "setPowerLevelDescription": "Power levels define what a member is allowed to do in this room and usually range between 0 and 100.",    "owner": "Owner",    "mute": "Mute",    "@mute": {
+    "logs": "Logs",    "advancedConfigs": "Advanced Configs",    "advancedConfigurations": "Advanced configurations",    "signIn": "Sign in",    "createNewAccount": "Create new account",    "signUpGreeting": "JuMiKK-Chat is decentralized! Select a server where you want to create your account and let's go!",    "signInGreeting": "You already have an account in Matrix? Welcome back! Select your homeserver and sign in.",    "theProcessWasCanceled": "The process was canceled.",    "searchOrEnterHomeserverAddress": "Search or enter homeserver address",    "matrixId": "Matrix ID",    "setPowerLevel": "Set power level",    "makeModerator": "Make moderator",    "makeAdmin": "Make admin",    "removeModeratorRights": "Remove moderator rights",    "removeAdminRights": "Remove admin rights",    "powerLevel": "Power level",    "setPowerLevelDescription": "Power levels define what a member is allowed to do in this room and usually range between 0 and 100.",    "owner": "Owner",    "mute": "Mute",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Create new chat",    "reset": "Reset",    "supportFluffyChat": "Support JuMiKK-Chat",    "support": "Support",    "setLowPriority": "Set low priority",    "unsetLowPriority": "Unset low priority",    "playSoundOnNotification": "Play sound on notification",    "addTag": "Add tag",    "removeTag": "Remove tag",    "tagName": "Tag name",    "createNewTag": "Create new tag",    "hideRoomsInSpaces": "Hide rooms that are in a space",    "possibleByYou": "This release was only possible thanks to your support. JuMiKK-Chat remains free, open-source, and entirely community-driven.",    "showThumbnailsInTimeline": "Show thumbnails of images and videos",    "appSubtitle": "Secure [matrix] Communication",    "appDescription": "Communicate encrypted over the decentralized [matrix] network in an easy and accessible way for everyone.",    "interactiveVerification": "Interactive verification",    "interactiveVerificationDescription": "If you are next to each other or communicate via a secure channel then you can verify all devices at once by comparing a security number or emojis.",    "countUnverifiedDevices": "{count} unverified devices in the chat.",    "@countUnverifiedDevices": {
         "type": "int",        "placeholders": {
@@ -1530,5 +1527,19 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "add": "Add",    "willBeCreatedInSpace": "Will be created in space {space}.",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "New group",    "spoiler": "Spoiler",    "groupNameHint": "Cupcake fan club"}

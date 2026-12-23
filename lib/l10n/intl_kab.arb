@@ -210,9 +210,6 @@
     "devices": "Ibenkan",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Idiwenniyen Usriden",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Isem n uskan yettusnifel",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -264,10 +261,7 @@
     "group": "Agraw",    "@group": {
         "type": "String",        "placeholders": {}
     },
-    "chatDescription": "Aglam n udiwenni",    "chatDescriptionHasBeenChanged": "Aglam n udiwenni yettwabeddel",    "groupIsPublic": "Agraw d azayez",    "@groupIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
-    "groups": "Igrawen",    "@groups": {
+    "chatDescription": "Aglam n udiwenni",    "chatDescriptionHasBeenChanged": "Aglam n udiwenni yettwabeddel",    "groups": "Igrawen",    "@groups": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "Agraw s {displayname}",    "@groupWith": {
@@ -918,16 +912,10 @@
     "unblockDevice": "Kkes asewḥel n yibenk",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Ibenk arussin",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "skip": "Zgel",    "@skip": {
         "type": "String",        "placeholders": {}
     },
     "sourceCode": "Tangalt taɣbalutt",    "@sourceCode": {
-        "type": "String",        "placeholders": {}
-    },
-    "spaceIsPublic": "Tallunt d tazayezt",    "@spaceIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "spaceName": "Isem n tallunt",    "@spaceName": {
@@ -966,7 +954,7 @@
     "unpin": "Kkes anṭaḍ",    "@unpin": {
         "type": "String",        "placeholders": {}
     },
-    "knock": "Sqeṛbeb",    "knocking": "Sqeṛbeb",    "select": "Fren",    "gallery": "Timidelt",    "files": "Ifuyla",    "discover": "Snirem",    "changelog": "Aɣmis n ibeddilen",    "notificationRuleCall": "Asiwel",    "notificationRuleMessage": "Izen",    "notificationRuleEncrypted": "Yettwawgelhen",    "notificationRuleJitsi": "Jitsi",    "more": "Ugar",    "logs": "Iɣmisen",    "join": "Ttekki",    "owner": "Amli",    "changePassword": "Asnifel n wawal n uɛeddi",    "@changePassword": {
+    "knock": "Sqeṛbeb",    "knocking": "Sqeṛbeb",    "select": "Fren",    "gallery": "Timidelt",    "files": "Ifuyla",    "discover": "Snirem",    "changelog": "Aɣmis n ibeddilen",    "notificationRuleCall": "Asiwel",    "notificationRuleMessage": "Izen",    "notificationRuleEncrypted": "Yettwawgelhen",    "notificationRuleJitsi": "Jitsi",    "more": "Ugar",    "logs": "Iɣmisen",    "owner": "Amli",    "changePassword": "Asnifel n wawal n uɛeddi",    "@changePassword": {
         "type": "String",        "placeholders": {}
     },
     "commandHint_send": "Azen aḍris",    "@commandHint_send": {

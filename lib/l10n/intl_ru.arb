@@ -290,7 +290,7 @@
                 "type": "String"            }
         }
     },
-    "countParticipants": "{count, plural, =1{1 участник} other{{count} участники}}",    "@countParticipants": {
+    "countParticipants": "{count, plural, one{{count} участник} few{{count} участника} other{{count} участников}}",    "@countParticipants": {
         "type": "String",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -340,9 +340,6 @@
     "devices": "Устройства",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Личные чаты",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Отображаемое имя было изменено",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -358,7 +355,7 @@
     "editDisplayname": "Отображаемое имя",    "@editDisplayname": {
         "type": "String",        "placeholders": {}
     },
-    "editRoomAliases": "Редактировать псевдонимы комнаты",    "@editRoomAliases": {
+    "editRoomAliases": "Редактировать псевдонимы комнат",    "@editRoomAliases": {
         "type": "String",        "placeholders": {}
     },
     "editRoomAvatar": "Изменить аватар комнаты",    "@editRoomAvatar": {
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Группа",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Публичная группа",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Группы",    "@groups": {
@@ -628,7 +622,7 @@
     "notifications": "Уведомления",    "@notifications": {
         "type": "String",        "placeholders": {}
     },
-    "numUsersTyping": "{count} пользователей печатают…",    "@numUsersTyping": {
+    "numUsersTyping": "{count, plural, one{{count} пользователь печатает} few{{count} пользователя печатают} other{{count} пользователей печатают}}…",    "@numUsersTyping": {
         "type": "String",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -849,9 +843,6 @@
     "sourceCode": "Исходный код",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Публичное пространство",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Название пространства",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -899,9 +890,6 @@
     "unblockDevice": "Разблокировать устройство",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
-    "unknownDevice": "Неизвестное устройство",    "@unknownDevice": {
-        "type": "String",        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Неизвестный алгоритм шифрования",    "@unknownEncryptionAlgorithm": {
         "type": "String",        "placeholders": {}
     },
@@ -917,7 +905,7 @@
     "unpin": "Открепить",    "@unpin": {
         "type": "String",        "placeholders": {}
     },
-    "userAndOthersAreTyping": "{username} и еще {count} печатают…",    "@userAndOthersAreTyping": {
+    "userAndOthersAreTyping": "{username} и ещё {count, plural, one{# участник} few{# участника} other{# участников} =1{один участник} =2{двое}} печатают…",    "@userAndOthersAreTyping": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            },
@@ -1113,13 +1101,13 @@
                 "type": "String"            }
         }
     },
-    "sendTypingNotifications": "Отправлять уведомления о наборе текста",    "createGroup": "Создать группу",    "tryAgain": "Повторите попытку",    "chatPermissions": "Права в чате",    "chatDescription": "Описание чата",    "chatDescriptionHasBeenChanged": "Описание чата изменено",    "noChatDescriptionYet": "Описание чата не создано.",    "invalidServerName": "Недопустимое имя сервера",    "optionalRedactReason": "(Необязательно) Причина редактирования...",    "redactMessageDescription": "Сообщение будет отредактировано для всех участников. Это необратимо.",    "messagesStyle": "Сообщения:",    "shareInviteLink": "Поделиться приглашением",    "redactedBy": "{username} отредактировал это событие",    "@redactedBy": {
+    "sendTypingNotifications": "Отправлять уведомления о наборе текста",    "createGroup": "Создать группу",    "tryAgain": "Повторите попытку",    "chatPermissions": "Права в чате",    "chatDescription": "Описание чата",    "chatDescriptionHasBeenChanged": "Описание чата изменено",    "noChatDescriptionYet": "Описание чата не создано.",    "invalidServerName": "Недопустимое имя сервера",    "optionalRedactReason": "(Необязательно) Причина редактирования...",    "redactMessageDescription": "Сообщение будет отредактировано для всех участников. Это необратимо.",    "messagesStyle": "Сообщения:",    "shareInviteLink": "Поделиться приглашением",    "redactedBy": "{username} отредактировал(а) это событие",    "@redactedBy": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
         }
     },
-    "redactedByBecause": "{username} отредактировал это событие. Причина: \"{reason}\"",    "@redactedByBecause": {
+    "redactedByBecause": "{username} отредактировал(а) это событие. Причина: \"{reason}\"",    "@redactedByBecause": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            },
@@ -1127,7 +1115,7 @@
                 "type": "String"            }
         }
     },
-    "setChatDescription": "Установить описание чата",    "setColorTheme": "Цветовая тема:",    "invite": "Пригласить",    "inviteGroupChat": "📨 Вас пригласили в групповой чат",    "invalidInput": "Недопустимый ввод!",    "wrongPinEntered": "Wrong pin entered! Try again in {seconds} seconds...",    "@wrongPinEntered": {
+    "setChatDescription": "Установить описание чата",    "setColorTheme": "Цветовая тема:",    "invite": "Пригласить",    "inviteGroupChat": "📨 Вас пригласили в групповой чат",    "invalidInput": "Недопустимый ввод!",    "wrongPinEntered": "Введен неверный пинкод! Повторите попытку через {seconds} секунд...",    "@wrongPinEntered": {
         "type": "String",        "placeholders": {
             "seconds": {
                 "type": "int"            }
@@ -1136,13 +1124,13 @@
     "emoteKeyboardNoRecents": "Недавно использованные эмодзи появятся здесь...",    "@emoteKeyboardNoRecents": {
         "type": "String",        "placeholders": {}
     },
-    "banUserDescription": "Заблокированные в чате пользователи не смогут перезайти в чат, пока они не будут разблокированны.",    "removeDevicesDescription": "Вы выйдете с этого устройства и больше не будете получать сообщения.",    "unbanUserDescription": "Пользователь сможет при желании зайти в чат снова.",    "pushNotificationsNotAvailable": "Push-уведомления недоступны",    "makeAdminDescription": "Как только вы назначите этого пользователя администратором, вы не сможете этого отменить, так как их права доступа и ваши будут одинаковы.",    "archiveRoomDescription": "Чат переместится в архив. Другим пользователям будет видно, что вы вышли из чата.",    "hasKnocked": "🚪 {user} постучался",    "@hasKnocked": {
+    "banUserDescription": "Заблокированные в чате пользователи не смогут перезайти в чат, пока они не будут разблокированны.",    "removeDevicesDescription": "Вы выйдете с этого устройства и больше не будете получать сообщения.",    "unbanUserDescription": "Пользователь сможет при желании зайти в чат снова.",    "pushNotificationsNotAvailable": "Push-уведомления недоступны",    "makeAdminDescription": "Как только вы назначите этого пользователя администратором, вы не сможете этого отменить, так как их права доступа и ваши будут одинаковы.",    "archiveRoomDescription": "Чат переместится в архив. Другим пользователям будет видно, что вы вышли из чата.",    "hasKnocked": "🚪 {user} постучался(лась)",    "@hasKnocked": {
         "placeholders": {
             "user": {
                 "type": "String"            }
         }
     },
-    "learnMore": "Узнать больше",    "roomUpgradeDescription": "Затем чат будет воссоздан с новой версией комнаты. Все участники будут уведомлены о необходимости перейти в новый чат. Вы можете узнать больше о версиях комнат на https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Пожалуйста введите число больше 0",    "kickUserDescription": "Пользователь будет изгнан из чата, но не будет заблокирован. В публичных чатах пользователь может перезайти когда угодно.",    "blockListDescription": "Вы можете заглушить тревожащих вас пользователей. Вы не будете получать сообщения или приглашения в комнату от пользователей из вашего личного чёрного списка.",    "blockedUsers": "Заглушённые пользователи",    "block": "Заглушить",    "blockUsername": "Игнорировать имя пользователя",    "createGroupAndInviteUsers": "Создать и начать приглашать",    "groupCanBeFoundViaSearch": "Группа может быть найдена поиском",    "noUsersFoundWithQuery": "К сожалению пользователей с именем \"{query}\" не найдено. Убедитесь, что вы не совершили опечатку.",    "@noUsersFoundWithQuery": {
+    "learnMore": "Узнать больше",    "roomUpgradeDescription": "Затем чат будет воссоздан с новой версией комнаты. Все участники будут уведомлены о необходимости перейти в новый чат. Вы можете узнать больше о версиях комнат на https://spec.matrix.org/latest/rooms/",    "pleaseEnterANumber": "Пожалуйста введите число больше 0",    "kickUserDescription": "Пользователь будет изгнан из чата, но не будет заблокирован. В публичных чатах пользователь может перезайти когда угодно.",    "blockListDescription": "Вы можете заглушить тревожащих вас пользователей. Вы не будете получать сообщения или приглашения в комнату от пользователей из вашего личного чёрного списка.",    "blockedUsers": "Заглушённые пользователи",    "block": "Заглушить",    "blockUsername": "Игнорировать имя пользователя",    "noUsersFoundWithQuery": "К сожалению пользователей с именем \"{query}\" не найдено. Убедитесь, что вы не совершили опечатку.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
@@ -1164,7 +1152,7 @@
                 "type": "String"            }
         }
     },
-    "addChatOrSubSpace": "Добавить чат или субпространство",    "sendReadReceipts": "Отправка квитанций о прочтении",    "verifyOtherUser": "🔐 Подтвердить другого пользователя",    "verifyOtherDevice": "🔐 Подтвердить другое устройство",    "sendReadReceiptsDescription": "Другие участники чата могут видеть, когда вы прочитали сообщение.",    "verifyOtherUserDescription": "Если вы подтвердите другого пользователя, то вы можете быть уверены зная, кому вы действительно пишете. 💪\n\nКогда вы начинаете подтверждение, вы и другой пользователь увидите всплывающее окно в приложении. Там вы увидите ряд чисел или эмодзи, которые вы должны сравнить друг с другом.\n\nЛучший способ сделать это - встретиться в реальной жизни или по видео звонку. 👭",    "verifyOtherDeviceDescription": "При подтверждении другого устройства эти устройства могут обмениваться ключами, повышая общую безопасность. 💪 При запуске подтверждения в приложении на обоих устройствах появится всплывающее окно. Там вы увидите ряд чисел или эмодзи, которые вы должны сравнить друг с другом. Лучше иметь оба устройства под рукой перед началом проверки. 🤳",    "formattedMessagesDescription": "Отображать содержимое расширенных сообщений, такой как жирный текст, с помощью Markdown.",    "acceptedKeyVerification": "{sender} принял(а) подтверждение ключей",    "@acceptedKeyVerification": {
+    "sendReadReceipts": "Отправка квитанций о прочтении",    "verifyOtherUser": "🔐 Подтвердить другого пользователя",    "verifyOtherDevice": "🔐 Подтвердить другое устройство",    "sendReadReceiptsDescription": "Другие участники чата могут видеть, когда вы прочитали сообщение.",    "verifyOtherUserDescription": "Если вы подтвердите другого пользователя, то вы можете быть уверены зная, кому вы действительно пишете. 💪\n\nКогда вы начинаете подтверждение, вы и другой пользователь увидите всплывающее окно в приложении. Там вы увидите ряд чисел или эмодзи, которые вы должны сравнить друг с другом.\n\nЛучший способ сделать это - встретиться в реальной жизни или по видео звонку. 👭",    "verifyOtherDeviceDescription": "При подтверждении другого устройства эти устройства могут обмениваться ключами, повышая общую безопасность. 💪 При запуске подтверждения в приложении на обоих устройствах появится всплывающее окно. Там вы увидите ряд чисел или эмодзи, которые вы должны сравнить друг с другом. Лучше иметь оба устройства под рукой перед началом проверки. 🤳",    "formattedMessagesDescription": "Отображать содержимое расширенных сообщений, такой как жирный текст, с помощью Markdown.",    "acceptedKeyVerification": "{sender} принял(а) подтверждение ключей",    "@acceptedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1200,7 +1188,7 @@
                 "type": "String"            }
         }
     },
-    "incomingMessages": "Входящие сообщения",    "stickers": "Стикеры",    "discover": "Исследовать",    "globalChatId": "ID глобального чата",    "customEmojisAndStickersBody": "Добавить или поделиться пользовательскими эмодзи или стикерами, которые могут быть применены в любом чате.",    "knocking": "Стучаться",    "accessAndVisibility": "Доступность и видимость",    "publicChatAddresses": "Адресы публичного чата",    "accessAndVisibilityDescription": "Кому разрешено войти в этот чат и как этот чат может быть обнаружен.",    "noDatabaseEncryption": "Шифрование базы данных не поддерживается на этой платформе",    "appLockDescription": "Заблокировать приложение когда не используется пин код",    "customEmojisAndStickers": "Пользовательские эмодзи и стикеры",    "hideRedactedMessages": "Скрыть редактированные сообщения",    "hideInvalidOrUnknownMessageFormats": "Скрыть неправильные или неизвестные форматы сообщения",    "hideRedactedMessagesBody": "Если кто-то редактирует сообщение, оно будет скрыто в чате.",    "passwordRecoverySettings": "Настройки восстановления пароля",    "knock": "Постучаться",    "usersMustKnock": "Пользователи должны постучаться",    "noOneCanJoin": "Никто не может присоединиться",    "chatCanBeDiscoveredViaSearchOnServer": "Чат может быть обнаружен через поиск в {server}",    "@chatCanBeDiscoveredViaSearchOnServer": {
+    "incomingMessages": "Входящие сообщения",    "stickers": "Стикеры",    "discover": "Исследовать",    "globalChatId": "ID глобального чата",    "customEmojisAndStickersBody": "Добавить или поделиться пользовательскими эмодзи или стикерами, которые могут быть применены в любом чате.",    "knocking": "Стучаться",    "accessAndVisibility": "Доступность и видимость",    "publicChatAddresses": "Адресы публичного чата",    "accessAndVisibilityDescription": "Кому разрешено войти в этот чат и как этот чат может быть обнаружен.",    "noDatabaseEncryption": "Шифрование базы данных не поддерживается на этой платформе",    "appLockDescription": "Заблокировать приложение когда не используется пинкод",    "customEmojisAndStickers": "Пользовательские эмодзи и стикеры",    "hideRedactedMessages": "Скрыть редактированные сообщения",    "hideInvalidOrUnknownMessageFormats": "Скрыть неправильные или неизвестные форматы сообщения",    "hideRedactedMessagesBody": "Если кто-то редактирует сообщение, оно будет скрыто в чате.",    "passwordRecoverySettings": "Настройки восстановления пароля",    "knock": "Постучаться",    "usersMustKnock": "Пользователи должны постучаться",    "noOneCanJoin": "Никто не может присоединиться",    "chatCanBeDiscoveredViaSearchOnServer": "Чат может быть обнаружен через поиск в {server}",    "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",        "placeholders": {
             "server": {
                 "type": "String"            }
@@ -1230,10 +1218,7 @@
                 "type": "int"            }
         }
     },
-    "changeGeneralChatSettings": "Изменить общие настройки чата",    "changeTheChatPermissions": "Изменить права доступа к чату",    "changeTheDescriptionOfTheGroup": "Изменить описание чата",    "inviteOtherUsers": "Пригласить других пользователей в этот чат",    "changeTheVisibilityOfChatHistory": "Изменить видимость истории чата",    "unread": "Непрочитанные",    "space": "Пространство",    "markAsUnread": "Отметить как непрочитанное",    "goToSpace": "Перейти к пространству: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "sendCanceled": "Отправка отменена",    "noChatsFoundHere": "Не было найдено ни одного чата. Начать с кем-нибудь новый чат можно, нажав кнопку ниже. ⤵️",    "updateInstalled": "🎉 Обновление {version} успешно установлено!",    "@updateInstalled": {
+    "changeGeneralChatSettings": "Изменить общие настройки чата",    "changeTheChatPermissions": "Изменить права доступа к чату",    "changeTheDescriptionOfTheGroup": "Изменить описание чата",    "inviteOtherUsers": "Пригласить других пользователей в этот чат",    "changeTheVisibilityOfChatHistory": "Изменить видимость истории чата",    "unread": "Непрочитанные",    "space": "Пространство",    "markAsUnread": "Отметить как непрочитанное",    "sendCanceled": "Отправка отменена",    "noChatsFoundHere": "Не было найдено ни одного чата. Начать с кем-нибудь новый чат можно, нажав кнопку ниже. ⤵️",    "updateInstalled": "🎉 Обновление {version} успешно установлено!",    "@updateInstalled": {
         "type": "String",        "placeholders": {
             "version": {
                 "type": "String"            }
@@ -1245,7 +1230,7 @@
                 "type": "String"            }
         }
     },
-    "boldText": "Жирный шрифт",    "strikeThrough": "Перечёркнутый",    "pleaseFillOut": "Пожалуйста, заполните",    "invalidUrl": "Неверный url-адрес",    "addLink": "Добавить ссылку",    "italicText": "Italic",    "unableToJoinChat": "Невозможно присоединиться к чату. Возможно, другая сторона уже закончила разговор.",    "continueText": "Продолжить",    "blur": "Размытие:",    "opacity": "Прозрачность:",    "setWallpaper": "Установить обои",    "manageAccount": "Управление аккаунтом",    "contactServerAdmin": "Админ сервера",    "contactServerSecurity": "Безопасность контактов сервера",    "supportPage": "Страница поддержки",    "name": "Имя",    "version": "Версия",    "website": "Сайт",    "sendImages": "Отправить {count} изображение",    "@sendImages": {
+    "boldText": "Жирный",    "strikeThrough": "Перечёркнутый",    "pleaseFillOut": "Пожалуйста, заполните",    "invalidUrl": "Неверный url-адрес",    "addLink": "Добавить ссылку",    "italicText": "Курсивный",    "unableToJoinChat": "Невозможно присоединиться к чату. Возможно, другая сторона уже закончила разговор.",    "continueText": "Продолжить",    "blur": "Размытие:",    "opacity": "Прозрачность:",    "setWallpaper": "Установить обои",    "manageAccount": "Управление аккаунтом",    "contactServerAdmin": "Админ сервера",    "contactServerSecurity": "Безопасность контактов сервера",    "supportPage": "Страница поддержки",    "name": "Имя",    "version": "Версия",    "website": "Сайт",    "sendImages": "Отправить {count, plural, one{# изображение} few{# изображения} other{# изображений} =1{изображение}}",    "@sendImages": {
         "type": "String",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1269,7 +1254,7 @@
                 "type": "String"            }
         }
     },
-    "checkList": "Контрольный список",    "changedTheChatDescription": "{username} изменил описание чата",    "changedTheChatName": "{username} изменил(а) имя чата",    "notificationRuleMemberEvent": "Мероприятие участника",    "notificationRuleIsUserMentionDescription": "Уведомляет пользователя, когда он упоминается непосредственно в сообщении.",    "notificationRuleContainsDisplayNameDescription": "Уведомляет пользователя, когда сообщение содержит его имя отображения.",    "notificationRuleIsRoomMentionDescription": "Уведомляет пользователя о наличии упоминания о комнате.",    "notificationRuleRoomnotif": "Уведомление о комнате",    "notificationRuleRoomnotifDescription": "Уведомляет пользователя, когда сообщение содержит '@room'.",    "notificationRuleTombstone": "Надгробный камень",    "notificationRuleTombstoneDescription": "Уведомляет пользователя о сообщениях о деактивации комнаты.",    "notificationRuleRoomServerAcl": "ACL сервера комнаты",    "notificationRuleRoomServerAclDescription": "Удаляет уведомления о списках контроля доступа к серверу комнат (ACL).",    "notificationRuleSuppressEdits": "Подавление правки",    "notificationRuleRoomOneToOneDescription": "Уведомляет пользователя о сообщениях в разделах один на один.",    "notificationRuleMessageDescription": "Уведомляет пользователя об общих сообщениях.",    "notificationRuleEncryptedDescription": "Уведомляет пользователя о сообщениях в зашифрованных комнатах.",    "notificationRuleJitsi": "Джици",    "notificationRuleJitsiDescription": "Уведомляет пользователя о событиях виджета Jitsi.",    "notificationRuleServerAcl": "Запретить события ACL сервера",    "notificationRuleServerAclDescription": "Удаляет уведомления о событиях ACL сервера.",    "sentVoiceMessage": "️🎙️ {duration} - Голосовое сообщение от {sender}",    "@sentVoiceMessage": {
+    "checkList": "Контрольный список",    "changedTheChatDescription": "{username} изменил(а) описание чата",    "changedTheChatName": "{username} изменил(а) имя чата",    "notificationRuleMemberEvent": "Мероприятие участника",    "notificationRuleIsUserMentionDescription": "Уведомляет пользователя, когда он упоминается непосредственно в сообщении.",    "notificationRuleContainsDisplayNameDescription": "Уведомляет пользователя, когда сообщение содержит его имя отображения.",    "notificationRuleIsRoomMentionDescription": "Уведомляет пользователя о наличии упоминания о комнате.",    "notificationRuleRoomnotif": "Уведомление о комнате",    "notificationRuleRoomnotifDescription": "Уведомляет пользователя, когда сообщение содержит '@room'.",    "notificationRuleTombstone": "Надгробный камень",    "notificationRuleTombstoneDescription": "Уведомляет пользователя о сообщениях о деактивации комнаты.",    "notificationRuleRoomServerAcl": "ACL сервера комнаты",    "notificationRuleRoomServerAclDescription": "Удаляет уведомления о списках контроля доступа к серверу комнат (ACL).",    "notificationRuleSuppressEdits": "Подавление правки",    "notificationRuleRoomOneToOneDescription": "Уведомляет пользователя о сообщениях в разделах один на один.",    "notificationRuleMessageDescription": "Уведомляет пользователя об общих сообщениях.",    "notificationRuleEncryptedDescription": "Уведомляет пользователя о сообщениях в зашифрованных комнатах.",    "notificationRuleJitsi": "Джици",    "notificationRuleJitsiDescription": "Уведомляет пользователя о событиях виджета Jitsi.",    "notificationRuleServerAcl": "Запретить события ACL сервера",    "notificationRuleServerAclDescription": "Удаляет уведомления о событиях ACL сервера.",    "sentVoiceMessage": "️🎙️ {duration} - Голосовое сообщение от {sender}",    "@sentVoiceMessage": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            },
@@ -1295,7 +1280,7 @@
                 "type": "String"            }
         }
     },
-    "startPoll": "Начать опрос",    "endPoll": "Завершить опрос",    "answersVisible": "Ответы видны",    "pollQuestion": "Вопрос по опросу",    "answerOption": "Вариант ответа",    "addAnswerOption": "Добавить вариант ответа",    "allowMultipleAnswers": "Разрешить несколько ответов",    "pollHasBeenEnded": "Опрос завершен",    "answersWillBeVisibleWhenPollHasEnded": "Ответы будут видны после завершения опроса",    "replyInThread": "Ответить в ветке",    "thread": "Ветка",    "backToMainChat": "Вернуться в основной чат",    "saveChanges": "Сохранить изменения",    "createSticker": "Создать стикер или эмоджи",    "useAsSticker": "Использовать как стикер",    "useAsEmoji": "Использовать в качестве эмоджи",    "stickerPackNameAlreadyExists": "Имя набора стикеров уже существует",    "newStickerPack": "Новая упаковка стикеров",    "stickerPackName": "Имя упаковки стикеров",    "attribution": "Атрибуция",    "skipChatBackup": "Пропустить резервную копию чата",    "skipChatBackupWarning": "Вы уверены? Без включения резервного копирования чата вы можете потерять доступ к своим сообщениям, если переключите устройство.",    "createNewAccount": "Создать новый аккаунт",    "theProcessWasCanceled": "Процесс был отменен.",    "noMoreResultsFound": "Ничего не найдено",    "countInvited": "{count} приглашенных",    "@countInvited": {
+    "startPoll": "Начать опрос",    "endPoll": "Завершить опрос",    "answersVisible": "Ответы видны",    "pollQuestion": "Вопрос по опросу",    "answerOption": "Вариант ответа",    "addAnswerOption": "Добавить вариант ответа",    "allowMultipleAnswers": "Разрешить несколько ответов",    "pollHasBeenEnded": "Опрос завершен",    "answersWillBeVisibleWhenPollHasEnded": "Ответы будут видны после завершения опроса",    "replyInThread": "Ответить в ветке",    "thread": "Ветка",    "backToMainChat": "Вернуться в основной чат",    "saveChanges": "Сохранить изменения",    "createSticker": "Создать стикер или эмоджи",    "useAsSticker": "Использовать как стикер",    "useAsEmoji": "Использовать в качестве эмоджи",    "stickerPackNameAlreadyExists": "Имя набора стикеров уже существует",    "newStickerPack": "Новая упаковка стикеров",    "stickerPackName": "Имя упаковки стикеров",    "attribution": "Атрибуция",    "skipChatBackup": "Пропустить резервную копию чата",    "skipChatBackupWarning": "Вы уверены? Без включения резервного копирования чата вы можете потерять доступ к своим сообщениям, если переключите устройство.",    "createNewAccount": "Создать новый аккаунт",    "theProcessWasCanceled": "Процесс отменён.",    "noMoreResultsFound": "Ничего не найдено",    "countInvited": "{count} приглашено",    "@countInvited": {
         "type": "String",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1313,7 +1298,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Архивные записи",    "advancedConfigs": "Расширенные Настройки",    "advancedConfigurations": "Расширенные конфигурации",    "signUpGreeting": "JuMiKK-Chat децентрализорован! Выберите сервер, где вы хотите сделать свой аккаунт и заходите!",    "signInGreeting": "У вас есть уже аккаунт в Matrix? Добро пожаловать! Выберите свой сервер и войдите.",    "join": "Присоединиться",    "countFiles": "{count} файлов",    "@countFiles": {
+    "logs": "Логи",    "advancedConfigs": "Расширенные настройки",    "advancedConfigurations": "Расширенные настройки",    "signUpGreeting": "JuMiKK-Chat децентрализорован! Выберите сервер для создания своего аккаунта и поехали!",    "signInGreeting": "У вас есть уже аккаунт в Matrix? С возвращением! Выберите свой домашний сервер ниже.",    "countFiles": "{count, plural, one{{count} файл} other{{count} файла}}",    "@countFiles": {
         "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1327,16 +1312,16 @@
                 "type": "String"            }
         }
     },
-    "thereAreCountUsersBlocked": "Сейчас {count} пользователей заблокировано.",    "@thereAreCountUsersBlocked": {
+    "thereAreCountUsersBlocked": "Сейчас {count, plural, one{заблокирован {count} пользователь} few{заблокировано {count} пользователя} other{заблокировано {count} пользователей}}.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
     },
-    "countVotes": "{count, plural, =1{Один голос} other{{count} голоса(-ов)}}",    "@countVotes": {
+    "countVotes": "{count, plural, one{# голос} few{# голоса} other{# голосов}}",    "@countVotes": {
         "type": "int",        "placeholders": {
             "count": {
                 "type": "int"            }
         }
     },
-    "countReplies": "{count, plural, =1{Один ответ} other{{count} ответа(-ов)}}",    "@countReplies": {
+    "countReplies": "{count, plural, one{# ответ} few{# ответа} other{# ответов}}",    "@countReplies": {
         "type": "int",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1362,7 +1347,7 @@
     "showMore": "Показать больше",    "showLess": "Показать меньше",    "possibleByYou": "Этот релиз был только возможен из-за вашей поддержки. JuMiKK-Chat остаётся бесплатным, с открытым исходным кодом, и полностью управляется сообществом.",    "hideRoomsInSpaces": "Спрятать комнаты которые в пространстве",    "interactiveVerification": "Интерактивная верификация",    "waitingForKeys": "Ожидание ключей... Пожалуйста оставьте другое устройство активным.",    "@waitingForKeys": {
         "type": "String",        "placeholders": {}
     },
-    "edited": "(изменено)",    "encryptedMessage": "Зашифрованное сообщение",    "unencryptedMessage": "Не зашифрованное сообщение",    "passphraseNumberRequirement": "Имеет одну цифру.",    "@passphraseNumberRequirement": {
+    "edited": "(изменено)",    "encryptedMessage": "Зашифрованное сообщение",    "unencryptedMessage": "Незашифрованное сообщение",    "passphraseNumberRequirement": "Имеет одну цифру.",    "@passphraseNumberRequirement": {
         "type": "String",        "placeholders": {}
     },
     "messageCanOnlyBeReadByUser": "Ваше сообщение зашифровано сквозным шифрованием и только этот пользователь может его прочитать:",    "noUserKeyFound": "Не нашлось ключа пользователя",    "@noUserKeyFound": {
@@ -1479,19 +1464,19 @@
     "accountsAndSettings": "Аккаунты и Настройки",    "@accountsAndSettings": {
         "type": "String",        "placeholders": {}
     },
-    "sendingFilesDoNotExit": "Посылает {count}файлы... Пожалуйста не выходите!",    "@sendingFilesDoNotExit": {
+    "sendingFilesDoNotExit": "Передача {count, plural, one{# файл} few{# файла} other{# файлов}}... Пожалуйста не выходите!",    "@sendingFilesDoNotExit": {
         "type": "String",        "placeholders": {
             "count": {
                 "type": "int"            }
         }
     },
-    "compressingVideo": "Сжимаю видео...",    "resetRecoveryKey": "Сбросить ключ восстановления",    "pleaseEnter6Digits": "Пожалуйста введите 6 цифра для включения функции блокировки приложения.",    "disableAppLock": "Выключить блокировку приложения",    "disableAppLockAreYouSure": "Вы уверены, что хотите выключить функцию блокировки приложения?",    "enableBiometrics": "Включить биометрическую аутентификацию",    "disableBiometrics": "Выключить биометрическую аутентификацию",    "biometricsDescription": "С биометрической аутентификацией, Вы можете разблокировать приложение снимком лица или отпечатком пальца. Возможности отличаются в зависимости от устройства.",    "useAppLock": "Использовать блокировку приложения",    "unlockWithBiometrics": "Разблокировать с биометрической аутентификацией",    "resetPin": "Сбросить пин-код",    "forwardCountMessages": "Переслать {count, plural, =1{одно сообщение} other{{count} сообщений}}?",    "@forwardCountMessages": {
+    "compressingVideo": "Сжимаю видео...",    "resetRecoveryKey": "Сбросить ключ восстановления",    "pleaseEnter6Digits": "Пожалуйста введите 6 цифра для включения функции блокировки приложения.",    "disableAppLock": "Выключить блокировку приложения",    "disableAppLockAreYouSure": "Вы уверены, что хотите выключить функцию блокировки приложения?",    "enableBiometrics": "Включить биометрическую аутентификацию",    "disableBiometrics": "Выключить биометрическую аутентификацию",    "biometricsDescription": "С биометрической аутентификацией, Вы можете разблокировать приложение снимком лица или отпечатком пальца. Возможности отличаются в зависимости от устройства.",    "useAppLock": "Использовать блокировку приложения",    "unlockWithBiometrics": "Разблокировать с биометрической аутентификацией",    "resetPin": "Сбросить пин-код",    "forwardCountMessages": "Переслать {count, plural, one{одно сообщение} few{{count} сообщения} other{{count} сообщений}}?",    "@forwardCountMessages": {
         "placeholders": {
             "count": {
                 "type": "int"            }
         }
     },
-    "loadingMessages": "Загружаю сообщения...",    "buildDoesNotSupportFirebase": "Данная сборка не поддерживает Firebase Cloud Messaging.",    "unableToRegisterDeviceForFirebase": "Не удалось зарегистрировать устройство для системы обмена сообщениями Firebase Cloud Messaging.",    "doubleTapToReact": "Двойное касание для реакции",    "doubleTapToReactDescription": "Для реакции на сообщение дважды коснитесь его, вместо того чтобы выделять текст",    "doubleTapReaction": "Двойное касание реакции",    "shareCrashReports": "Делиться отчетами о сбоях",    "shareCrashReportsDescription": "Автоматически отправлять отчеты о сбоях разработчикам?",    "countActiveCallMembers": "{count} активные участники звонка",    "@countActiveCallMembers": {
+    "loadingMessages": "Загружаю сообщения...",    "buildDoesNotSupportFirebase": "Данная сборка не поддерживает Firebase Cloud Messaging.",    "unableToRegisterDeviceForFirebase": "Не удалось зарегистрировать устройство для системы обмена сообщениями Firebase Cloud Messaging.",    "doubleTapToReact": "Двойное касание для реакции",    "doubleTapToReactDescription": "Для реакции на сообщение дважды коснитесь его, вместо того чтобы выделять текст",    "doubleTapReaction": "Двойное касание реакции",    "shareCrashReports": "Делиться отчетами о сбоях",    "shareCrashReportsDescription": "Автоматически отправлять отчеты о сбоях разработчикам?",    "countActiveCallMembers": "{count, plural, one{# активный участник} few{# активных участника} other{# активных участников}} звонка",    "@countActiveCallMembers": {
         "placeholders": {
             "count": {
                 "type": "int"            }
@@ -1521,4 +1506,52 @@
                 "type": "String"            }
         }
     },
-    "download": "Загрузить",    "unifiedPushDistributors": "Дистрибьюторы Unified Push:",    "sharedLocation": "Общие геометки"}
+    "download": "Загрузить",    "unifiedPushDistributors": "Дистрибьюторы Unified Push:",    "sharedLocation": "Общие геометки",    "pasteImage": "Вставить изображение",    "noImageInClipboard": "В буфере обмена отсутствуют изображения",    "doYouAlsoWantToBlock": "Вы тоже хотите заблокировать этого пользователя?",    "declineAndBlock": "Отклонить и заблокировать",    "senderHasInvitedYouToTheChat": "{sender} приглашает Вас в чат '{nameOrAlias}'.",    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "nameOrAlias": {
+                "type": "String"            }
+        }
+    },
+    "senderHasInvitedYouToTheSpace": "{sender} приглашает Вас в пространство '{nameOrAlias}'.",    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "nameOrAlias": {
+                "type": "String"            }
+        }
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "Опрос начат {username}",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} проголосовал(а) в опросе",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "Добавить",    "willBeCreatedInSpace": "Будет создано в пространстве {space}.",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "Новая группа",    "countUsersSelected": "Пользователей выбрано: {count}.",    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"            }
+        }
+    },
+    "spoiler": "Спойлер"}

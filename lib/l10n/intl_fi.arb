@@ -268,9 +268,6 @@
     "devices": "Laitteet",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Suorat keskustelut",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Näyttönimi on vaihdettu",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -332,9 +329,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Ryhmä",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Ryhmä on julkinen",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Ryhmät",    "@groups": {
@@ -771,9 +765,6 @@
     "sourceCode": "Lähdekoodi",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Tila on julkinen",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Tilan nimi",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -807,9 +798,6 @@
         }
     },
     "unblockDevice": "Poista laitteen esto",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Tuntematon laite",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Tuntematon salausalgoritmi",    "@unknownEncryptionAlgorithm": {
@@ -1190,7 +1178,7 @@
                 "type": "String"            }
         }
     },
-    "searchChatsRooms": "Hae #pikakeskustelut, @käyttäjät...",    "nothingFound": "Mitään ei löytynyt...",    "groupName": "Ryhmän nimi",    "createGroupAndInviteUsers": "Luo ryhmä ja kutsu käyttäjiä",    "groupCanBeFoundViaSearch": "Ryhmä löytyy haun kautta",    "wrongRecoveryKey": "Pahoittelut... tämä ei vaikuta olevan oikea palautusavain.",    "commandHint_sendraw": "Lähetä raaka JSON",    "databaseMigrationTitle": "Tietokanta on optimoitu",    "databaseMigrationBody": "Odotathan hetki. Tämä voi kestää hetken.",    "leaveEmptyToClearStatus": "Jätä tyhjäksi tyhjentääksesi tilasi.",    "publicChatAddresses": "Julkiset keskusteluosoitteet",    "createNewAddress": "Luo uusi osoite",    "joinSpace": "Liity tilaan",    "publicSpaces": "Julkiset tilat",    "addChatOrSubSpace": "Lisää pikakeskustelu tai alitila",    "initAppError": "Sovelluksen alustamisessa tapahtui virhe",    "searchIn": "Hae keskustelusta \"{chat}\"...",    "@searchIn": {
+    "searchChatsRooms": "Hae #pikakeskustelut, @käyttäjät...",    "nothingFound": "Mitään ei löytynyt...",    "groupName": "Ryhmän nimi",    "wrongRecoveryKey": "Pahoittelut... tämä ei vaikuta olevan oikea palautusavain.",    "commandHint_sendraw": "Lähetä raaka JSON",    "databaseMigrationTitle": "Tietokanta on optimoitu",    "databaseMigrationBody": "Odotathan hetki. Tämä voi kestää hetken.",    "leaveEmptyToClearStatus": "Jätä tyhjäksi tyhjentääksesi tilasi.",    "publicChatAddresses": "Julkiset keskusteluosoitteet",    "createNewAddress": "Luo uusi osoite",    "joinSpace": "Liity tilaan",    "publicSpaces": "Julkiset tilat",    "initAppError": "Sovelluksen alustamisessa tapahtui virhe",    "searchIn": "Hae keskustelusta \"{chat}\"...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1258,9 +1246,6 @@
     },
     "noDatabaseEncryption": "Tietokannan salausta ei tueta tällä alustalla",    "thereAreCountUsersBlocked": "Tällä hetkellä {count} käyttäjää on estetty.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
-    },
-    "goToSpace": "Siirry tilaan: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "markAsUnread": "Merkitse lukemattomaksi",    "userLevel": "{level} - Käyttäjä",    "@userLevel": {
         "type": "String",        "placeholders": {

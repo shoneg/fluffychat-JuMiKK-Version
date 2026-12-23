@@ -448,9 +448,6 @@
     "darkTheme": "تیره",    "@darkTheme": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "چت های مستقیم",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "emoteShortcode": "کد کوتاه شکلک",    "@emoteShortcode": {
         "type": "String",        "placeholders": {}
     },
@@ -513,9 +510,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "گروه",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "گروه عمومی است",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groupWith": "گروه با {displayname}",    "@groupWith": {
@@ -1036,9 +1030,6 @@
     "sourceCode": "کد منبع",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "فضا عمومی است",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "synchronizingPleaseWait": "در حال همگام‌سازی... لطفا صبر کنید.",    "@synchronizingPleaseWait": {
         "type": "String",        "placeholders": {}
     },
@@ -1096,9 +1087,6 @@
         }
     },
     "status": "وضعیت",    "@status": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "دستگاه ناشناس",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "markAsRead": "علامت‌گذاشتن به عنوان خوانده شده",    "reportUser": "گزارش دادن کاربر",    "pinMessage": "سنجاق کردن به اتاق",    "emojis": "شکلک‌ها",    "youJoinedTheChat": "شما به چت پیوستید",    "youBannedUser": "شما {user} را محروم کردید",    "@youBannedUser": {
@@ -1190,7 +1178,7 @@
                 "type": "String"            }
         }
     },
-    "searchChatsRooms": "جستجو برای #چت ها، @کاربران...",    "nothingFound": "چیزی پیدا نشد...",    "groupName": "نام گروه",    "createGroupAndInviteUsers": "ساختن گروه و دعوت کاربران",    "groupCanBeFoundViaSearch": "گروه با جستجو قابل یافتن است",    "wrongRecoveryKey": "متأسفیم... به نظر میرسد این کلید بازیابی درست نباشد.",    "commandHint_sendraw": "فرستادن json خام",    "databaseMigrationTitle": "پایگاه داده بهینه‌سازی شد",    "databaseMigrationBody": "لطفاً صبر کنید. این ممکن است لحظه‌ای طول بکشد.",    "leaveEmptyToClearStatus": "برای پاک کردن وضعیت، خالی بگذارید.",    "select": "انتخاب",    "searchForUsers": "جستجو برای @کاربران...",    "pleaseEnterYourCurrentPassword": "لطفاً گذرواژه کنونی خود را وارد کنید",    "newPassword": "گذرواژه جدید",    "pleaseChooseAStrongPassword": "لطفاً یک گذرواژه قوی انتخاب کنید",    "passwordsDoNotMatch": "گذرواژه‌ها هم‌خوانی ندارند",    "passwordIsWrong": "گذرواژه واردشده نادرست است",    "publicChatAddresses": "آدرس های چت عمومی",    "createNewAddress": "ساختن نشانی جدید",    "joinSpace": "پیوستن به فضا",    "publicSpaces": "فضاهای عمومی",    "addChatOrSubSpace": "افزودن چت یا زیرفضا",    "thisDevice": "این دستگاه:",    "searchIn": "جستجو در چت «{chat}»...",    "@searchIn": {
+    "searchChatsRooms": "جستجو برای #چت ها، @کاربران...",    "nothingFound": "چیزی پیدا نشد...",    "groupName": "نام گروه",    "wrongRecoveryKey": "متأسفیم... به نظر میرسد این کلید بازیابی درست نباشد.",    "commandHint_sendraw": "فرستادن json خام",    "databaseMigrationTitle": "پایگاه داده بهینه‌سازی شد",    "databaseMigrationBody": "لطفاً صبر کنید. این ممکن است لحظه‌ای طول بکشد.",    "leaveEmptyToClearStatus": "برای پاک کردن وضعیت، خالی بگذارید.",    "select": "انتخاب",    "searchForUsers": "جستجو برای @کاربران...",    "pleaseEnterYourCurrentPassword": "لطفاً گذرواژه کنونی خود را وارد کنید",    "newPassword": "گذرواژه جدید",    "pleaseChooseAStrongPassword": "لطفاً یک گذرواژه قوی انتخاب کنید",    "passwordsDoNotMatch": "گذرواژه‌ها هم‌خوانی ندارند",    "passwordIsWrong": "گذرواژه واردشده نادرست است",    "publicChatAddresses": "آدرس های چت عمومی",    "createNewAddress": "ساختن نشانی جدید",    "joinSpace": "پیوستن به فضا",    "publicSpaces": "فضاهای عمومی",    "thisDevice": "این دستگاه:",    "searchIn": "جستجو در چت «{chat}»...",    "@searchIn": {
         "type": "String",        "placeholders": {
             "chat": {
                 "type": "String"            }
@@ -1258,9 +1246,6 @@
     },
     "noDatabaseEncryption": "رمزنگاری پایگاه داده در این سکو پشتیبانی نمیشود",    "thereAreCountUsersBlocked": "اکنون {count} کاربر مسدود شده‌اند.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
-    },
-    "goToSpace": "رفتن به فضا: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
     },
     "markAsUnread": "علامت‌گذاری به‌عنوان خوانده‌نشده",    "userLevel": "{level} - کاربر",    "@userLevel": {
         "type": "String",        "placeholders": {
@@ -1342,7 +1327,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "لاگ ها",    "advancedConfigs": "تنظیمات پیشرفته",    "advancedConfigurations": "تنظیمات پیشرفته",    "signIn": "ورود",    "createNewAccount": "ساخت حساب جدید",    "signUpGreeting": "فلافی چت غیرمتمرکز است! یک سرور که میخواهید در آن حسابتان را بسازید را انتخاب کنید و شروع کنید!",    "signInGreeting": "از قبل در ماتریکس حساب کاربری دارید؟ خوش برگشتید! سرور خانه خود را انتخاب و لاگین کنید.",    "theProcessWasCanceled": "فرآیند لغو شد.",    "join": "عضویت",    "searchOrEnterHomeserverAddress": "جستجو یا وارد کردن آدرس سرور خانه",    "matrixId": "شناسه ماتریکس",    "setPowerLevel": "انتخاب سطح قدرت",    "makeModerator": "انتخاب به عنوان ناظر",    "makeAdmin": "انتخاب به عنوان مدیر",    "removeModeratorRights": "حذف دسترسی های نظارتی",    "removeAdminRights": "حذف دسترسی های مدیریتی",    "powerLevel": "سطح قدرت",    "setPowerLevelDescription": "سطح قدرت مشخص میکند که یک کاربر قادر به انجام چه کارهایی در این اتاق است. معمولا یک عدد بین ۰ تا ۱۰۰ می باشد.",    "owner": "صاحب",    "mute": "ساکت",    "@mute": {
+    "logs": "لاگ ها",    "advancedConfigs": "تنظیمات پیشرفته",    "advancedConfigurations": "تنظیمات پیشرفته",    "signIn": "ورود",    "createNewAccount": "ساخت حساب جدید",    "signUpGreeting": "فلافی چت غیرمتمرکز است! یک سرور که میخواهید در آن حسابتان را بسازید را انتخاب کنید و شروع کنید!",    "signInGreeting": "از قبل در ماتریکس حساب کاربری دارید؟ خوش برگشتید! سرور خانه خود را انتخاب و لاگین کنید.",    "theProcessWasCanceled": "فرآیند لغو شد.",    "searchOrEnterHomeserverAddress": "جستجو یا وارد کردن آدرس سرور خانه",    "matrixId": "شناسه ماتریکس",    "setPowerLevel": "انتخاب سطح قدرت",    "makeModerator": "انتخاب به عنوان ناظر",    "makeAdmin": "انتخاب به عنوان مدیر",    "removeModeratorRights": "حذف دسترسی های نظارتی",    "removeAdminRights": "حذف دسترسی های مدیریتی",    "powerLevel": "سطح قدرت",    "setPowerLevelDescription": "سطح قدرت مشخص میکند که یک کاربر قادر به انجام چه کارهایی در این اتاق است. معمولا یک عدد بین ۰ تا ۱۰۰ می باشد.",    "owner": "صاحب",    "mute": "ساکت",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "ساخت چت جدید",    "reset": "ریست کردن",    "supportFluffyChat": "حمایت از فلافی چت",    "support": "پشتیبانی",    "setLowPriority": "تنظیم اولویت پایین",    "unsetLowPriority": "لغو تنظیم اولویت پایین",    "countVotes": "{count} رای دیگر",    "@countVotes": {
         "type": "int",        "placeholders": {

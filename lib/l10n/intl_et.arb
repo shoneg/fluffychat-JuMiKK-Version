@@ -340,9 +340,6 @@
     "devices": "Seadmed",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Otsevestlused",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Kuvatav nimi on muudetud",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Jututuba",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Jututuba on avalik",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Jututoad",    "@groups": {
@@ -855,9 +849,6 @@
     "sourceCode": "Lähtekood",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "Kogukond on avalik",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Kogukonna nimi",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -903,9 +894,6 @@
         }
     },
     "unblockDevice": "Eemalda seadmelt blokeering",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Tundmatu seade",    "@unknownDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Tundmatu krüptoalgoritm",    "@unknownEncryptionAlgorithm": {
@@ -1154,13 +1142,13 @@
                 "type": "String"            }
         }
     },
-    "learnMore": "Loe lisaks",    "roomUpgradeDescription": "See vestlus luuakse nüüd uuesti jututoa uue versioonina. Kõik senised osalejad saavad teate, et nad peavad liituma uue vestlusega. Jututubade versioonide kohta leiad teavet https://spec.matrix.org/latest/rooms/ lehelt",    "pleaseEnterANumber": "Palun sisesta 0-st suurem number",    "kickUserDescription": "See kasutaja on nüüd jutuoast välja müksatud, kuid talle pole seatud suhtluskeeldu. Avaliku jututoa puhul saab ta alati uuesti liituda.",    "blockListDescription": "Sul on võimalik blokeerida neid kasutajaid, kes sind segavad. Oma isiklikku blokerimisloendisse lisatud kasutajad ei saa sulle saata sõnumeid ega kutseid.",    "createGroupAndInviteUsers": "Lisa jututuba ja kutsu sinna kasutajaid",    "blockedUsers": "Blokeeritud kasutajad",    "groupCanBeFoundViaSearch": "Jututuba on leitav otsinguga",    "noUsersFoundWithQuery": "Päringuga „{query}“ ei leidunud kahjuks ühtegi kasutajat. Palun kontrolli, et päringus poleks vigu.",    "@noUsersFoundWithQuery": {
+    "learnMore": "Loe lisaks",    "roomUpgradeDescription": "See vestlus luuakse nüüd uuesti jututoa uue versioonina. Kõik senised osalejad saavad teate, et nad peavad liituma uue vestlusega. Jututubade versioonide kohta leiad teavet https://spec.matrix.org/latest/rooms/ lehelt",    "pleaseEnterANumber": "Palun sisesta 0-st suurem number",    "kickUserDescription": "See kasutaja on nüüd jutuoast välja müksatud, kuid talle pole seatud suhtluskeeldu. Avaliku jututoa puhul saab ta alati uuesti liituda.",    "blockListDescription": "Sul on võimalik blokeerida neid kasutajaid, kes sind segavad. Oma isiklikku blokerimisloendisse lisatud kasutajad ei saa sulle saata sõnumeid ega kutseid.",    "blockedUsers": "Blokeeritud kasutajad",    "noUsersFoundWithQuery": "Päringuga „{query}“ ei leidunud kahjuks ühtegi kasutajat. Palun kontrolli, et päringus poleks vigu.",    "@noUsersFoundWithQuery": {
         "type": "String",        "placeholders": {
             "query": {
                 "type": "String"            }
         }
     },
-    "block": "Blokeeri",    "yourGlobalUserIdIs": "Sinu üldine kasutajatunnus on: ",    "commandHint_sendraw": "Saada json oma algupärasel kujul",    "wrongRecoveryKey": "Vabandust..., see ei tundu olema korrektne taastevõti.",    "blockUsername": "Eira kasutajanime",    "groupName": "Jututoa nimi",    "databaseMigrationTitle": "Andmebaas on optimeeritud",    "searchChatsRooms": "Otsi #vestlusi, @kasutajaid...",    "databaseMigrationBody": "Palun oota üks hetk. Natuke võib kuluda aega.",    "thisDevice": "See seade:",    "publicSpaces": "Avalikud kogukonnad",    "passwordIsWrong": "Sinu sisestatud salasõna on vale",    "pleaseEnterYourCurrentPassword": "Palun sisesta oma praegune salasõna",    "nothingFound": "Ei leidnud mitte midagi...",    "newPassword": "Uus salasõna",    "passwordsDoNotMatch": "Salasõnad ei klapi omavahel",    "select": "Vali",    "pleaseChooseAStrongPassword": "Palun sisesta korralik salasõna",    "addChatOrSubSpace": "Lisa vestlus või alamkogukond",    "leaveEmptyToClearStatus": "Senise oleku eemaldamiseks jäta väärtus tühjaks.",    "joinSpace": "Liitu kogukonnaga",    "searchForUsers": "Otsi kasutajat @kasutajanimi ...",    "initAppError": "Rakenduse käivitamisel tekkis viga",    "sessionLostBody": "Sinu sessioon on kadunud. Palun teata sellest veast arendajatele siin: {url} märkides veateate: {error}",    "@sessionLostBody": {
+    "block": "Blokeeri",    "yourGlobalUserIdIs": "Sinu üldine kasutajatunnus on: ",    "commandHint_sendraw": "Saada json oma algupärasel kujul",    "wrongRecoveryKey": "Vabandust..., see ei tundu olema korrektne taastevõti.",    "blockUsername": "Eira kasutajanime",    "groupName": "Jututoa nimi",    "databaseMigrationTitle": "Andmebaas on optimeeritud",    "searchChatsRooms": "Otsi #vestlusi, @kasutajaid...",    "databaseMigrationBody": "Palun oota üks hetk. Natuke võib kuluda aega.",    "thisDevice": "See seade:",    "publicSpaces": "Avalikud kogukonnad",    "passwordIsWrong": "Sinu sisestatud salasõna on vale",    "pleaseEnterYourCurrentPassword": "Palun sisesta oma praegune salasõna",    "nothingFound": "Ei leidnud mitte midagi...",    "newPassword": "Uus salasõna",    "passwordsDoNotMatch": "Salasõnad ei klapi omavahel",    "select": "Vali",    "pleaseChooseAStrongPassword": "Palun sisesta korralik salasõna",    "leaveEmptyToClearStatus": "Senise oleku eemaldamiseks jäta väärtus tühjaks.",    "joinSpace": "Liitu kogukonnaga",    "searchForUsers": "Otsi kasutajat @kasutajanimi ...",    "initAppError": "Rakenduse käivitamisel tekkis viga",    "sessionLostBody": "Sinu sessioon on kadunud. Palun teata sellest veast arendajatele siin: {url} märkides veateate: {error}",    "@sessionLostBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1235,10 +1223,7 @@
                 "type": "String"            }
         }
     },
-    "searchMore": "Otsi veel...",    "gallery": "Galerii",    "files": "Failid",    "swipeRightToLeftToReply": "Vastamiseks viipa paremalt vasakule",    "noMoreChatsFound": "Rohkem vestlusi ei leidu...",    "unread": "Lugemata",    "space": "Kogukond",    "goToSpace": "Vaata kogukonda: {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "markAsUnread": "Märgi mitteloetuks",    "userLevel": "{level} - kasutaja",    "@userLevel": {
+    "searchMore": "Otsi veel...",    "gallery": "Galerii",    "files": "Failid",    "swipeRightToLeftToReply": "Vastamiseks viipa paremalt vasakule",    "noMoreChatsFound": "Rohkem vestlusi ei leidu...",    "unread": "Lugemata",    "space": "Kogukond",    "markAsUnread": "Märgi mitteloetuks",    "userLevel": "{level} - kasutaja",    "@userLevel": {
         "type": "String",        "placeholders": {
             "level": {
                 "type": "int"            }
@@ -1348,7 +1333,7 @@
                 "type": "String"            }
         }
     },
-    "logs": "Logid",    "advancedConfigs": "Täiendav seadistus",    "advancedConfigurations": "Täiendavad seadistused",    "signIn": "Logi sisse",    "createNewAccount": "Loo uus kasutajakonto",    "signUpGreeting": "JuMiKK-Chat kasutab hajutatud võrku! Vali server, kuhu tahad oma kasutajakonto lisada ning alustame!",    "signInGreeting": "Sul juba on Matrixi kasutajakonto olemas? Tere tulemast tagasi! Vali oma koduserver ja logi sisse.",    "theProcessWasCanceled": "Protsess on katkestatud.",    "join": "Liitu",    "searchOrEnterHomeserverAddress": "Otsi koduserveri aadressi või sisesta see",    "matrixId": "Matrixi kasutajatunnus",    "setPowerLevel": "Seadista õigusi",    "makeModerator": "Määra moderaatoriks",    "makeAdmin": "Määra peakasutajaks",    "removeModeratorRights": "Eemalda moderaatori õigused",    "removeAdminRights": "Eemalda peakasutaja õigused",    "powerLevel": "Õiguste tase",    "setPowerLevelDescription": "Õiguste tase on üks võimalusi kirjeldamaks seda, mida kasutaja saab jututoas teha ning see tavaliselt väljendub numbriga vahemikust 0 kuni 100.",    "owner": "Omanik",    "mute": "Summuta",    "@mute": {
+    "logs": "Logid",    "advancedConfigs": "Täiendav seadistus",    "advancedConfigurations": "Täiendavad seadistused",    "signIn": "Logi sisse",    "createNewAccount": "Loo uus kasutajakonto",    "signUpGreeting": "JuMiKK-Chat kasutab hajutatud võrku! Vali server, kuhu tahad oma kasutajakonto lisada ning alustame!",    "signInGreeting": "Sul juba on Matrixi kasutajakonto olemas? Tere tulemast tagasi! Vali oma koduserver ja logi sisse.",    "theProcessWasCanceled": "Protsess on katkestatud.",    "searchOrEnterHomeserverAddress": "Otsi koduserveri aadressi või sisesta see",    "matrixId": "Matrixi kasutajatunnus",    "setPowerLevel": "Seadista õigusi",    "makeModerator": "Määra moderaatoriks",    "makeAdmin": "Määra peakasutajaks",    "removeModeratorRights": "Eemalda moderaatori õigused",    "removeAdminRights": "Eemalda peakasutaja õigused",    "powerLevel": "Õiguste tase",    "setPowerLevelDescription": "Õiguste tase on üks võimalusi kirjeldamaks seda, mida kasutaja saab jututoas teha ning see tavaliselt väljendub numbriga vahemikust 0 kuni 100.",    "owner": "Omanik",    "mute": "Summuta",    "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"    },
     "createNewChat": "Loo uus vestlus",    "reset": "Lähtesta",    "supportFluffyChat": "Toeta JuMiKK-Chati",    "support": "Toeta meid",    "setLowPriority": "Märgi vähetähtsaks",    "unsetLowPriority": "Eemalda märkimine vähetähtsaks",    "playSoundOnNotification": "Lisa teavitusele helimärguanne",    "addTag": "Lisa silt",    "removeTag": "Eemalda silt",    "tagName": "Sildi nimi",    "createNewTag": "Lisa uus silt",    "discardEdits": "Sul on salvestamata muudatusi. Kas loobud neist?",    "@discardEdits": {
         "type": "String",        "placeholders": {}
@@ -1536,5 +1521,37 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "senderMessage": "{sender}: {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "{username} koostas küsitluse",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} hääletas küsitluses",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "Lisa",    "willBeCreatedInSpace": "Loodakse „{space}“ kogukonda.",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "Uus grupp",    "countUsersSelected": "Valitud on {count} kasutajat.",    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"            }
+        }
+    },
+    "spoiler": "Spoiler"}

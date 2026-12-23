@@ -32,7 +32,7 @@
     "all": "Tout",    "@all": {
         "type": "String",        "placeholders": {}
     },
-    "answeredTheCall": "{senderName} a répondu à l'appel",    "@answeredTheCall": {
+    "answeredTheCall": "{senderName} a répondu à l’appel",    "@answeredTheCall": {
         "type": "String",        "placeholders": {
             "senderName": {
                 "type": "String"            }
@@ -56,7 +56,7 @@
     "areYouSureYouWantToLogout": "Voulez-vous vraiment vous déconnecter ?",    "@areYouSureYouWantToLogout": {
         "type": "String",        "placeholders": {}
     },
-    "askSSSSSign": "Pour pouvoir faire signer l'autre personne, veuillez entrer la phrase de passe de votre trousseau sécurisé ou votre clé de récupération.",    "@askSSSSSign": {
+    "askSSSSSign": "Pour pouvoir faire signer l’autre personne, veuillez entrer la phrase de passe de votre trousseau sécurisé ou votre clé de récupération.",    "@askSSSSSign": {
         "type": "String",        "placeholders": {}
     },
     "askVerificationRequest": "Accepter cette demande de vérification de la part de {username} ?",    "@askVerificationRequest": {
@@ -65,10 +65,10 @@
                 "type": "String"            }
         }
     },
-    "autoplayImages": "Lire automatiquement les autocollants et les émojis animés",    "@autoplayImages": {
+    "autoplayImages": "Lire automatiquement les autocollants et les émoticônes animés",    "@autoplayImages": {
         "type": "String",        "placeholder": {}
     },
-    "badServerLoginTypesException": "Le serveur d'accueil prend en charge les types de connexion :\n{serverVersions}\nMais cette application ne prend en charge que :\n{supportedVersions}",    "@badServerLoginTypesException": {
+    "badServerLoginTypesException": "Le serveur d’accueil prend en charge les types de connexion :\n{serverVersions}\nMais cette application ne prend en charge que :\n{supportedVersions}",    "@badServerLoginTypesException": {
         "type": "String",        "placeholders": {
             "serverVersions": {
                 "type": "String"            },
@@ -90,7 +90,7 @@
                 "type": "String"            }
         }
     },
-    "blockDevice": "Bloquer l'appareil",    "@blockDevice": {
+    "blockDevice": "Bloquer l’appareil",    "@blockDevice": {
         "type": "String",        "placeholders": {}
     },
     "blocked": "Bloqué",    "@blocked": {
@@ -99,16 +99,16 @@
     "cancel": "Annuler",    "@cancel": {
         "type": "String",        "placeholders": {}
     },
-    "cantOpenUri": "Impossible d'ouvrir l'URI {uri}",    "@cantOpenUri": {
+    "cantOpenUri": "Impossible d'ouvrir l’URI {uri}",    "@cantOpenUri": {
         "type": "String",        "placeholders": {
             "uri": {
                 "type": "String"            }
         }
     },
-    "changeDeviceName": "Modifier le nom de l'appareil",    "@changeDeviceName": {
+    "changeDeviceName": "Modifier le nom de l’appareil",    "@changeDeviceName": {
         "type": "String",        "placeholders": {}
     },
-    "changedTheChatAvatar": "{username} a changé l'image de la discussion",    "@changedTheChatAvatar": {
+    "changedTheChatAvatar": "{username} a changé l’image de la discussion",    "@changedTheChatAvatar": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
@@ -120,7 +120,7 @@
                 "type": "String"            }
         }
     },
-    "changedTheDisplaynameTo": "{username} a changé son nom en : '{displayname}'",    "@changedTheDisplaynameTo": {
+    "changedTheDisplaynameTo": "{username} a changé son nom d'affichage en : '{displayname}'",    "@changedTheDisplaynameTo": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            },
@@ -128,7 +128,7 @@
                 "type": "String"            }
         }
     },
-    "changedTheGuestAccessRules": "{username} a changé les règles d'accès à la discussion pour les invités",    "@changedTheGuestAccessRules": {
+    "changedTheGuestAccessRules": "{username} a changé les règles d’accès à la discussion pour les invités",    "@changedTheGuestAccessRules": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
@@ -142,13 +142,13 @@
                 "type": "String"            }
         }
     },
-    "changedTheHistoryVisibility": "{username} a changé la visibilité de l'historique de la discussion",    "@changedTheHistoryVisibility": {
+    "changedTheHistoryVisibility": "{username} a changé la visibilité de l’historique de la discussion",    "@changedTheHistoryVisibility": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
         }
     },
-    "changedTheHistoryVisibilityTo": "{username} a changé la visibilité de l'historique de la discussion en : {rules}",    "@changedTheHistoryVisibilityTo": {
+    "changedTheHistoryVisibilityTo": "{username} a changé la visibilité de l’historique de la discussion en : {rules}",    "@changedTheHistoryVisibilityTo": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            },
@@ -156,13 +156,13 @@
                 "type": "String"            }
         }
     },
-    "changedTheJoinRules": "{username} a changé les règles d'accès à la discussion",    "@changedTheJoinRules": {
+    "changedTheJoinRules": "{username} a changé les règles d’accès à la discussion",    "@changedTheJoinRules": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
         }
     },
-    "changedTheJoinRulesTo": "{username} a changé les règles d'accès à la discussion en : {joinRules}",    "@changedTheJoinRulesTo": {
+    "changedTheJoinRulesTo": "{username} a changé les règles d’accès à la discussion en : {joinRules}",    "@changedTheJoinRulesTo": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            },
@@ -182,7 +182,7 @@
                 "type": "String"            }
         }
     },
-    "changedTheRoomInvitationLink": "{username} a changé le lien d'invitation",    "@changedTheRoomInvitationLink": {
+    "changedTheRoomInvitationLink": "{username} a changé le lien d’invitation",    "@changedTheRoomInvitationLink": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
@@ -191,7 +191,7 @@
     "changePassword": "Changer de mot de passe",    "@changePassword": {
         "type": "String",        "placeholders": {}
     },
-    "changeTheHomeserver": "Changer le serveur d'accueil",    "@changeTheHomeserver": {
+    "changeTheHomeserver": "Changer le serveur d’accueil",    "@changeTheHomeserver": {
         "type": "String",        "placeholders": {}
     },
     "changeTheme": "Changez votre style",    "@changeTheme": {
@@ -260,7 +260,7 @@
                 "type": "String"            }
         },
         "description": "State that {command} is not a valid /command."    },
-    "compareEmojiMatch": "Veuillez comparer les émojis",    "@compareEmojiMatch": {
+    "compareEmojiMatch": "Veuillez comparer les émoticônes",    "@compareEmojiMatch": {
         "type": "String",        "placeholders": {}
     },
     "compareNumbersMatch": "Veuillez comparer les chiffres",    "@compareNumbersMatch": {
@@ -290,7 +290,7 @@
                 "type": "String"            }
         }
     },
-    "countParticipants": "{count, plural, =1{1 participant} other{{count} participants}}",    "@countParticipants": {
+    "countParticipants": "{count, plural, =1{1 participant} other{{count} participant·e·s}}",    "@countParticipants": {
         "type": "String",        "placeholders": {
             "count": {
                 "type": "int"            }
@@ -340,9 +340,6 @@
     "devices": "Appareils",    "@devices": {
         "type": "String",        "placeholders": {}
     },
-    "directChats": "Discussions directes",    "@directChats": {
-        "type": "String",        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Renommage effectué",    "@displaynameHasBeenChanged": {
         "type": "String",        "placeholders": {}
     },
@@ -382,7 +379,7 @@
     "enableEncryption": "Activer le chiffrement",    "@enableEncryption": {
         "type": "String",        "placeholders": {}
     },
-    "enableEncryptionWarning": "Vous ne pourrez plus désactiver le chiffrement. Êtes-vous sûr(e) ?",    "@enableEncryptionWarning": {
+    "enableEncryptionWarning": "Vous ne pourrez plus désactiver le chiffrement. Êtes-vous sûr·e ?",    "@enableEncryptionWarning": {
         "type": "String",        "placeholders": {}
     },
     "encrypted": "Chiffré",    "@encrypted": {
@@ -422,9 +419,6 @@
         "type": "String",        "placeholders": {}
     },
     "group": "Groupe",    "@group": {
-        "type": "String",        "placeholders": {}
-    },
-    "groupIsPublic": "Le groupe est public",    "@groupIsPublic": {
         "type": "String",        "placeholders": {}
     },
     "groups": "Groupes",    "@groups": {
@@ -628,7 +622,7 @@
     "noPermission": "Aucune permission",    "@noPermission": {
         "type": "String",        "placeholders": {}
     },
-    "noRoomsFound": "Aucun salon trouvé…",    "@noRoomsFound": {
+    "noRoomsFound": "Aucun salons trouvé…",    "@noRoomsFound": {
         "type": "String",        "placeholders": {}
     },
     "notifications": "Notifications",    "@notifications": {
@@ -709,7 +703,7 @@
     "privacy": "Vie privée",    "@privacy": {
         "type": "String",        "placeholders": {}
     },
-    "publicRooms": "Salons publics",    "@publicRooms": {
+    "publicRooms": "Salons Publics",    "@publicRooms": {
         "type": "String",        "placeholders": {}
     },
     "reason": "Motif",    "@reason": {
@@ -855,9 +849,6 @@
     "sourceCode": "Code source",    "@sourceCode": {
         "type": "String",        "placeholders": {}
     },
-    "spaceIsPublic": "L'espace est public",    "@spaceIsPublic": {
-        "type": "String",        "placeholders": {}
-    },
     "spaceName": "Nom de l'espace",    "@spaceName": {
         "type": "String",        "placeholders": {}
     },
@@ -882,10 +873,10 @@
     "systemTheme": "Système",    "@systemTheme": {
         "type": "String",        "placeholders": {}
     },
-    "theyDontMatch": "Elles ne correspondent pas",    "@theyDontMatch": {
+    "theyDontMatch": "Elles Ne Correspondent Pas",    "@theyDontMatch": {
         "type": "String",        "placeholders": {}
     },
-    "theyMatch": "Elles correspondent",    "@theyMatch": {
+    "theyMatch": "Elles Correspondent",    "@theyMatch": {
         "type": "String",        "placeholders": {}
     },
     "tooManyRequestsWarning": "Trop de requêtes. Veuillez réessayer plus tard !",    "@tooManyRequestsWarning": {
@@ -902,10 +893,7 @@
                 "type": "String"            }
         }
     },
-    "unblockDevice": "Retirer le blocage sur l'appareil",    "@unblockDevice": {
-        "type": "String",        "placeholders": {}
-    },
-    "unknownDevice": "Appareil inconnu",    "@unknownDevice": {
+    "unblockDevice": "Débloquer l'Appareil",    "@unblockDevice": {
         "type": "String",        "placeholders": {}
     },
     "unknownEncryptionAlgorithm": "Algorithme de chiffrement inconnu",    "@unknownEncryptionAlgorithm": {
@@ -962,7 +950,7 @@
     "verified": "Vérifié",    "@verified": {
         "type": "String",        "placeholders": {}
     },
-    "verifyStart": "Commencer la vérification",    "@verifyStart": {
+    "verifyStart": "Commencer la Vérification",    "@verifyStart": {
         "type": "String",        "placeholders": {}
     },
     "verifySuccess": "La vérification a été effectuée avec succès !",    "@verifySuccess": {
@@ -986,7 +974,7 @@
     "waitingPartnerAcceptRequest": "En attente de l'acceptation de la demande par le partenaire…",    "@waitingPartnerAcceptRequest": {
         "type": "String",        "placeholders": {}
     },
-    "waitingPartnerEmoji": "En attente de l'acceptation de l'émoji par le partenaire…",    "@waitingPartnerEmoji": {
+    "waitingPartnerEmoji": "En attente de l'acceptation de l'émoticône par le partenaire…",    "@waitingPartnerEmoji": {
         "type": "String",        "placeholders": {}
     },
     "waitingPartnerNumbers": "En attente de l'acceptation des nombres par le partenaire…",    "@waitingPartnerNumbers": {
@@ -1041,7 +1029,7 @@
                 "type": "String"            }
         }
     },
-    "emojis": "Émojis",    "unsupportedAndroidVersion": "Version d'Android non prise en charge",    "unsupportedAndroidVersionLong": "Cette fonctionnalité nécessite une nouvelle version d'Android. Veuillez vérifier les mises à jour ou la prise en charge de Lineage OS.",    "pinMessage": "Épingler au salon",    "confirmEventUnpin": "Voulez-vous vraiment désépingler définitivement l'événement ?",    "youRejectedTheInvitation": "Vous avez rejeté l'invitation",    "youJoinedTheChat": "Vous avez rejoint la discussion",    "youHaveWithdrawnTheInvitationFor": "Vous avez retiré l'invitation pour {user}",    "@youHaveWithdrawnTheInvitationFor": {
+    "emojis": "Émoticônes",    "unsupportedAndroidVersion": "Version d'Android non prise en charge",    "unsupportedAndroidVersionLong": "Cette fonctionnalité nécessite une nouvelle version d'Android. Veuillez vérifier les mises à jour ou la prise en charge de Lineage OS.",    "pinMessage": "Épingler au salon",    "confirmEventUnpin": "Voulez-vous vraiment désépingler définitivement l'événement ?",    "youRejectedTheInvitation": "Vous avez rejeté l'invitation",    "youJoinedTheChat": "Vous avez rejoint la discussion",    "youHaveWithdrawnTheInvitationFor": "Vous avez invalidé l'invitation pour {user}",    "@youHaveWithdrawnTheInvitationFor": {
         "placeholders": {
             "user": {
                 "type": "String"            }
@@ -1065,13 +1053,13 @@
                 "type": "String"            }
         }
     },
-    "youKicked": "👞 Vous avez dégagé {user}",    "@youKicked": {
+    "youKicked": "👞 Vous avez expulsé {user}",    "@youKicked": {
         "placeholders": {
             "user": {
                 "type": "String"            }
         }
     },
-    "youKickedAndBanned": "🙅 Vous avez dégagé et banni {user}",    "@youKickedAndBanned": {
+    "youKickedAndBanned": "🙅 Vous avez expulsé et banni {user}",    "@youKickedAndBanned": {
         "placeholders": {
             "user": {
                 "type": "String"            }
@@ -1125,7 +1113,7 @@
                 "type": "String"            }
         }
     },
-    "fileIsTooBigForServer": "Impossible d'envoyer ! Le serveur accepte uniquement les pièces jointes jusqu'à {max}.",    "jumpToLastReadMessage": "Aller au dernier message lu",    "readUpToHere": "Lisez jusqu’ici",    "chatPermissions": "Permissions du salon",    "importFromZipFile": "Importer depuis un fichier .zip",    "importEmojis": "Importer des Émoticônes",    "notAnImage": "Pas un fichier image.",    "chatDescriptionHasBeenChanged": "La description du salon a changé",    "createGroup": "Créer un groupe",    "importNow": "Importer maintenant",    "tryAgain": "Nouvelle tentative",    "blockedUsers": "Utilisateurs/trices bloqués",    "redactMessageDescription": "Le message sera supprimé pour tous les participants de cette conversation. Il n'est pas possible de revenir en arrière.",    "redactedBy": "Supprimé par {username}",    "@redactedBy": {
+    "fileIsTooBigForServer": "Impossible d'envoyer ! Le serveur accepte uniquement les pièces jointes jusqu'à {max}.",    "jumpToLastReadMessage": "Aller au dernier message lu",    "readUpToHere": "Lu jusqu’ici",    "chatPermissions": "Permissions du salon",    "importFromZipFile": "Importer depuis un fichier .zip",    "importEmojis": "Importer des Émoticônes",    "notAnImage": "Pas un fichier image.",    "chatDescriptionHasBeenChanged": "La description du salon a changé",    "createGroup": "Créer un groupe",    "importNow": "Importer maintenant",    "tryAgain": "Nouvelle tentative",    "blockedUsers": "Utilisateurs/trices bloqués",    "redactMessageDescription": "Le message sera supprimé pour tous les participants de cette conversation. Il n'est pas possible de revenir en arrière.",    "redactedBy": "Supprimé par {username}",    "@redactedBy": {
         "type": "String",        "placeholders": {
             "username": {
                 "type": "String"            }
@@ -1134,7 +1122,7 @@
     "optionalRedactReason": "(Facultatif) Raison de la suppression de ce message...",    "sendTypingNotifications": "Envoyer des notifications de frappe",    "replace": "Remplacer",    "emoteKeyboardNoRecents": "Les émoticônes récemment utilisées apparaîtront ici...",    "@emoteKeyboardNoRecents": {
         "type": "String",        "placeholders": {}
     },
-    "nothingFound": "Rien n'a été trouvé...",    "chatDescription": "Description de la discussion",    "invalidServerName": "Nom de serveur invalide",    "shareInviteLink": "Partager un lien d'invitation",    "openLinkInBrowser": "Ouvrir le lien dans le navigateur",    "setColorTheme": "Définir la couleur du thème :",    "databaseMigrationBody": "Veuillez patienter. Cela peut prendre un moment.",    "searchForUsers": "Rechercher des @utilisateurs/trices...",    "passwordsDoNotMatch": "Les mots de passe ne correspondent pas",    "passwordIsWrong": "Votre mot de passe saisi est erroné",    "joinSpace": "Rejoindre l'espace",    "publicSpaces": "Espaces publics",    "addChatOrSubSpace": "Ajouter une discussion ou un sous-espace",    "thisDevice": "Cet appareil :",    "sendReadReceipts": "Envoyer des accusés de réception",    "sendTypingNotificationsDescription": "Les autres participants à une discussion peuvent voir que vous êtes en train de taper un nouveau message.",    "verifyOtherDevice": "🔐 Vérifier l'autre appareil",    "formattedMessagesDescription": "Affichez le contenu formaté des messages comme du texte en gras à l'aide de markdown.",    "incomingMessages": "Messages entrants",    "acceptedKeyVerification": "{sender} a accepté la vérification de clé",    "@acceptedKeyVerification": {
+    "nothingFound": "Rien n'a été trouvé...",    "chatDescription": "Description de la discussion",    "invalidServerName": "Nom de serveur invalide",    "shareInviteLink": "Partager un lien d'invitation",    "openLinkInBrowser": "Ouvrir le lien dans le navigateur",    "setColorTheme": "Définir la couleur du thème :",    "databaseMigrationBody": "Veuillez patienter. Cela peut prendre un moment.",    "searchForUsers": "Rechercher des @utilisateurs/trices...",    "passwordsDoNotMatch": "Les mots de passe ne correspondent pas",    "passwordIsWrong": "Votre mot de passe saisi est erroné",    "joinSpace": "Rejoindre l'espace",    "publicSpaces": "Espaces publics",    "thisDevice": "Cet appareil :",    "sendReadReceipts": "Envoyer des accusés de réception",    "sendTypingNotificationsDescription": "Les autres participants à une discussion peuvent voir que vous êtes en train de taper un nouveau message.",    "verifyOtherDevice": "🔐 Vérifier l'autre appareil",    "formattedMessagesDescription": "Affichez le contenu formaté des messages comme du texte en gras à l'aide de markdown.",    "incomingMessages": "Messages entrants",    "acceptedKeyVerification": "{sender} a accepté la vérification de clé",    "@acceptedKeyVerification": {
         "type": "String",        "placeholders": {
             "sender": {
                 "type": "String"            }
@@ -1209,7 +1197,7 @@
     "stickers": "Autocollants",    "noDatabaseEncryption": "Le chiffrement de la base de données n'est pas supporté sur cette plateforme",    "commandHint_ignore": "Ignorer l'identifiant Matrix indiqué",    "commandHint_unignore": "Ne plus ignorer l'identifiant Matrix indiqué",    "thereAreCountUsersBlocked": "Actuellement, il y a {count} utilisateurs/trices bloqués.",    "@thereAreCountUsersBlocked": {
         "type": "String",        "count": {}
     },
-    "groupCanBeFoundViaSearch": "Le groupe peut être trouvé via la recherche",    "groupName": "Nom du groupe",    "invalidInput": "Entrée invalide !",    "block": "Bloquer",    "removeDevicesDescription": "Vous serez déconnecté de cet appareil et ne pourrez plus recevoir de messages.",    "createNewAddress": "Créer une nouvelle adresse",    "publicChatAddresses": "Addresses de discussion publiques",    "space": "Espace",    "noMoreChatsFound": "Aucune autre discussion trouvée…",    "unread": "Non lu",    "commandHint_sendraw": "Envoyer du JSON brut",    "databaseMigrationTitle": "La base de données est optimisée",    "leaveEmptyToClearStatus": "Laisser vide pour effacer votre statut.",    "select": "Sélectionner",    "reportErrorDescription": "😭 Oh non. Quelque chose s'est mal passé. Si vous le souhaitez, vous pouvez signaler ce bogue aux développeurs.",    "report": "signaler",    "wrongPinEntered": "Mauvais code PIN saisi ! Veuillez réessayer dans {seconds} secondes...",    "@wrongPinEntered": {
+    "groupName": "Nom du groupe",    "invalidInput": "Entrée invalide !",    "block": "Bloquer",    "removeDevicesDescription": "Vous serez déconnecté de cet appareil et ne pourrez plus recevoir de messages.",    "createNewAddress": "Créer une nouvelle adresse",    "publicChatAddresses": "Addresses de discussion publiques",    "space": "Espace",    "noMoreChatsFound": "Aucune autre discussion trouvée…",    "unread": "Non lu",    "commandHint_sendraw": "Envoyer du JSON brut",    "databaseMigrationTitle": "La base de données est optimisée",    "leaveEmptyToClearStatus": "Laisser vide pour effacer votre statut.",    "select": "Sélectionner",    "reportErrorDescription": "😭 Oh non. Quelque chose s'est mal passé. Si vous le souhaitez, vous pouvez signaler ce bogue aux développeurs.",    "report": "signaler",    "wrongPinEntered": "Mauvais code PIN saisi ! Veuillez réessayer dans {seconds} secondes...",    "@wrongPinEntered": {
         "type": "String",        "placeholders": {
             "seconds": {
                 "type": "int"            }
@@ -1221,10 +1209,7 @@
                 "type": "String"            }
         }
     },
-    "knocking": "Frapper",    "banUserDescription": "L'utilisateur/trice sera banni de la discussion et ne pourra plus y accéder jusqu'à ce qu'il/elle soit débanni.",    "unbanUserDescription": "L'utilisateur/trice pourra entrer à nouveau dans la discussion si il/elle le souhaite.",    "kickUserDescription": "L'utilisateur/trice est expulsé de la discussion mais n'est pas banni. Dans les discussions publiques, l'utilisateur/trice peut revenir à tout moment.",    "makeAdminDescription": "Une fois que vous aurez nommé cet utilisateur/trice administrateur, vous ne pourrez peut-être plus annuler cette opération, car il disposera alors des mêmes autorisations que vous.",    "newPassword": "Nouveau mot de passe",    "pleaseChooseAStrongPassword": "Veuillez choisir un mot de passe fort",    "initAppError": "Une erreur est survenue pendant l'initialisation de l'application",    "markAsUnread": "Marquer comme non lu",    "wrongRecoveryKey": "Désolé... il ne semble pas s'agir de la bonne clé de récupération.",    "searchChatsRooms": "Rechercher des #discussions, @utilisateurs/trices...",    "createGroupAndInviteUsers": "Créer un groupe et inviter des utilisateurs/trices",    "goToSpace": "Aller dans l'espace : {space}",    "@goToSpace": {
-        "type": "String",        "space": {}
-    },
-    "exportEmotePack": "Exporter le pack d'émoticônes au format .zip",    "noChatDescriptionYet": "Aucune description de discussion n'a encore été créée.",    "invite": "Inviter",    "pleaseEnterANumber": "Veuillez saisir un nombre supérieur à 0",    "roomUpgradeDescription": "La discussion sera alors recréé avec la nouvelle version de salon. Tous les participants seront informés qu'ils doivent passer à la nouvelle discussion. Pour en savoir plus sur les versions des salons, consultez le site https://spec.matrix.org/latest/rooms/",    "learnMore": "En savoir plus",    "restoreSessionBody": "L'application tente maintenant de restaurer votre session depuis la sauvegarde. Veuillez signaler cette erreur aux développeurs à {url}. Le message d'erreur est le suivant : {error}",    "@restoreSessionBody": {
+    "knocking": "Frapper",    "banUserDescription": "L'utilisateur/trice sera banni de la discussion et ne pourra plus y accéder jusqu'à ce qu'il/elle soit débanni.",    "unbanUserDescription": "L'utilisateur/trice pourra entrer à nouveau dans la discussion si il/elle le souhaite.",    "kickUserDescription": "L'utilisateur/trice est expulsé de la discussion mais n'est pas banni. Dans les discussions publiques, l'utilisateur/trice peut revenir à tout moment.",    "makeAdminDescription": "Une fois que vous aurez nommé cet utilisateur/trice administrateur, vous ne pourrez peut-être plus annuler cette opération, car il disposera alors des mêmes autorisations que vous.",    "newPassword": "Nouveau mot de passe",    "pleaseChooseAStrongPassword": "Veuillez choisir un mot de passe fort",    "initAppError": "Une erreur est survenue pendant l'initialisation de l'application",    "markAsUnread": "Marquer comme non lu",    "wrongRecoveryKey": "Désolé... il ne semble pas s'agir de la bonne clé de récupération.",    "searchChatsRooms": "Rechercher des #discussions, @utilisateurs/trices...",    "exportEmotePack": "Exporter le pack d'émoticônes au format .zip",    "noChatDescriptionYet": "Aucune description de discussion n'a encore été créée.",    "invite": "Inviter",    "pleaseEnterANumber": "Veuillez saisir un nombre supérieur à 0",    "roomUpgradeDescription": "La discussion sera alors recréé avec la nouvelle version de salon. Tous les participants seront informés qu'ils doivent passer à la nouvelle discussion. Pour en savoir plus sur les versions des salons, consultez le site https://spec.matrix.org/latest/rooms/",    "learnMore": "En savoir plus",    "restoreSessionBody": "L'application tente maintenant de restaurer votre session depuis la sauvegarde. Veuillez signaler cette erreur aux développeurs à {url}. Le message d'erreur est le suivant : {error}",    "@restoreSessionBody": {
         "type": "String",        "placeholders": {
             "url": {
                 "type": "String"            },
@@ -1298,7 +1283,7 @@
                 "type": "String"            }
         }
     },
-    "useAsEmoji": "Utiliser comme émoticône",    "website": "Site web",    "join": "Rejoindre",    "shareKeysWith": "Partager les clés avec...",    "takeAPhoto": "Prendre une photo",    "countChats": "{chats} discussions",    "@countChats": {
+    "useAsEmoji": "Utiliser comme émoticône",    "website": "Site web",    "shareKeysWith": "Partager les clés avec...",    "takeAPhoto": "Prendre une photo",    "countChats": "{chats} discussions",    "@countChats": {
         "type": "String",        "placeholders": {
             "chats": {
                 "type": "int"            }
@@ -1494,7 +1479,7 @@
                 "type": "int"            }
         }
     },
-    "enterCall": "Entrer dans l'appel",    "videoCallsBetaWarning": "Les appels vidéos sont une fonctionnalité en beta. Il peut y avoir des bugs ou des comportements inattendus. Nous serons heureux d'entendre vos retours.",    "noDevicesFound": "Aucun appareil trouvé",    "incomingCall": "Appel entrant",    "videoCall": "Appel vidéo",    "voiceCall": "Appel vocal",    "missedCall": "Appel manqué",    "callBack": "Rappeler",    "hangUp": "Raccrocher",    "waitingForParticipant": "En attente de participants...",    "decline": "Décliner",    "startCall": "Démarrer l'appel",    "selectCamera": "Sélectionner une caméra",    "selectMicrophone": "Sélectionner un micro",    "selectSpeaker": "Sélectionner une sortie audio",    "toggleMicrophone": "Activer le microphone",    "toggleCamera": "Activer la caméra",    "startScreensharing": "Commencer le partage d'écran",    "stopScreensharing": "Arrêter le partage d'écran",    "raiseHand": "Lever la main",    "stopRaiseHand": "Baisser la main",    "preferSpeaker": "Sortie audio favorite",    "unexpectedErrorOccurded": "Malheuresement, une erreur est survenue : {msg}",    "@unexpectedErrorOccurded": {
+    "enterCall": "Entrer dans l'appel",    "videoCallsBetaWarning": "Veuillez noter que les appels vidéo sont actuellement en version bêta. Ils peuvent ne pas fonctionner comme prévu ou ne pas fonctionner du tout sur toutes les plateformes.",    "noDevicesFound": "Aucun appareil trouvé",    "incomingCall": "Appel entrant",    "videoCall": "Appel vidéo",    "voiceCall": "Appel vocal",    "missedCall": "Appel manqué",    "callBack": "Rappeler",    "hangUp": "Raccrocher",    "waitingForParticipant": "En attente de participants...",    "decline": "Décliner",    "startCall": "Démarrer l'appel",    "selectCamera": "Sélectionner une caméra",    "selectMicrophone": "Sélectionner un micro",    "selectSpeaker": "Sélectionner une sortie audio",    "toggleMicrophone": "Activer le microphone",    "toggleCamera": "Activer la caméra",    "startScreensharing": "Commencer le partage d'écran",    "stopScreensharing": "Arrêter le partage d'écran",    "raiseHand": "Lever la main",    "stopRaiseHand": "Baisser la main",    "preferSpeaker": "Sortie audio favorite",    "unexpectedErrorOccurded": "Malheuresement, une erreur est survenue : {msg}",    "@unexpectedErrorOccurded": {
         "placeholders": {
             "msg": {
                 "type": "String"            }
@@ -1536,5 +1521,37 @@
             "nameOrAlias": {
                 "type": "String"            }
         }
-    }
-}
+    },
+    "senderMessage": "{sender} : {message}",    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"            },
+            "message": {
+                "type": "String"            }
+        }
+    },
+    "startedAPoll": "{username} a démarré un sondage",    "@startedAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "votedInAPoll": "{username} à voté dans un sondage",    "@votedInAPoll": {
+        "type": "String",        "placeholders": {
+            "username": {
+                "type": "String"            }
+        }
+    },
+    "add": "Ajouter",    "willBeCreatedInSpace": "Va être créé dans l'espace {space}.",    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"            }
+        }
+    },
+    "newGroup": "Nouveau groupe",    "countUsersSelected": "{count} utilisateurs sélectionnés.",    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"            }
+        }
+    },
+    "spoiler": "Masqué"}
